@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Performance | EDA Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">ED<span>A</span></div>
+        <div><strong>InsightLab</strong><small>STUDENT ANALYTICS</small></div>
+      </div>
+      <div class="side-label">WORKSPACE</div>
+      <nav>
+        <a class="nav-link active" href="#overview"><span>◫</span> Overview</a>
+        <a class="nav-link" href="#analysis"><span>▥</span> EDA Visualizations</a>
+        <a class="nav-link" href="#cleaning"><span>⌁</span> Data Preparation</a>
+        <a class="nav-link" href="#records"><span>▤</span> Student Records</a>
+        <a class="nav-link" href="#insights"><span>✧</span> Key Insights</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="python-chip"><b>Py</b><div><strong>Python EDA</strong><small>pandas · seaborn · matplotlib</small></div></div>
+        <div class="side-foot">PROJECT PRESENTATION<br><span>Exploratory Data Analysis</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+        <div class="crumb">PROJECTS <span>/</span> STUDENT PERFORMANCE</div>
+        <div class="top-actions">
+          <span class="live-dot">DATASET LOADED</span>
+          <button class="theme-btn" id="themeBtn" title="Toggle theme">◐</button>
+        </div>
+      </header>
+
+      <section class="hero" id="overview">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> EXPLORATORY DATA ANALYSIS</div>
+          <h1>Student Performance<br><em>Analytics & Insights</em></h1>
+          <p>Exploring academic patterns, understanding student outcomes, and turning raw data into meaningful insights.</p>
+          <div class="hero-meta"><span>⌘ Python + Pandas</span><span>▦ 17 Dataset Features</span><span>◷ Interactive Dashboard</span></div>
+        </div>
+        <div class="hero-art">
+          <div class="orb orb-one"></div><div class="orb orb-two"></div>
+          <div class="art-card"><div class="art-top"><span>PERFORMANCE INDEX</span><b>↗</b></div><div class="art-number" id="heroAverage">62.25</div><div class="art-sub">Average final exam score</div><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-bottom"><span>STUDENT DATASET</span><strong>2026 · EDA</strong></div></div>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading"><div><div class="eyebrow muted">AT A GLANCE</div><h2>Dataset overview</h2></div><span class="section-note">Calculated from the cleaned records</span></div>
+        <div class="kpi-grid">
+          <article class="kpi"><div class="kpi-icon purple">▦</div><div class="kpi-label">Total students</div><div class="kpi-value" id="totalStudents">1,485</div><div class="kpi-foot">After removing duplicates</div></article>
+          <article class="kpi"><div class="kpi-icon blue">◒</div><div class="kpi-label">Average final score</div><div class="kpi-value" id="avgScore">62.25<span>/100</span></div><div class="kpi-foot">Final exam performance</div></article>
+          <article class="kpi"><div class="kpi-icon green">◷</div><div class="kpi-label">Average attendance</div><div class="kpi-value" id="avgAttendance">78.03<span>%</span></div><div class="kpi-foot">Attendance percentage</div></article>
+          <article class="kpi"><div class="kpi-icon orange">⌁</div><div class="kpi-label">Study hours / week</div><div class="kpi-value" id="avgStudy">17.62<span>h</span></div><div class="kpi-foot">Average weekly study time</div></article>
+        </div>
+      </section>
+
+      <section class="section-block" id="analysis">
+        <div class="section-heading"><div><div class="eyebrow muted">VISUAL EXPLORATION</div><h2>Explore the data</h2><p class="section-desc">Charts based on the analysis performed in your Python notebook.</p></div><span class="pill">5 VISUALIZATIONS</span></div>
+        <div class="chart-grid">
+          <article class="panel chart-panel"><div class="panel-head"><div><h3>Final exam score distribution</h3><p>How student scores are spread across ranges</p></div><span class="chart-type">HISTOGRAM</span></div><div class="chart-wrap"><canvas id="scoreChart"></canvas></div></article>
+          <article class="panel chart-panel"><div class="panel-head"><div><h3>Pass vs fail count</h3><p>Student result status in the dataset</p></div><span class="chart-type">COUNT</span></div><div class="chart-wrap doughnut-wrap"><canvas id="resultChart"></canvas></div><div class="chart-legend" id="resultLegend"></div></article>
+          <article class="panel chart-panel"><div class="panel-head"><div><h3>Average score by department</h3><p>Compare final exam averages across departments</p></div><span class="chart-type">BAR CHART</span></div><div class="chart-wrap"><canvas id="deptChart"></canvas></div></article>
+          <article class="panel chart-panel"><div class="panel-head"><div><h3>Study hours vs final score</h3><p>Each point represents a student with available values</p></div><span class="chart-type">SCATTER</span></div><div class="chart-wrap"><canvas id="studyChart"></canvas></div></article>
+          <article class="panel chart-panel"><div class="panel-head"><div><h3>Final score range</h3><p>Number of students in each score band</p></div><span class="chart-type">SCORE BANDS</span></div><div class="chart-wrap"><canvas id="rangeChart"></canvas></div></article>
+          <article class="panel note-panel"><div class="note-symbol">✧</div><div class="eyebrow muted">HOW TO READ THIS</div><h3>From raw numbers to useful patterns</h3><p>Use these charts to discuss score distribution, department-level averages, result status, and the relationship between weekly study hours and final scores.</p><div class="note-line"><span></span> All charts are generated from the uploaded project dataset.</div></article>
+        </div>
+      </section>
+
+      <section class="section-block" id="cleaning">
+        <div class="section-heading"><div><div class="eyebrow muted">PREPROCESSING PIPELINE</div><h2>Data cleaning & preparation</h2><p class="section-desc">The same main cleaning steps shown in your notebook.</p></div></div>
+        <div class="clean-layout">
+          <div class="clean-stats">
+            <div class="clean-stat"><span>Raw input rows</span><strong>1,500</strong><small>Original CSV records</small></div>
+            <div class="clean-stat"><span>Duplicate rows removed</span><strong class="orange-text">15</strong><small>Using <code>drop_duplicates()</code></small></div>
+            <div class="clean-stat"><span>Cleaned rows</span><strong class="green-text">1,485</strong><small>Unique records retained</small></div>
+            <div class="clean-stat"><span>Missing cells remaining</span><strong class="blue-text" id="missingCount">765</strong><small>Kept as missing in notebook</small></div>
+          </div>
+          <div class="panel pipeline">
+            <div class="panel-head"><div><h3>Python preprocessing steps</h3><p>What happens to the data before visualization</p></div><span class="chart-type">PANDAS</span></div>
+            <div class="pipeline-list">
+              <div><b>01</b><span><strong>Load the CSV file</strong><small>Read the student dataset into a Pandas DataFrame.</small></span><i>✓</i></div>
+              <div><b>02</b><span><strong>Inspect the dataset</strong><small>Check columns, data types, summary statistics and missing values.</small></span><i>✓</i></div>
+              <div><b>03</b><span><strong>Remove duplicate rows</strong><small>Drop repeated records to keep 1,485 rows.</small></span><i>✓</i></div>
+              <div><b>04</b><span><strong>Clean column and text values</strong><small>Strip extra spaces and convert numeric columns using <code>to_numeric()</code>.</small></span><i>✓</i></div>
+              <div><b>05</b><span><strong>Check invalid values</strong><small>Check score ranges, attendance, age, study hours, sleep hours and assignments.</small></span><i>✓</i></div>
+              <div><b>06</b><span><strong>Save cleaned dataset</strong><small>Export the prepared data as Student_Performance_Cleaned.csv.</small></span><i>✓</i></div>
+            </div>
+            <div class="missing-note"><b>Important:</b> Your notebook checks missing values but does not fill or remove the remaining missing cells. This dashboard also keeps them as missing.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" id="records">
+        <div class="section-heading"><div><div class="eyebrow muted">DATA PREVIEW</div><h2>Student records</h2><p class="section-desc">Search and filter the cleaned dataset.</p></div><button class="export-btn" id="exportBtn">↓ Export filtered CSV</button></div>
+        <div class="panel table-panel">
+          <div class="table-tools"><input id="searchInput" type="search" placeholder="Search student ID or department..."><select id="deptFilter"><option value="">All departments</option></select><select id="statusFilter"><option value="">All results</option><option>Pass</option><option>Fail</option></select><span id="recordCount"></span></div>
+          <div class="table-scroll"><table><thead><tr><th>STUDENT ID</th><th>DEPARTMENT</th><th>ATTENDANCE</th><th>STUDY HRS/WK</th><th>FINAL SCORE</th><th>RESULT</th></tr></thead><tbody id="recordsBody"></tbody></table></div>
+          <div class="table-foot">Showing up to 12 matching records. Missing values are displayed as —.</div>
+        </div>
+      </section>
+
+      <section class="section-block" id="insights">
+        <div class="section-heading"><div><div class="eyebrow muted">PROJECT SUMMARY</div><h2>Key findings</h2><p class="section-desc">A quick summary you can use while presenting your EDA project.</p></div></div>
+        <div class="insight-grid">
+          <article class="insight-card"><span>01 / RESULTS</span><div class="insight-icon">◉</div><h3>Pass and fail distribution</h3><p>The dataset contains 1,434 Pass records and 51 Fail records after duplicate removal.</p></article>
+          <article class="insight-card"><span>02 / DEPARTMENT</span><div class="insight-icon">▥</div><h3>Department comparison</h3><p>Civil has the highest average final score among the departments in this dataset.</p></article>
+          <article class="insight-card"><span>03 / STUDY PATTERN</span><div class="insight-icon">⌁</div><h3>Study hours relationship</h3><p>The notebook visualizes study hours against final scores. The correlation in available numeric records is very close to zero, so this dataset does not show a clear linear relationship.</p></article>
+          <article class="insight-card"><span>04 / DATA QUALITY</span><div class="insight-icon">⌘</div><h3>Missing values matter</h3><p>There are 765 missing cells after duplicate removal. They are reported, not imputed, in the notebook.</p></article>
+        </div>
+      </section>
+
+      <footer><div class="footer-brand">InsightLab <span>·</span> Student Performance EDA</div><div>Built with HTML, CSS, JavaScript & Chart.js</div></footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

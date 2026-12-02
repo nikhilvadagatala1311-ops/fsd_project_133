@@ -1,0 +1,1501 @@
+Student_ID,Gender,Age,Department,Attendance_Percentage,Study_Hours_Per_Week,Previous_GPA,Assignments_Completed,Sleep_Hours_Per_Day,Extracurricular_Activities,Internet_Access,Parental_Education,Math_Score,Programming_Score,Communication_Score,Final_Exam_Score,Result_Status
+STU0001,Female,22.0,Electronics,93.6,24.7,4.57,8.0,8.6,No,No,Postgraduate,61.0,30.0,88.0,57.0,Pass
+STU0002,Female,20.0,,92.0,16.1,5.36,10.0,7.3,No,Yes,Postgraduate,87.0,42.0,71.0,60.0,Pass
+STU0003,Male,17.0,AI & Data Science,95.2,27.5,5.17,5.0,4.3,Yes,No,School,80.0,75.0,94.0,73.0,Pass
+STU0004,Male,22.0,AI & Data Science,76.1,7.4,4.78,,6.9,Yes,Yes,Graduate,74.0,96.0,55.0,75.0,Pass
+STU0005,Female,20.0,Civil,,10.8,8.09,10.0,5.2,Yes,No,School,84.0,83.0,83.0,76.0,Pass
+STU0006,,22.0,Mechanical,80.6,5.8,4.69,7.0,8.0,No,Yes,Postgraduate,65.0,26.0,81.0,52.0,Pass
+STU0007,Female,17.0,Mechanical,68.7,2.0,6.62,15.0,6.5,Yes,No,Postgraduate,22.0,38.0,86.0,52.0,Pass
+STU0008,Male,17.0,Electronics,80.1,27.7,7.99,10.0,6.4,Yes,No,High School,33.0,47.0,21.0,43.0,Pass
+STU0009,Female,22.0,Electronics,62.3,18.0,4.91,7.0,6.7,No,,High School,39.0,44.0,75.0,42.0,Pass
+STU0010,Male,22.0,Electronics,98.3,31.9,8.2,1.0,5.6,No,,High School,83.0,41.0,78.0,62.0,Pass
+STU0011,Male,17.0,Computer Science,95.6,,5.21,11.0,7.5,Yes,No,School,57.0,89.0,21.0,57.0,Pass
+STU0012,Male,23.0,IT,81.3,23.1,4.51,10.0,6.5,No,Yes,School,60.0,35.0,46.0,47.0,Pass
+STU0013,Male,18.0,Mechanical,62.7,32.5,7.49,7.0,7.5,Yes,Yes,School,32.0,97.0,53.0,69.0,Pass
+STU0014,Male,20.0,IT,77.1,32.9,7.43,7.0,6.8,No,Yes,Postgraduate,46.0,64.0,62.0,,Pass
+STU0015,Male,19.0,Civil,95.3,5.8,7.32,5.0,8.0,Yes,Yes,High School,39.0,73.0,79.0,66.0,Pass
+STU0016,Male,22.0,Mechanical,65.4,2.3,7.33,14.0,6.2,Yes,No,High School,85.0,98.0,45.0,84.0,Pass
+STU0017,Male,21.0,Mechanical,66.5,32.8,4.99,,6.6,Yes,No,Postgraduate,32.0,92.0,27.0,56.0,Pass
+STU0018,Female,22.0,Computer Science,69.2,27.2,7.97,,6.2,No,Yes,Graduate,80.0,50.0,41.0,56.0,Pass
+STU0019,Male,17.0,Computer Science,,6.2,5.08,5.0,9.2,No,Yes,School,42.0,45.0,100.0,54.0,Pass
+STU0020,Female,23.0,Electronics,55.6,8.8,4.79,2.0,8.1,No,Yes,High School,61.0,95.0,76.0,67.0,Pass
+STU0021,Male,,Civil,87.2,26.1,4.79,6.0,9.6,Yes,Yes,,98.0,44.0,30.0,58.0,Pass
+STU0022,Female,20.0,Mechanical,,1.8,7.33,4.0,7.8,No,Yes,Graduate,31.0,,53.0,74.0,Pass
+STU0023,Female,,AI & Data Science,91.2,16.9,8.71,13.0,4.7,Yes,Yes,Postgraduate,40.0,84.0,57.0,67.0,Pass
+STU0024,Female,18.0,AI & Data Science,82.1,15.0,6.25,13.0,6.6,Yes,No,Postgraduate,90.0,42.0,56.0,72.0,Pass
+STU0025,Male,24.0,Civil,91.7,4.6,4.4,7.0,4.9,No,Yes,Postgraduate,45.0,45.0,94.0,58.0,Pass
+STU0026,Male,,,61.9,4.9,4.13,4.0,4.3,Yes,Yes,Postgraduate,24.0,54.0,67.0,52.0,Pass
+STU0027,Male,23.0,IT,77.7,30.8,9.11,8.0,5.1,Yes,No,School,38.0,40.0,72.0,58.0,Pass
+STU0028,Male,21.0,Computer Science,78.6,4.5,9.0,5.0,4.3,Yes,No,Graduate,28.0,87.0,88.0,75.0,Pass
+STU0029,Female,19.0,Civil,,22.8,8.67,11.0,7.2,Yes,Yes,Graduate,98.0,89.0,87.0,89.0,Pass
+STU0030,Female,20.0,IT,61.3,17.2,6.5,4.0,5.4,Yes,Yes,Graduate,,79.0,46.0,,Pass
+STU0031,Female,18.0,IT,97.7,32.2,6.89,12.0,7.2,Yes,No,Postgraduate,59.0,72.0,36.0,59.0,Pass
+STU0032,Female,23.0,Computer Science,88.1,7.9,8.17,4.0,9.2,No,Yes,Postgraduate,69.0,71.0,27.0,73.0,Pass
+STU0033,Male,21.0,AI & Data Science,61.2,33.6,8.81,6.0,8.7,No,No,Postgraduate,95.0,96.0,27.0,74.0,Pass
+STU0034,Male,19.0,Mechanical,62.7,20.2,7.43,9.0,,No,No,Graduate,81.0,94.0,84.0,93.0,Pass
+STU0035,Female,18.0,AI & Data Science,60.4,5.0,4.53,7.0,6.5,No,No,Postgraduate,36.0,74.0,79.0,61.0,Pass
+STU0036,Female,19.0,Mechanical,71.4,11.7,4.95,4.0,4.9,,No,Graduate,55.0,79.0,51.0,69.0,Pass
+STU0037,Female,24.0,AI & Data Science,90.1,17.3,6.26,10.0,8.3,No,No,Postgraduate,54.0,29.0,41.0,43.0,Pass
+STU0038,Male,23.0,Electronics,85.9,1.4,6.73,9.0,9.0,Yes,,Postgraduate,57.0,45.0,55.0,57.0,Pass
+STU0039,Female,22.0,Civil,60.0,34.9,9.28,10.0,9.0,Yes,Yes,School,73.0,100.0,21.0,77.0,Pass
+STU0040,Male,22.0,Civil,56.3,9.2,4.86,14.0,8.7,No,Yes,,93.0,43.0,73.0,61.0,Pass
+STU0041,Male,18.0,Computer Science,82.3,,5.43,4.0,4.3,No,No,Postgraduate,98.0,95.0,29.0,80.0,Pass
+STU0042,Female,,Electronics,64.1,5.2,7.03,0.0,8.5,No,No,School,,56.0,32.0,55.0,Pass
+STU0043,Male,17.0,IT,86.9,34.3,7.67,8.0,7.7,Yes,Yes,School,37.0,91.0,57.0,72.0,Pass
+STU0044,,22.0,Civil,99.1,16.6,8.7,2.0,7.8,No,No,High School,31.0,40.0,96.0,57.0,Pass
+STU0045,Female,21.0,Civil,84.2,33.0,4.89,7.0,6.4,No,No,High School,30.0,29.0,98.0,48.0,Pass
+STU0046,Male,18.0,Mechanical,,22.6,6.47,6.0,6.5,No,Yes,Postgraduate,67.0,68.0,45.0,60.0,Pass
+STU0047,Male,20.0,Electronics,65.2,20.5,,9.0,7.9,,No,Graduate,69.0,45.0,39.0,61.0,Pass
+STU0048,Male,23.0,Mechanical,71.2,18.4,8.42,10.0,9.3,Yes,,Postgraduate,60.0,79.0,62.0,68.0,Pass
+STU0049,Male,21.0,AI & Data Science,77.2,4.9,4.43,13.0,,No,Yes,High School,,47.0,59.0,58.0,Pass
+STU0050,Female,18.0,AI & Data Science,92.2,30.1,6.23,0.0,4.9,Yes,,Graduate,29.0,61.0,49.0,48.0,Pass
+STU0051,Other,20.0,Civil,69.0,24.4,8.23,12.0,7.8,Yes,Yes,School,74.0,36.0,81.0,67.0,Pass
+STU0052,Male,21.0,Electronics,99.5,19.9,9.03,13.0,9.9,No,Yes,Graduate,56.0,88.0,51.0,80.0,Pass
+STU0053,,17.0,Electronics,76.1,6.1,5.09,3.0,4.3,No,No,School,35.0,43.0,35.0,47.0,Pass
+STU0054,Female,20.0,Computer Science,66.0,29.7,7.83,1.0,7.9,Yes,No,Postgraduate,81.0,,24.0,60.0,Pass
+STU0055,,24.0,Electronics,93.0,17.4,8.61,11.0,7.0,No,Yes,Postgraduate,44.0,67.0,29.0,51.0,Pass
+STU0056,Female,23.0,AI & Data Science,59.7,14.6,9.5,8.0,7.8,Yes,Yes,School,47.0,45.0,35.0,53.0,Pass
+STU0057,Female,22.0,Electronics,68.8,21.3,4.04,6.0,8.2,Yes,No,Graduate,77.0,99.0,85.0,85.0,Pass
+STU0058,Female,21.0,Mechanical,87.4,33.7,8.69,14.0,9.2,Yes,,Graduate,79.0,85.0,55.0,74.0,Pass
+STU0059,Female,20.0,AI & Data Science,99.3,10.8,8.4,15.0,6.1,No,Yes,School,44.0,23.0,61.0,45.0,Pass
+STU0060,Other,23.0,AI & Data Science,99.0,15.0,8.76,7.0,4.5,Yes,No,Graduate,84.0,41.0,94.0,,Pass
+STU0061,Male,17.0,Electronics,57.2,4.7,8.05,12.0,8.6,No,Yes,Postgraduate,79.0,79.0,51.0,75.0,Pass
+STU0062,Male,23.0,Computer Science,93.6,1.2,7.09,9.0,8.1,No,Yes,Postgraduate,52.0,76.0,92.0,79.0,Pass
+STU0063,Male,20.0,,70.7,,5.79,11.0,6.4,No,Yes,High School,64.0,91.0,90.0,80.0,Pass
+STU0064,Male,18.0,Electronics,91.3,35.0,5.78,11.0,6.4,No,Yes,School,66.0,35.0,,54.0,Pass
+STU0065,Female,17.0,Electronics,96.2,17.9,4.81,1.0,4.4,Yes,Yes,School,64.0,21.0,44.0,43.0,Pass
+STU0066,Male,20.0,Electronics,98.2,26.6,7.25,6.0,5.7,Yes,No,High School,39.0,65.0,46.0,59.0,Pass
+STU0067,Female,24.0,Civil,81.6,23.2,5.8,13.0,5.9,Yes,Yes,School,48.0,90.0,20.0,61.0,Pass
+STU0068,Female,19.0,Mechanical,74.7,17.2,9.97,12.0,8.0,Yes,No,Graduate,93.0,41.0,83.0,72.0,Pass
+STU0069,Female,19.0,Computer Science,84.4,33.5,7.08,14.0,4.2,Yes,No,Postgraduate,,28.0,43.0,41.0,Pass
+STU0070,Male,17.0,AI & Data Science,78.2,11.6,4.31,7.0,4.7,No,Yes,Postgraduate,24.0,92.0,76.0,57.0,Pass
+STU0071,Male,20.0,Electronics,73.7,1.1,4.67,6.0,4.0,No,Yes,Graduate,42.0,59.0,22.0,48.0,Pass
+STU0072,Female,19.0,Electronics,66.7,12.0,5.45,13.0,6.9,No,No,High School,38.0,80.0,46.0,61.0,Pass
+STU0073,Male,20.0,Electronics,87.0,6.1,4.28,5.0,9.5,Yes,Yes,School,95.0,35.0,,54.0,Pass
+STU0074,Female,17.0,Electronics,80.6,21.1,9.1,3.0,4.0,Yes,No,Graduate,70.0,57.0,33.0,60.0,Pass
+STU0075,Female,19.0,IT,96.3,16.5,7.62,14.0,6.2,No,No,Postgraduate,32.0,45.0,64.0,54.0,Pass
+STU0076,Male,23.0,Mechanical,69.3,3.7,4.18,6.0,6.1,Yes,Yes,Graduate,33.0,73.0,78.0,66.0,Pass
+STU0077,Female,23.0,IT,95.1,21.2,4.76,12.0,8.2,Yes,Yes,School,84.0,61.0,29.0,57.0,Pass
+STU0078,Male,24.0,Mechanical,81.3,5.3,9.38,15.0,9.3,Yes,No,School,70.0,34.0,42.0,53.0,Pass
+STU0079,Female,18.0,IT,84.9,29.4,4.11,0.0,5.4,No,No,Postgraduate,87.0,40.0,70.0,53.0,Pass
+STU0080,Male,21.0,Civil,87.7,,8.55,10.0,9.9,Yes,Yes,Postgraduate,,96.0,21.0,67.0,Pass
+STU0081,Female,20.0,Electronics,59.2,31.2,6.37,2.0,4.9,No,Yes,Postgraduate,41.0,34.0,75.0,44.0,Pass
+STU0082,Male,18.0,AI & Data Science,94.5,13.9,7.1,11.0,8.5,No,No,Graduate,83.0,96.0,66.0,76.0,Pass
+STU0083,Female,22.0,AI & Data Science,90.9,4.4,5.23,6.0,4.1,No,Yes,Postgraduate,100.0,50.0,85.0,69.0,Pass
+STU0084,Male,22.0,Mechanical,82.4,,6.45,5.0,7.6,No,No,Graduate,57.0,25.0,35.0,43.0,Pass
+STU0085,Male,23.0,Computer Science,62.3,24.3,6.04,0.0,5.5,No,Yes,School,58.0,81.0,67.0,65.0,Pass
+STU0086,Male,24.0,AI & Data Science,78.5,16.9,5.56,2.0,4.3,Yes,Yes,School,97.0,39.0,72.0,54.0,Pass
+STU0087,Male,18.0,IT,68.3,27.0,9.26,12.0,9.9,No,No,Postgraduate,48.0,97.0,67.0,79.0,Pass
+STU0088,Male,17.0,IT,59.4,29.8,7.7,8.0,7.3,No,Yes,School,40.0,56.0,32.0,57.0,Pass
+STU0089,Female,21.0,Civil,68.3,13.6,6.43,1.0,8.6,No,Yes,School,68.0,96.0,53.0,73.0,Pass
+STU0090,Male,17.0,Electronics,93.1,7.1,6.48,4.0,6.7,Yes,Yes,Postgraduate,77.0,30.0,88.0,67.0,Pass
+STU0091,Female,,IT,66.0,6.5,9.64,1.0,8.7,No,,Graduate,42.0,59.0,56.0,64.0,Pass
+STU0092,Male,21.0,Electronics,60.7,33.4,6.89,2.0,9.7,Yes,Yes,High School,64.0,97.0,36.0,70.0,Pass
+STU0093,Male,20.0,Computer Science,96.3,11.9,7.65,1.0,6.4,Yes,No,Graduate,73.0,35.0,88.0,65.0,Pass
+STU0094,Female,24.0,Electronics,61.9,32.3,6.05,7.0,4.3,No,Yes,School,84.0,73.0,70.0,73.0,Pass
+STU0095,Female,23.0,IT,96.6,15.9,7.83,12.0,,Yes,Yes,High School,91.0,25.0,52.0,58.0,Pass
+STU0096,Male,20.0,Civil,72.7,32.3,5.91,10.0,8.4,,Yes,High School,73.0,73.0,68.0,71.0,Pass
+STU0097,Female,21.0,Electronics,63.0,24.1,9.08,9.0,6.7,Yes,Yes,Postgraduate,80.0,80.0,42.0,73.0,Pass
+STU0098,Female,24.0,IT,97.6,13.5,8.43,4.0,6.4,No,No,School,78.0,67.0,61.0,73.0,Pass
+STU0099,Male,18.0,Mechanical,70.4,14.9,6.64,4.0,4.6,Yes,Yes,Graduate,30.0,73.0,79.0,64.0,Pass
+STU0100,Male,,Civil,90.0,30.3,5.48,3.0,8.0,Yes,Yes,Postgraduate,42.0,82.0,31.0,59.0,Pass
+STU0101,Female,24.0,AI & Data Science,64.1,19.4,8.21,12.0,7.7,No,,High School,44.0,70.0,25.0,63.0,Pass
+STU0102,Male,19.0,Electronics,56.0,14.6,9.25,10.0,7.7,Yes,Yes,School,95.0,88.0,89.0,86.0,Pass
+STU0103,,22.0,Electronics,83.4,12.4,5.47,6.0,9.5,No,Yes,Postgraduate,95.0,99.0,21.0,73.0,Pass
+STU0104,Female,22.0,Computer Science,,9.2,7.87,7.0,5.7,Yes,Yes,High School,67.0,49.0,53.0,68.0,Pass
+STU0105,Female,19.0,AI & Data Science,62.5,1.3,6.02,7.0,9.0,No,Yes,School,76.0,82.0,68.0,,Pass
+STU0106,Other,17.0,IT,61.9,15.4,7.72,3.0,9.6,Yes,No,Graduate,25.0,96.0,31.0,64.0,Pass
+STU0107,Male,20.0,AI & Data Science,84.9,4.8,9.0,9.0,6.5,Yes,,,39.0,,43.0,58.0,Pass
+STU0108,Other,22.0,Computer Science,78.2,4.2,8.37,15.0,9.9,Yes,Yes,High School,57.0,34.0,54.0,57.0,Pass
+STU0109,Female,23.0,Electronics,90.4,29.3,8.93,14.0,5.9,Yes,Yes,Graduate,77.0,84.0,33.0,72.0,Pass
+STU0110,Male,20.0,Mechanical,59.3,6.2,7.2,14.0,,No,Yes,School,20.0,27.0,55.0,39.0,Fail
+STU0111,Male,19.0,Mechanical,92.0,6.7,4.88,1.0,8.9,No,No,Graduate,56.0,86.0,23.0,58.0,Pass
+STU0112,Female,17.0,Mechanical,88.9,18.1,8.5,4.0,6.8,,Yes,High School,37.0,70.0,36.0,58.0,Pass
+STU0113,Male,23.0,Computer Science,62.9,7.0,8.94,,9.9,Yes,No,School,100.0,72.0,34.0,75.0,Pass
+STU0114,Female,20.0,AI & Data Science,94.3,7.5,5.32,,7.9,No,Yes,High School,79.0,20.0,65.0,46.0,Pass
+STU0115,Female,19.0,,56.2,2.7,7.61,5.0,5.6,Yes,Yes,High School,40.0,81.0,28.0,55.0,Pass
+STU0116,Male,23.0,Civil,78.5,11.7,7.38,4.0,8.1,No,Yes,High School,20.0,20.0,37.0,33.0,Fail
+STU0117,Female,23.0,IT,95.1,17.0,6.86,13.0,4.4,No,Yes,School,58.0,67.0,57.0,58.0,Pass
+STU0118,Male,18.0,AI & Data Science,64.3,15.4,5.06,1.0,4.8,No,No,School,45.0,47.0,49.0,43.0,Pass
+STU0119,Male,19.0,IT,82.5,8.0,9.33,0.0,4.6,No,No,School,24.0,29.0,57.0,40.0,Pass
+STU0120,Female,21.0,AI & Data Science,91.9,18.9,9.98,12.0,4.3,Yes,,School,46.0,57.0,96.0,73.0,Pass
+STU0121,Female,24.0,IT,99.0,18.0,6.96,4.0,6.3,No,No,High School,84.0,67.0,58.0,73.0,Pass
+STU0122,Male,18.0,AI & Data Science,94.0,21.0,6.15,1.0,6.5,Yes,Yes,Postgraduate,71.0,50.0,95.0,58.0,Pass
+STU0123,Male,23.0,IT,75.3,20.3,6.77,4.0,7.3,No,Yes,High School,98.0,48.0,25.0,69.0,Pass
+STU0124,Male,20.0,Mechanical,72.5,,7.38,11.0,,No,Yes,Graduate,86.0,98.0,95.0,93.0,Pass
+STU0125,Female,24.0,Computer Science,97.5,14.3,9.54,14.0,4.0,No,No,School,95.0,75.0,93.0,87.0,Pass
+STU0126,Female,21.0,Computer Science,77.3,16.8,4.03,,8.7,No,Yes,Postgraduate,91.0,100.0,50.0,80.0,Pass
+STU0127,Male,,Computer Science,89.9,17.9,7.22,3.0,9.8,No,No,Postgraduate,88.0,35.0,95.0,68.0,Pass
+STU0128,Male,21.0,Computer Science,91.5,17.4,7.39,1.0,9.9,No,No,Postgraduate,54.0,95.0,49.0,70.0,Pass
+STU0129,Male,24.0,Civil,92.7,10.7,5.82,11.0,4.1,No,No,Graduate,61.0,57.0,55.0,54.0,Pass
+STU0130,Female,22.0,Computer Science,82.8,2.4,6.77,6.0,7.1,No,Yes,High School,31.0,66.0,35.0,,Pass
+STU0131,Male,21.0,AI & Data Science,73.2,28.5,,3.0,7.9,Yes,No,Postgraduate,91.0,71.0,49.0,79.0,Pass
+STU0132,Male,20.0,IT,99.7,33.6,4.24,8.0,8.2,No,Yes,Graduate,93.0,51.0,23.0,57.0,Pass
+STU0133,Female,24.0,Computer Science,57.7,29.4,4.93,11.0,9.5,No,No,Graduate,77.0,52.0,84.0,69.0,Pass
+STU0134,Female,20.0,IT,63.5,10.7,9.79,4.0,4.6,No,No,School,77.0,63.0,87.0,82.0,Pass
+STU0135,Female,19.0,AI & Data Science,60.7,28.1,7.27,6.0,9.4,No,Yes,,55.0,77.0,81.0,70.0,Pass
+STU0136,Male,20.0,IT,72.6,4.1,4.46,5.0,8.7,No,Yes,School,95.0,87.0,69.0,74.0,Pass
+STU0137,Male,23.0,IT,98.9,8.4,7.09,10.0,9.9,No,Yes,School,65.0,23.0,48.0,46.0,Pass
+STU0138,Male,18.0,Computer Science,96.1,19.3,7.76,9.0,,No,No,Postgraduate,70.0,72.0,89.0,,Pass
+STU0139,Male,17.0,Computer Science,65.2,15.9,9.67,13.0,8.6,Yes,Yes,Graduate,54.0,34.0,69.0,59.0,Pass
+STU0140,Female,19.0,Computer Science,65.3,25.5,5.01,6.0,9.6,No,Yes,Postgraduate,28.0,,60.0,54.0,Pass
+STU0141,Female,24.0,Electronics,99.8,17.5,6.87,14.0,4.4,Yes,No,Graduate,39.0,38.0,78.0,54.0,Pass
+STU0142,Other,22.0,Computer Science,95.4,17.2,4.36,7.0,8.9,No,,Graduate,83.0,,54.0,72.0,Pass
+STU0143,Female,23.0,Mechanical,70.6,23.5,8.03,14.0,6.2,No,No,High School,70.0,85.0,49.0,67.0,Pass
+STU0144,Male,21.0,Mechanical,88.5,5.5,,3.0,7.8,Yes,No,School,92.0,79.0,42.0,80.0,Pass
+STU0145,Female,23.0,Computer Science,63.9,10.9,7.18,3.0,8.6,No,Yes,Graduate,87.0,34.0,80.0,57.0,Pass
+STU0146,Male,19.0,Electronics,68.9,5.3,7.3,4.0,8.2,Yes,Yes,High School,,39.0,83.0,,Pass
+STU0147,Female,18.0,Electronics,91.9,9.2,6.16,2.0,6.8,Yes,Yes,High School,78.0,39.0,93.0,,Pass
+STU0148,Male,23.0,Electronics,74.7,11.3,6.22,2.0,5.4,No,,School,95.0,49.0,60.0,64.0,Pass
+STU0149,Female,21.0,AI & Data Science,82.6,31.3,,8.0,6.8,No,No,School,77.0,21.0,67.0,62.0,Pass
+STU0150,Male,20.0,Electronics,79.8,29.4,4.65,,5.4,Yes,No,School,88.0,82.0,100.0,88.0,Pass
+STU0151,Female,18.0,IT,73.1,10.1,7.64,10.0,6.1,No,No,Graduate,69.0,44.0,37.0,47.0,Pass
+STU0152,Male,18.0,Mechanical,73.1,29.4,8.09,15.0,5.2,No,Yes,School,85.0,99.0,41.0,78.0,Pass
+STU0153,Male,19.0,Civil,91.7,9.0,5.66,5.0,5.6,No,Yes,High School,99.0,55.0,76.0,,Pass
+STU0154,Female,19.0,Mechanical,92.6,8.2,4.03,6.0,7.4,Yes,No,Postgraduate,23.0,36.0,36.0,33.0,Fail
+STU0155,Female,23.0,Computer Science,72.8,26.4,6.23,3.0,5.2,Yes,No,High School,55.0,58.0,80.0,62.0,Pass
+STU0156,Female,23.0,Computer Science,73.5,14.7,9.54,15.0,5.5,No,No,School,81.0,98.0,27.0,85.0,Pass
+STU0157,Male,18.0,IT,75.9,10.8,8.78,3.0,8.8,No,No,High School,68.0,42.0,29.0,55.0,Pass
+STU0158,Female,19.0,Mechanical,65.1,29.8,6.4,6.0,4.2,Yes,Yes,Postgraduate,71.0,55.0,83.0,72.0,Pass
+STU0159,Female,21.0,AI & Data Science,93.2,8.7,4.3,13.0,5.8,,Yes,Graduate,63.0,81.0,68.0,68.0,Pass
+STU0160,Female,18.0,Computer Science,74.9,30.8,7.16,11.0,,,No,School,80.0,70.0,43.0,71.0,Pass
+STU0161,Male,19.0,Mechanical,77.7,,6.37,13.0,9.5,No,No,School,82.0,79.0,43.0,68.0,Pass
+STU0162,Male,22.0,Electronics,98.2,25.5,9.51,12.0,9.9,Yes,Yes,High School,71.0,73.0,58.0,80.0,Pass
+STU0163,Male,21.0,Electronics,94.4,10.7,8.73,9.0,9.9,Yes,Yes,Postgraduate,83.0,,40.0,,Pass
+STU0164,Female,23.0,IT,92.3,1.8,5.32,10.0,8.3,Yes,No,Graduate,60.0,58.0,24.0,54.0,Pass
+STU0165,Female,23.0,Computer Science,,33.1,4.31,5.0,5.5,No,No,,38.0,80.0,79.0,56.0,Pass
+STU0166,Female,24.0,Electronics,66.1,8.8,4.16,12.0,9.8,Yes,No,School,71.0,50.0,80.0,61.0,Pass
+STU0167,Male,17.0,Electronics,83.8,7.9,9.33,13.0,6.1,No,No,Graduate,30.0,31.0,41.0,46.0,Pass
+STU0168,Female,24.0,Civil,62.6,,4.54,5.0,4.7,Yes,Yes,School,100.0,27.0,25.0,49.0,Pass
+STU0169,Female,22.0,Mechanical,89.8,22.5,9.29,4.0,7.1,No,No,Graduate,53.0,56.0,77.0,60.0,Pass
+STU0170,Male,19.0,Electronics,66.7,6.2,5.48,12.0,9.1,No,Yes,Postgraduate,75.0,72.0,89.0,70.0,Pass
+STU0171,Female,18.0,IT,,24.4,9.46,1.0,7.4,Yes,Yes,High School,47.0,64.0,43.0,73.0,Pass
+STU0172,Female,21.0,AI & Data Science,86.2,23.9,8.1,2.0,4.4,No,Yes,School,53.0,55.0,27.0,58.0,Pass
+STU0173,Male,23.0,Civil,65.7,29.2,7.27,0.0,6.8,No,No,High School,26.0,70.0,78.0,54.0,Pass
+STU0174,Female,24.0,Mechanical,88.2,3.4,7.09,9.0,6.9,No,No,High School,59.0,65.0,57.0,69.0,Pass
+STU0175,Male,21.0,IT,64.8,4.2,4.0,10.0,8.6,Yes,No,Graduate,77.0,22.0,37.0,42.0,Pass
+STU0176,Female,21.0,AI & Data Science,83.2,12.1,7.85,2.0,6.5,Yes,No,School,38.0,40.0,93.0,58.0,Pass
+STU0177,Female,20.0,AI & Data Science,99.9,8.6,5.72,5.0,5.6,Yes,No,Graduate,,100.0,20.0,73.0,Pass
+STU0178,Female,24.0,,97.0,7.9,7.17,13.0,9.0,Yes,Yes,Postgraduate,55.0,,99.0,57.0,Pass
+STU0179,Female,21.0,Civil,67.1,11.9,7.28,1.0,7.0,No,No,Graduate,53.0,53.0,74.0,57.0,Pass
+STU0180,Male,22.0,Mechanical,63.5,29.9,6.68,2.0,5.4,Yes,No,Postgraduate,64.0,34.0,21.0,49.0,Pass
+STU0181,Male,19.0,Mechanical,67.4,3.2,4.33,14.0,4.1,No,Yes,Postgraduate,28.0,,62.0,43.0,Pass
+STU0182,Male,21.0,Electronics,91.1,31.4,4.07,1.0,5.1,No,No,High School,64.0,75.0,32.0,61.0,Pass
+STU0183,Female,18.0,Civil,82.0,33.4,6.96,8.0,6.9,Yes,No,High School,,38.0,79.0,70.0,Pass
+STU0184,Female,17.0,Electronics,74.8,22.9,7.66,0.0,8.7,No,No,School,77.0,23.0,28.0,44.0,Pass
+STU0185,Female,,IT,56.9,8.6,6.73,2.0,5.1,Yes,Yes,,65.0,94.0,55.0,77.0,Pass
+STU0186,Male,18.0,IT,97.8,1.4,8.58,14.0,9.8,Yes,No,School,98.0,35.0,64.0,69.0,Pass
+STU0187,Female,17.0,Mechanical,82.7,15.2,7.43,8.0,8.4,Yes,No,School,76.0,79.0,34.0,74.0,Pass
+STU0188,Female,23.0,Mechanical,98.6,25.9,,4.0,5.0,Yes,,Graduate,57.0,68.0,96.0,76.0,Pass
+STU0189,Male,24.0,AI & Data Science,72.0,30.0,5.45,9.0,9.6,No,Yes,High School,27.0,76.0,72.0,57.0,Pass
+STU0190,Male,24.0,Civil,70.3,3.4,6.85,10.0,8.5,Yes,Yes,Graduate,47.0,22.0,88.0,52.0,Pass
+STU0191,Female,17.0,,,23.1,4.7,5.0,6.9,No,Yes,School,41.0,32.0,35.0,40.0,Pass
+STU0192,Male,,Electronics,74.8,,7.13,2.0,5.7,Yes,Yes,Graduate,69.0,44.0,50.0,61.0,Pass
+STU0193,Male,20.0,Computer Science,66.2,16.5,6.36,12.0,6.3,No,No,Graduate,36.0,68.0,31.0,,Pass
+STU0194,Male,17.0,AI & Data Science,59.5,27.6,9.65,6.0,4.1,No,No,School,81.0,93.0,43.0,82.0,Pass
+STU0195,Female,19.0,AI & Data Science,99.1,2.4,6.67,15.0,4.9,No,No,High School,27.0,99.0,35.0,,Pass
+STU0196,,17.0,Mechanical,76.6,34.3,6.85,5.0,4.8,Yes,Yes,Graduate,96.0,99.0,41.0,80.0,Pass
+STU0197,Male,21.0,Electronics,96.9,18.1,9.83,15.0,7.0,Yes,No,Postgraduate,33.0,56.0,30.0,41.0,Pass
+STU0198,Male,19.0,IT,98.9,7.3,5.81,8.0,4.2,Yes,Yes,Graduate,36.0,77.0,,68.0,Pass
+STU0199,,19.0,IT,71.0,12.9,8.3,7.0,6.2,Yes,Yes,Postgraduate,24.0,66.0,41.0,54.0,Pass
+STU0200,Male,18.0,Civil,77.3,5.2,5.43,0.0,8.5,Yes,Yes,High School,85.0,,95.0,75.0,Pass
+STU0201,Female,20.0,Civil,99.7,12.6,4.98,1.0,7.2,No,No,School,,69.0,48.0,60.0,Pass
+STU0202,Male,17.0,IT,59.9,9.2,5.64,0.0,4.2,Yes,Yes,High School,,93.0,50.0,63.0,Pass
+STU0203,Male,19.0,IT,59.0,1.9,5.21,4.0,9.9,No,Yes,Postgraduate,23.0,60.0,84.0,51.0,Pass
+STU0204,Female,21.0,Computer Science,93.0,31.4,6.61,12.0,8.6,No,No,Postgraduate,44.0,25.0,95.0,43.0,Pass
+STU0205,Other,20.0,Civil,59.2,23.3,4.21,10.0,8.8,No,No,Graduate,62.0,89.0,48.0,66.0,Pass
+STU0206,Male,17.0,AI & Data Science,75.2,10.0,6.36,0.0,6.6,Yes,No,School,41.0,89.0,92.0,76.0,Pass
+STU0207,Male,22.0,Mechanical,73.8,9.8,7.02,0.0,6.1,Yes,No,Graduate,64.0,53.0,59.0,61.0,Pass
+STU0208,,23.0,Computer Science,98.5,29.5,4.85,12.0,7.2,No,Yes,School,86.0,44.0,67.0,60.0,Pass
+STU0209,Female,24.0,Computer Science,80.4,25.5,4.35,5.0,8.9,,Yes,School,61.0,,43.0,58.0,Pass
+STU0210,Male,19.0,Electronics,95.3,7.3,5.94,14.0,7.5,Yes,No,High School,55.0,58.0,32.0,,Pass
+STU0211,Other,23.0,Electronics,94.3,17.4,9.53,14.0,4.7,,No,Postgraduate,73.0,96.0,47.0,76.0,Pass
+STU0212,Male,19.0,Civil,63.6,31.5,5.52,6.0,8.2,No,Yes,Graduate,23.0,29.0,72.0,52.0,Pass
+STU0213,Female,20.0,Computer Science,97.7,26.4,,7.0,5.9,Yes,No,High School,90.0,63.0,57.0,70.0,Pass
+STU0214,Male,19.0,Mechanical,72.4,,5.57,4.0,7.8,Yes,Yes,School,47.0,76.0,,61.0,Pass
+STU0215,Male,19.0,Mechanical,98.5,18.7,9.46,14.0,4.4,No,,High School,100.0,76.0,63.0,90.0,Pass
+STU0216,Male,24.0,Electronics,60.7,26.6,7.05,8.0,8.3,No,No,Graduate,70.0,95.0,69.0,79.0,Pass
+STU0217,Female,21.0,AI & Data Science,56.6,19.9,5.3,2.0,7.9,No,Yes,High School,21.0,35.0,92.0,54.0,Pass
+STU0218,Male,19.0,Civil,95.0,27.0,5.2,1.0,5.8,Yes,No,School,77.0,67.0,69.0,72.0,Pass
+STU0219,Male,22.0,Computer Science,87.8,2.5,4.03,15.0,9.7,No,Yes,Postgraduate,37.0,58.0,39.0,51.0,Pass
+STU0220,Male,20.0,Civil,74.4,21.3,9.39,8.0,10.0,No,Yes,High School,51.0,20.0,34.0,48.0,Pass
+STU0221,Male,19.0,IT,89.4,17.9,9.52,13.0,4.4,Yes,Yes,High School,80.0,26.0,43.0,41.0,Pass
+STU0222,Male,19.0,Computer Science,80.8,17.9,7.48,3.0,6.3,Yes,No,High School,31.0,79.0,54.0,63.0,Pass
+STU0223,Female,23.0,Electronics,80.5,3.4,5.02,11.0,8.4,Yes,No,High School,20.0,78.0,20.0,59.0,Pass
+STU0224,Female,17.0,Computer Science,56.1,2.9,9.12,1.0,5.4,Yes,No,Postgraduate,54.0,43.0,84.0,73.0,Pass
+STU0225,Female,24.0,AI & Data Science,61.8,29.2,4.31,,,Yes,Yes,Graduate,94.0,75.0,81.0,77.0,Pass
+STU0226,Male,19.0,Electronics,75.8,12.1,5.83,8.0,5.5,No,Yes,School,32.0,85.0,90.0,75.0,Pass
+STU0227,Male,20.0,Civil,93.1,9.1,4.9,9.0,4.3,Yes,Yes,Postgraduate,34.0,99.0,41.0,66.0,Pass
+STU0228,Male,17.0,AI & Data Science,89.0,13.2,4.07,9.0,7.6,Yes,No,Postgraduate,40.0,52.0,35.0,51.0,Pass
+STU0229,Female,21.0,Mechanical,90.7,26.6,,6.0,5.5,No,No,Graduate,,44.0,90.0,80.0,Pass
+STU0230,Female,19.0,AI & Data Science,73.8,19.3,6.92,15.0,4.6,Yes,Yes,Postgraduate,62.0,31.0,25.0,49.0,Pass
+STU0231,Male,17.0,IT,89.4,4.3,9.4,14.0,4.4,No,Yes,Graduate,88.0,71.0,41.0,72.0,Pass
+STU0232,Female,23.0,AI & Data Science,69.5,24.7,9.74,9.0,7.5,Yes,No,High School,55.0,,81.0,66.0,Pass
+STU0233,Male,17.0,IT,79.3,17.4,7.43,0.0,6.4,Yes,No,Graduate,81.0,67.0,47.0,73.0,Pass
+STU0234,Female,22.0,IT,83.1,19.3,7.64,12.0,4.6,Yes,Yes,Postgraduate,62.0,99.0,90.0,81.0,Pass
+STU0235,Male,20.0,Mechanical,65.0,26.0,8.96,6.0,7.5,No,Yes,High School,78.0,56.0,,65.0,Pass
+STU0236,Female,23.0,IT,57.3,5.9,5.16,5.0,6.2,No,No,High School,60.0,99.0,39.0,60.0,Pass
+STU0237,Male,17.0,Civil,,27.3,8.82,9.0,7.7,Yes,No,Postgraduate,35.0,52.0,35.0,51.0,Pass
+STU0238,Female,,Mechanical,79.9,8.2,8.92,8.0,7.0,Yes,Yes,Graduate,75.0,82.0,96.0,89.0,Pass
+STU0239,Male,,Computer Science,97.3,32.9,7.19,12.0,6.8,No,No,High School,90.0,29.0,40.0,49.0,Pass
+STU0240,Female,17.0,Electronics,65.2,19.7,5.29,2.0,5.0,Yes,No,Postgraduate,49.0,82.0,70.0,63.0,Pass
+STU0241,Male,24.0,,95.6,29.2,7.79,8.0,7.8,No,No,Graduate,62.0,21.0,22.0,38.0,Fail
+STU0242,Female,24.0,,55.6,18.3,7.04,,6.6,No,Yes,Postgraduate,40.0,31.0,62.0,47.0,Pass
+STU0243,Female,20.0,IT,69.4,11.0,7.26,3.0,7.9,Yes,No,Postgraduate,,43.0,64.0,57.0,Pass
+STU0244,Male,,IT,56.4,22.0,8.07,7.0,8.5,Yes,No,Graduate,68.0,46.0,52.0,57.0,Pass
+STU0245,Male,20.0,Mechanical,99.8,1.5,7.35,10.0,9.0,No,Yes,Graduate,32.0,70.0,41.0,64.0,Pass
+STU0246,Male,22.0,Computer Science,56.2,29.4,4.46,14.0,5.2,Yes,Yes,Graduate,56.0,90.0,47.0,61.0,Pass
+STU0247,Male,17.0,Electronics,89.5,31.4,7.92,13.0,5.8,Yes,No,Postgraduate,60.0,27.0,49.0,53.0,Pass
+STU0248,Female,20.0,Electronics,85.0,16.5,8.52,6.0,4.2,Yes,Yes,High School,69.0,85.0,38.0,74.0,Pass
+STU0249,Male,19.0,,91.9,17.8,8.64,1.0,7.0,Yes,Yes,School,50.0,89.0,65.0,76.0,Pass
+STU0250,Female,23.0,AI & Data Science,65.3,32.7,7.43,15.0,6.5,No,No,High School,47.0,24.0,43.0,55.0,Pass
+STU0251,Male,21.0,Electronics,94.9,22.4,7.13,2.0,6.8,Yes,No,School,40.0,86.0,50.0,69.0,Pass
+STU0252,Female,18.0,AI & Data Science,93.8,10.9,9.29,9.0,8.4,No,No,School,73.0,33.0,88.0,77.0,Pass
+STU0253,Male,18.0,Civil,88.5,16.4,9.56,,7.4,Yes,No,,81.0,38.0,,61.0,Pass
+STU0254,Male,23.0,Mechanical,77.1,28.4,9.37,3.0,4.4,No,No,High School,57.0,44.0,69.0,59.0,Pass
+STU0255,Male,20.0,Electronics,81.2,18.0,6.83,12.0,8.5,No,Yes,High School,72.0,84.0,67.0,76.0,Pass
+STU0256,Female,23.0,Mechanical,88.3,9.1,8.03,4.0,5.5,Yes,No,School,96.0,51.0,50.0,68.0,Pass
+STU0257,Other,20.0,AI & Data Science,62.5,28.9,4.19,15.0,9.2,Yes,,Graduate,,63.0,22.0,48.0,Pass
+STU0258,Female,20.0,Computer Science,95.2,8.8,5.02,7.0,7.9,No,No,School,40.0,,40.0,44.0,Pass
+STU0259,Female,24.0,IT,77.6,34.7,4.07,6.0,7.1,No,No,Postgraduate,40.0,48.0,74.0,48.0,Pass
+STU0260,Female,20.0,AI & Data Science,61.1,14.4,9.36,12.0,4.0,No,Yes,School,64.0,22.0,47.0,,Pass
+STU0261,Male,23.0,IT,78.8,25.0,7.45,15.0,9.1,Yes,No,School,37.0,81.0,89.0,67.0,Pass
+STU0262,Male,19.0,Civil,77.4,2.1,5.35,2.0,8.3,No,No,School,26.0,65.0,91.0,56.0,Pass
+STU0263,Female,21.0,Civil,85.3,18.9,7.92,12.0,4.6,No,No,High School,22.0,25.0,67.0,45.0,Pass
+STU0264,Female,24.0,Computer Science,99.6,6.5,8.8,13.0,9.3,Yes,Yes,School,81.0,68.0,48.0,71.0,Pass
+STU0265,Female,17.0,IT,61.1,5.0,4.62,1.0,6.1,No,Yes,School,81.0,76.0,39.0,62.0,Pass
+STU0266,Female,22.0,Electronics,,3.6,8.44,6.0,9.9,No,No,School,66.0,,70.0,67.0,Pass
+STU0267,Female,23.0,Civil,99.9,17.7,,7.0,4.7,No,Yes,School,71.0,46.0,66.0,61.0,Pass
+STU0268,Male,22.0,,94.3,24.6,4.24,0.0,4.2,Yes,No,Graduate,42.0,82.0,68.0,55.0,Pass
+STU0269,Female,23.0,IT,85.6,2.8,9.74,15.0,8.4,No,Yes,High School,39.0,37.0,87.0,50.0,Pass
+STU0270,Male,23.0,AI & Data Science,75.8,29.1,8.1,7.0,7.9,No,No,High School,41.0,62.0,50.0,61.0,Pass
+STU0271,Female,20.0,Electronics,74.7,9.3,5.26,5.0,5.4,No,No,School,26.0,82.0,78.0,61.0,Pass
+STU0272,Male,20.0,IT,,26.8,9.64,13.0,8.0,No,Yes,School,80.0,20.0,57.0,60.0,Pass
+STU0273,Female,18.0,IT,59.7,15.1,4.74,13.0,7.3,Yes,Yes,Postgraduate,38.0,22.0,80.0,33.0,Fail
+STU0274,Male,21.0,Electronics,60.3,8.4,5.65,3.0,6.4,Yes,No,Graduate,20.0,30.0,33.0,26.0,Fail
+STU0275,Female,19.0,IT,79.7,8.5,4.15,7.0,4.6,No,No,School,,31.0,91.0,56.0,Pass
+STU0276,Female,24.0,Mechanical,59.0,34.1,5.22,15.0,7.7,No,Yes,School,51.0,55.0,95.0,63.0,Pass
+STU0277,Other,20.0,Electronics,84.2,33.9,4.35,6.0,7.4,No,No,Graduate,90.0,32.0,61.0,59.0,Pass
+STU0278,Male,21.0,IT,66.0,30.0,4.21,2.0,8.3,No,No,Graduate,20.0,90.0,33.0,50.0,Pass
+STU0279,Male,18.0,Mechanical,85.8,21.0,6.19,5.0,7.6,No,No,School,93.0,65.0,78.0,77.0,Pass
+STU0280,Male,24.0,Civil,,9.3,4.07,5.0,9.9,No,Yes,School,86.0,100.0,33.0,73.0,Pass
+STU0281,Male,18.0,IT,90.9,33.6,9.25,14.0,8.7,,Yes,School,57.0,93.0,84.0,78.0,Pass
+STU0282,Male,21.0,Mechanical,66.2,32.1,8.78,0.0,9.8,No,Yes,Graduate,67.0,29.0,40.0,48.0,Pass
+STU0283,Male,23.0,IT,80.8,7.2,6.81,3.0,4.8,No,Yes,Postgraduate,95.0,60.0,,71.0,Pass
+STU0284,Female,23.0,IT,94.4,,5.67,11.0,4.6,No,No,School,25.0,80.0,39.0,58.0,Pass
+STU0285,Female,24.0,Computer Science,82.5,27.9,8.93,2.0,7.3,Yes,No,Graduate,24.0,58.0,86.0,58.0,Pass
+STU0286,Female,22.0,Civil,92.3,21.2,5.47,1.0,8.5,Yes,Yes,High School,82.0,73.0,67.0,79.0,Pass
+STU0287,Male,23.0,Civil,68.2,31.2,8.57,7.0,5.7,No,No,Graduate,82.0,96.0,40.0,83.0,Pass
+STU0288,Male,17.0,Electronics,88.4,17.1,7.42,6.0,5.9,Yes,Yes,High School,41.0,88.0,89.0,67.0,Pass
+STU0289,Male,20.0,Civil,57.9,9.6,5.38,2.0,8.2,No,No,Graduate,93.0,20.0,44.0,50.0,Pass
+STU0290,Male,18.0,IT,89.4,16.2,8.5,14.0,9.9,Yes,Yes,,72.0,75.0,94.0,92.0,Pass
+STU0291,Female,20.0,Computer Science,84.2,27.6,7.69,13.0,7.7,Yes,Yes,School,88.0,37.0,60.0,69.0,Pass
+STU0292,Male,19.0,Computer Science,94.7,13.7,6.68,3.0,6.5,No,Yes,School,79.0,25.0,56.0,51.0,Pass
+STU0293,Female,17.0,Civil,87.6,30.5,9.44,10.0,7.7,Yes,Yes,Graduate,82.0,41.0,39.0,73.0,Pass
+STU0294,,18.0,IT,89.2,11.8,5.23,12.0,6.7,No,No,,94.0,51.0,90.0,67.0,Pass
+STU0295,Female,20.0,AI & Data Science,75.9,2.6,4.5,5.0,5.5,Yes,Yes,School,96.0,97.0,37.0,70.0,Pass
+STU0296,Female,18.0,IT,85.4,12.3,7.88,10.0,5.1,Yes,No,,44.0,75.0,40.0,57.0,Pass
+STU0297,Female,17.0,Electronics,83.5,6.4,8.04,12.0,5.6,Yes,No,School,94.0,46.0,85.0,80.0,Pass
+STU0298,Male,19.0,Civil,79.4,5.4,8.13,3.0,9.7,Yes,Yes,School,92.0,63.0,27.0,65.0,Pass
+STU0299,Female,21.0,Civil,92.9,2.9,8.66,0.0,5.8,Yes,No,School,57.0,100.0,25.0,,Pass
+STU0300,,17.0,Computer Science,87.0,30.2,5.1,11.0,4.0,Yes,No,High School,48.0,85.0,30.0,56.0,Pass
+STU0301,Male,17.0,Computer Science,57.6,32.1,5.87,12.0,9.8,No,No,School,24.0,77.0,26.0,47.0,Pass
+STU0302,Male,21.0,Computer Science,58.4,21.5,9.92,3.0,8.0,Yes,,Graduate,99.0,58.0,74.0,77.0,Pass
+STU0303,Female,22.0,Electronics,55.2,,9.62,12.0,,Yes,No,School,22.0,24.0,100.0,61.0,Pass
+STU0304,Female,17.0,Computer Science,68.0,7.6,4.16,2.0,7.3,Yes,No,School,72.0,81.0,51.0,68.0,Pass
+STU0305,Male,21.0,Computer Science,96.9,26.9,9.54,13.0,7.9,No,No,Postgraduate,88.0,53.0,26.0,62.0,Pass
+STU0306,Male,17.0,AI & Data Science,70.8,24.8,8.74,1.0,7.5,No,Yes,Postgraduate,80.0,40.0,48.0,60.0,Pass
+STU0307,Male,17.0,IT,67.3,28.6,8.56,4.0,,No,No,Postgraduate,99.0,74.0,57.0,78.0,Pass
+STU0308,Male,18.0,IT,60.0,18.6,4.6,7.0,5.0,,Yes,High School,97.0,39.0,43.0,59.0,Pass
+STU0309,Male,,AI & Data Science,80.3,32.3,5.8,2.0,7.3,Yes,Yes,High School,42.0,84.0,69.0,69.0,Pass
+STU0310,Female,24.0,Mechanical,67.2,17.6,4.22,,8.8,Yes,Yes,Postgraduate,45.0,42.0,65.0,51.0,Pass
+STU0311,Male,18.0,Civil,58.2,17.2,6.03,1.0,5.1,Yes,No,Postgraduate,47.0,97.0,46.0,72.0,Pass
+STU0312,Female,18.0,IT,86.9,24.9,8.92,10.0,6.9,Yes,No,School,46.0,97.0,28.0,67.0,Pass
+STU0313,Male,17.0,IT,59.2,7.5,7.83,0.0,6.5,No,Yes,School,30.0,55.0,57.0,47.0,Pass
+STU0314,Female,19.0,Mechanical,76.9,33.9,8.54,7.0,7.0,No,Yes,School,22.0,30.0,96.0,48.0,Pass
+STU0315,Male,23.0,AI & Data Science,,2.6,4.37,3.0,7.6,Yes,Yes,,29.0,95.0,85.0,69.0,Pass
+STU0316,Female,24.0,Electronics,57.9,26.1,4.61,4.0,4.5,No,Yes,High School,21.0,98.0,55.0,61.0,Pass
+STU0317,Female,21.0,Mechanical,93.1,14.8,9.09,14.0,5.3,No,Yes,Postgraduate,59.0,42.0,76.0,60.0,Pass
+STU0318,Male,17.0,IT,78.6,31.0,5.75,5.0,7.1,Yes,Yes,Graduate,86.0,50.0,32.0,43.0,Pass
+STU0319,Female,20.0,Civil,90.8,21.0,8.64,5.0,4.2,Yes,No,School,92.0,23.0,21.0,42.0,Pass
+STU0320,Male,19.0,Mechanical,76.6,24.1,8.0,8.0,5.9,Yes,Yes,High School,67.0,89.0,68.0,83.0,Pass
+STU0321,Male,21.0,Civil,84.1,5.6,6.65,0.0,4.2,No,No,Postgraduate,20.0,33.0,49.0,37.0,Fail
+STU0322,Male,21.0,Mechanical,75.5,33.4,5.72,,9.2,Yes,No,,65.0,61.0,36.0,51.0,Pass
+STU0323,Female,,AI & Data Science,74.8,10.1,4.83,6.0,9.8,No,No,School,40.0,79.0,89.0,69.0,Pass
+STU0324,Male,24.0,Computer Science,84.2,3.3,9.01,11.0,7.1,Yes,No,School,91.0,86.0,85.0,87.0,Pass
+STU0325,Male,24.0,Mechanical,59.5,23.4,4.8,8.0,4.3,No,Yes,High School,70.0,38.0,55.0,,Pass
+STU0326,Male,21.0,Computer Science,93.7,12.6,7.95,13.0,6.4,Yes,Yes,High School,62.0,74.0,26.0,63.0,Pass
+STU0327,Female,20.0,Civil,80.3,20.0,9.91,7.0,4.5,Yes,Yes,Graduate,100.0,46.0,55.0,72.0,Pass
+STU0328,Female,19.0,IT,63.5,2.4,6.19,4.0,9.3,Yes,Yes,School,75.0,76.0,81.0,73.0,Pass
+STU0329,Female,17.0,Civil,80.2,1.0,4.21,2.0,8.7,No,Yes,Postgraduate,36.0,93.0,22.0,56.0,Pass
+STU0330,Male,17.0,Electronics,55.3,10.8,8.51,12.0,8.8,Yes,No,High School,44.0,59.0,45.0,49.0,Pass
+STU0331,Male,21.0,Electronics,79.9,14.9,7.32,11.0,9.0,Yes,Yes,Postgraduate,34.0,95.0,43.0,61.0,Pass
+STU0332,,21.0,Computer Science,80.3,24.8,8.5,13.0,8.1,Yes,No,Postgraduate,36.0,70.0,,55.0,Pass
+STU0333,Male,24.0,AI & Data Science,82.5,5.4,8.9,3.0,8.5,No,Yes,High School,53.0,89.0,92.0,87.0,Pass
+STU0334,Male,20.0,Mechanical,87.3,20.3,6.98,10.0,8.9,No,No,High School,42.0,62.0,97.0,70.0,Pass
+STU0335,Other,18.0,AI & Data Science,96.4,26.7,7.66,13.0,7.3,Yes,No,Postgraduate,62.0,62.0,69.0,76.0,Pass
+STU0336,Male,23.0,Civil,74.5,4.7,4.92,8.0,9.0,No,Yes,High School,23.0,99.0,21.0,47.0,Pass
+STU0337,Male,22.0,Civil,90.8,8.8,7.55,12.0,5.8,Yes,Yes,Postgraduate,79.0,64.0,63.0,63.0,Pass
+STU0338,Male,24.0,,76.6,34.9,4.69,7.0,9.1,Yes,No,Graduate,64.0,42.0,47.0,48.0,Pass
+STU0339,Male,17.0,Civil,77.4,32.5,7.74,6.0,8.3,No,No,Graduate,26.0,93.0,91.0,78.0,Pass
+STU0340,Female,18.0,Civil,,29.5,5.84,13.0,8.6,No,Yes,School,44.0,92.0,56.0,65.0,Pass
+STU0341,Male,18.0,Civil,66.6,26.3,4.44,0.0,8.8,,No,High School,67.0,78.0,52.0,57.0,Pass
+STU0342,Male,24.0,Computer Science,90.1,10.9,8.82,7.0,6.0,Yes,No,High School,27.0,41.0,23.0,49.0,Pass
+STU0343,Female,22.0,AI & Data Science,97.8,15.9,5.72,4.0,7.0,Yes,No,School,55.0,95.0,82.0,73.0,Pass
+STU0344,Male,17.0,Mechanical,65.2,23.3,5.97,3.0,7.7,Yes,No,Postgraduate,68.0,66.0,76.0,74.0,Pass
+STU0345,Male,,IT,98.4,22.1,5.67,11.0,9.0,Yes,Yes,Graduate,47.0,65.0,82.0,,Pass
+STU0346,Female,24.0,Computer Science,59.8,33.8,7.59,,6.5,Yes,No,High School,25.0,65.0,86.0,53.0,Pass
+STU0347,Female,21.0,Mechanical,67.4,2.0,8.9,10.0,4.3,Yes,No,Postgraduate,42.0,48.0,39.0,60.0,Pass
+STU0348,Female,20.0,Civil,64.5,11.5,5.22,4.0,5.9,No,Yes,Graduate,32.0,92.0,53.0,61.0,Pass
+STU0349,Male,18.0,IT,95.9,31.3,,6.0,6.5,Yes,Yes,School,47.0,30.0,98.0,60.0,Pass
+STU0350,Male,20.0,AI & Data Science,68.3,12.8,8.74,9.0,,Yes,Yes,Postgraduate,66.0,,42.0,56.0,Pass
+STU0351,Female,17.0,IT,,17.6,5.11,12.0,,Yes,Yes,Postgraduate,69.0,69.0,48.0,65.0,Pass
+STU0352,Female,20.0,Mechanical,79.4,26.6,6.54,1.0,5.8,No,Yes,High School,22.0,23.0,54.0,38.0,Fail
+STU0353,Male,,Mechanical,85.8,3.1,4.92,10.0,8.0,Yes,No,High School,91.0,79.0,78.0,76.0,Pass
+STU0354,Other,23.0,Mechanical,93.3,29.3,8.38,12.0,8.8,,No,Graduate,58.0,33.0,71.0,56.0,Pass
+STU0355,Female,18.0,Electronics,91.9,28.2,9.77,9.0,8.3,Yes,Yes,Postgraduate,64.0,95.0,37.0,69.0,Pass
+STU0356,Female,24.0,AI & Data Science,98.9,9.7,8.35,2.0,8.8,No,Yes,Graduate,37.0,57.0,35.0,55.0,Pass
+STU0357,Female,17.0,Computer Science,87.3,9.5,9.26,12.0,5.2,,No,School,80.0,61.0,81.0,76.0,Pass
+STU0358,Male,20.0,Electronics,66.8,10.5,9.57,,5.0,Yes,No,High School,46.0,52.0,27.0,49.0,Pass
+STU0359,Male,20.0,Civil,78.1,12.5,7.97,4.0,9.6,No,Yes,Postgraduate,52.0,75.0,,72.0,Pass
+STU0360,Female,23.0,Electronics,58.5,26.8,9.77,11.0,4.5,Yes,No,High School,95.0,53.0,38.0,69.0,Pass
+STU0361,,18.0,AI & Data Science,60.8,12.9,8.19,0.0,5.9,Yes,Yes,School,86.0,32.0,28.0,54.0,Pass
+STU0362,Female,21.0,Electronics,73.7,10.3,4.09,12.0,5.2,Yes,Yes,Graduate,34.0,42.0,21.0,38.0,Fail
+STU0363,Female,23.0,Mechanical,97.1,28.1,7.41,13.0,7.4,Yes,Yes,School,78.0,54.0,45.0,,Pass
+STU0364,Male,20.0,Computer Science,92.8,27.1,7.77,10.0,7.2,No,Yes,Graduate,78.0,49.0,64.0,63.0,Pass
+STU0365,Male,23.0,AI & Data Science,83.1,17.2,7.73,12.0,6.8,Yes,Yes,High School,26.0,55.0,77.0,55.0,Pass
+STU0366,Female,22.0,Electronics,85.7,22.9,7.92,4.0,7.6,Yes,No,Postgraduate,61.0,50.0,79.0,66.0,Pass
+STU0367,Male,17.0,IT,74.1,10.4,6.2,13.0,7.6,Yes,Yes,School,50.0,85.0,31.0,65.0,Pass
+STU0368,Male,20.0,Computer Science,56.3,24.0,6.06,7.0,9.7,No,,,65.0,20.0,40.0,34.0,Fail
+STU0369,Male,18.0,,64.2,4.8,4.72,,6.5,No,Yes,School,32.0,97.0,31.0,55.0,Pass
+STU0370,Female,17.0,Mechanical,87.1,16.8,9.85,14.0,4.2,No,No,School,88.0,87.0,95.0,91.0,Pass
+STU0371,Male,23.0,Mechanical,78.2,18.8,9.55,,5.9,No,Yes,High School,90.0,30.0,64.0,66.0,Pass
+STU0372,Female,18.0,Civil,78.9,13.7,8.01,11.0,8.9,Yes,No,Graduate,64.0,76.0,86.0,74.0,Pass
+STU0373,Male,23.0,AI & Data Science,72.4,14.5,5.83,6.0,7.3,No,Yes,Graduate,82.0,54.0,59.0,58.0,Pass
+STU0374,Male,18.0,IT,64.3,20.0,7.22,14.0,9.0,Yes,Yes,School,93.0,72.0,63.0,,Pass
+STU0375,Female,22.0,Computer Science,77.4,10.0,6.06,4.0,7.0,No,No,School,49.0,25.0,95.0,48.0,Pass
+STU0376,Female,,Civil,94.7,8.1,4.55,2.0,9.3,No,Yes,School,54.0,47.0,97.0,62.0,Pass
+STU0377,Female,17.0,Computer Science,81.7,34.6,9.68,10.0,6.4,Yes,Yes,High School,,30.0,30.0,49.0,Pass
+STU0378,Male,22.0,Electronics,77.4,6.4,6.59,1.0,4.9,No,No,Graduate,31.0,100.0,62.0,75.0,Pass
+STU0379,Male,22.0,IT,57.5,5.7,6.96,15.0,4.5,No,No,High School,24.0,67.0,37.0,39.0,Fail
+STU0380,Male,18.0,Electronics,76.0,34.7,9.98,3.0,9.9,,Yes,Graduate,26.0,88.0,46.0,59.0,Pass
+STU0381,Male,22.0,Computer Science,75.4,12.5,5.08,10.0,6.1,No,No,Postgraduate,53.0,39.0,44.0,39.0,Fail
+STU0382,Female,21.0,Civil,62.3,21.8,5.58,2.0,5.0,Yes,No,Graduate,23.0,54.0,65.0,52.0,Pass
+STU0383,,23.0,Electronics,58.9,25.5,5.33,15.0,,Yes,Yes,Postgraduate,79.0,84.0,40.0,70.0,Pass
+STU0384,Female,24.0,Mechanical,95.7,18.4,6.13,7.0,7.8,Yes,No,Postgraduate,30.0,25.0,51.0,42.0,Pass
+STU0385,Female,21.0,Electronics,92.0,16.0,8.52,11.0,9.5,Yes,No,High School,62.0,41.0,73.0,62.0,Pass
+STU0386,Female,18.0,Electronics,85.1,19.6,6.69,15.0,9.0,Yes,No,School,43.0,45.0,97.0,58.0,Pass
+STU0387,Female,20.0,AI & Data Science,,,7.52,3.0,8.7,Yes,No,High School,79.0,76.0,86.0,80.0,Pass
+STU0388,Male,24.0,Electronics,73.9,6.9,4.17,10.0,6.4,Yes,No,High School,66.0,24.0,32.0,37.0,Fail
+STU0389,Male,19.0,IT,87.8,11.5,7.24,14.0,7.2,No,Yes,Graduate,32.0,25.0,74.0,51.0,Pass
+STU0390,Female,18.0,Mechanical,63.4,8.5,5.94,13.0,7.5,Yes,No,High School,75.0,61.0,93.0,69.0,Pass
+STU0391,Female,20.0,Mechanical,68.8,31.9,4.57,15.0,8.4,No,No,Postgraduate,59.0,,45.0,59.0,Pass
+STU0392,Female,19.0,Mechanical,89.6,10.1,7.54,8.0,9.2,No,Yes,Graduate,59.0,76.0,97.0,79.0,Pass
+STU0393,Female,20.0,Electronics,99.8,6.2,7.11,12.0,8.8,Yes,No,Postgraduate,71.0,79.0,83.0,73.0,Pass
+STU0394,Female,22.0,Computer Science,55.9,18.1,9.14,8.0,8.3,Yes,No,Graduate,51.0,20.0,62.0,50.0,Pass
+STU0395,Male,21.0,Electronics,66.5,2.1,8.14,12.0,6.5,Yes,No,School,59.0,63.0,46.0,66.0,Pass
+STU0396,Female,20.0,Computer Science,95.8,3.4,6.71,0.0,5.2,No,No,Graduate,42.0,62.0,,63.0,Pass
+STU0397,Female,17.0,IT,55.9,14.7,7.22,10.0,9.8,Yes,Yes,Graduate,44.0,100.0,40.0,66.0,Pass
+STU0398,Female,19.0,Electronics,99.4,23.2,9.39,9.0,8.4,No,Yes,Postgraduate,76.0,48.0,59.0,64.0,Pass
+STU0399,Female,22.0,,61.0,3.4,6.96,3.0,8.3,Yes,No,Graduate,69.0,87.0,93.0,79.0,Pass
+STU0400,Male,19.0,Computer Science,62.9,4.5,5.23,,8.8,,Yes,School,69.0,22.0,80.0,52.0,Pass
+STU0401,Male,22.0,Computer Science,75.2,7.9,8.2,3.0,6.7,Yes,Yes,School,65.0,65.0,26.0,57.0,Pass
+STU0402,Male,,IT,85.8,7.2,4.08,15.0,6.0,Yes,Yes,Postgraduate,37.0,65.0,90.0,63.0,Pass
+STU0403,Male,24.0,Mechanical,66.5,34.2,4.2,7.0,8.6,No,No,School,65.0,33.0,59.0,65.0,Pass
+STU0404,Female,20.0,,92.3,17.2,7.05,,8.3,Yes,Yes,High School,,45.0,21.0,64.0,Pass
+STU0405,Female,19.0,Electronics,61.7,7.3,7.18,0.0,4.4,No,No,School,65.0,57.0,60.0,65.0,Pass
+STU0406,Female,24.0,Civil,67.7,28.8,8.12,14.0,7.1,Yes,Yes,High School,86.0,64.0,84.0,77.0,Pass
+STU0407,Other,20.0,Electronics,91.3,30.3,5.27,14.0,6.4,Yes,No,Postgraduate,92.0,43.0,67.0,62.0,Pass
+STU0408,Male,22.0,Computer Science,60.8,31.5,4.94,9.0,9.5,No,Yes,Graduate,100.0,93.0,68.0,85.0,Pass
+STU0409,Male,18.0,Computer Science,81.5,28.5,6.42,3.0,7.5,Yes,No,Graduate,44.0,75.0,86.0,70.0,Pass
+STU0410,Other,20.0,IT,55.5,5.3,7.32,5.0,6.1,,No,School,70.0,22.0,62.0,55.0,Pass
+STU0411,Male,23.0,Civil,55.1,22.1,9.61,13.0,9.1,No,No,High School,67.0,86.0,93.0,100.0,Pass
+STU0412,Male,,Civil,79.8,3.0,8.45,3.0,9.0,Yes,No,Postgraduate,,72.0,96.0,63.0,Pass
+STU0413,Male,17.0,AI & Data Science,58.2,1.6,4.15,12.0,8.9,No,No,School,21.0,30.0,75.0,35.0,Fail
+STU0414,Female,21.0,Electronics,89.5,30.8,7.12,15.0,9.0,No,Yes,,25.0,76.0,73.0,60.0,Pass
+STU0415,Female,18.0,Civil,97.8,11.7,6.92,10.0,5.5,No,No,Graduate,95.0,73.0,92.0,79.0,Pass
+STU0416,Male,24.0,Civil,61.6,15.7,5.7,9.0,4.7,Yes,No,School,33.0,96.0,67.0,69.0,Pass
+STU0417,Female,22.0,IT,95.3,1.9,7.13,12.0,5.4,Yes,Yes,High School,28.0,88.0,61.0,62.0,Pass
+STU0418,Male,24.0,Civil,81.2,7.8,8.56,11.0,7.1,Yes,No,School,49.0,64.0,,69.0,Pass
+STU0419,Female,19.0,Computer Science,90.0,28.1,8.48,,5.6,Yes,No,High School,93.0,68.0,64.0,77.0,Pass
+STU0420,Female,24.0,Civil,71.7,2.8,,2.0,4.9,No,Yes,Postgraduate,82.0,97.0,63.0,85.0,Pass
+STU0421,Male,22.0,Mechanical,68.7,7.1,7.68,3.0,7.6,Yes,Yes,High School,64.0,35.0,66.0,52.0,Pass
+STU0422,Male,18.0,AI & Data Science,95.6,29.3,6.23,4.0,7.5,Yes,No,Postgraduate,87.0,51.0,39.0,63.0,Pass
+STU0423,Male,20.0,Computer Science,69.2,30.8,9.47,8.0,6.7,Yes,No,High School,60.0,59.0,43.0,65.0,Pass
+STU0424,Female,21.0,Mechanical,84.4,23.5,7.17,15.0,6.0,No,Yes,Graduate,67.0,44.0,23.0,47.0,Pass
+STU0425,Male,22.0,Electronics,69.7,34.0,5.05,13.0,,Yes,,Graduate,100.0,100.0,92.0,91.0,Pass
+STU0426,Male,18.0,Computer Science,56.8,17.9,7.93,10.0,7.2,No,Yes,Graduate,87.0,54.0,98.0,69.0,Pass
+STU0427,,23.0,Civil,65.9,30.4,5.68,5.0,4.7,No,No,High School,81.0,63.0,100.0,77.0,Pass
+STU0428,Other,21.0,Civil,67.2,13.2,6.87,1.0,7.0,Yes,,School,82.0,56.0,21.0,56.0,Pass
+STU0429,Female,23.0,Electronics,60.9,14.5,6.47,13.0,8.5,Yes,Yes,High School,80.0,67.0,83.0,73.0,Pass
+STU0430,Male,21.0,Mechanical,68.5,15.7,5.79,1.0,8.6,No,Yes,Graduate,26.0,64.0,53.0,53.0,Pass
+STU0431,Female,20.0,Civil,80.1,25.6,8.09,13.0,7.3,Yes,No,Postgraduate,71.0,45.0,69.0,56.0,Pass
+STU0432,Female,22.0,Computer Science,85.0,30.4,4.85,1.0,6.2,No,Yes,School,22.0,53.0,100.0,47.0,Pass
+STU0433,Male,21.0,IT,99.1,9.6,8.35,7.0,4.4,,Yes,Graduate,39.0,20.0,58.0,45.0,Pass
+STU0434,Female,22.0,AI & Data Science,87.6,1.8,8.22,12.0,9.9,No,Yes,,42.0,90.0,85.0,77.0,Pass
+STU0435,,24.0,Civil,56.7,19.8,7.46,8.0,9.3,Yes,No,School,77.0,49.0,55.0,64.0,Pass
+STU0436,Female,23.0,AI & Data Science,77.0,3.6,8.07,1.0,8.7,No,No,Graduate,99.0,74.0,74.0,83.0,Pass
+STU0437,Female,20.0,AI & Data Science,84.0,31.0,5.41,13.0,8.4,Yes,Yes,School,52.0,37.0,30.0,38.0,Fail
+STU0438,Male,24.0,AI & Data Science,72.9,22.2,9.54,5.0,9.9,Yes,No,High School,76.0,80.0,46.0,,Pass
+STU0439,Male,22.0,Computer Science,98.8,30.4,5.82,1.0,6.8,No,No,High School,64.0,43.0,67.0,62.0,Pass
+STU0440,Male,18.0,Mechanical,64.7,32.9,7.83,8.0,9.4,No,Yes,Graduate,70.0,42.0,88.0,60.0,Pass
+STU0441,Male,18.0,IT,67.3,16.2,5.96,8.0,7.9,,No,School,,47.0,25.0,57.0,Pass
+STU0442,Male,22.0,Mechanical,55.0,17.1,4.23,3.0,5.6,No,No,Graduate,94.0,35.0,,53.0,Pass
+STU0443,Male,18.0,AI & Data Science,91.1,5.3,4.75,10.0,9.2,Yes,Yes,Postgraduate,28.0,28.0,100.0,43.0,Pass
+STU0444,Female,,Civil,75.5,3.8,7.48,14.0,6.5,No,No,Postgraduate,47.0,51.0,90.0,61.0,Pass
+STU0445,Male,20.0,IT,56.6,10.6,7.96,10.0,4.7,,Yes,School,76.0,26.0,83.0,56.0,Pass
+STU0446,Male,23.0,Electronics,88.2,34.9,6.09,12.0,5.7,Yes,Yes,High School,89.0,82.0,79.0,74.0,Pass
+STU0447,Male,20.0,Civil,93.5,14.6,8.01,6.0,6.9,Yes,Yes,Graduate,91.0,82.0,58.0,87.0,Pass
+STU0448,Male,24.0,AI & Data Science,61.0,11.1,4.52,5.0,6.6,Yes,Yes,School,48.0,58.0,,62.0,Pass
+STU0449,Female,20.0,AI & Data Science,80.5,7.6,6.07,6.0,7.0,No,Yes,School,53.0,56.0,35.0,53.0,Pass
+STU0450,Female,21.0,Civil,70.1,28.3,5.56,1.0,7.6,No,Yes,School,45.0,52.0,94.0,68.0,Pass
+STU0451,Male,24.0,AI & Data Science,88.6,24.2,4.3,5.0,7.8,Yes,,School,21.0,38.0,56.0,36.0,Fail
+STU0452,Male,23.0,IT,74.9,22.0,9.21,0.0,4.7,No,Yes,School,62.0,22.0,49.0,36.0,Fail
+STU0453,Female,18.0,Mechanical,73.7,34.6,4.39,14.0,7.0,No,,Graduate,58.0,94.0,87.0,70.0,Pass
+STU0454,Male,21.0,Mechanical,80.6,8.3,8.26,10.0,7.9,Yes,Yes,Graduate,20.0,21.0,56.0,40.0,Pass
+STU0455,Male,20.0,Electronics,58.7,10.4,7.93,8.0,10.0,Yes,No,,37.0,67.0,52.0,68.0,Pass
+STU0456,Male,24.0,Civil,61.2,24.3,6.95,11.0,4.1,No,Yes,Postgraduate,97.0,60.0,45.0,72.0,Pass
+STU0457,Male,20.0,Electronics,92.9,26.8,6.62,2.0,4.3,Yes,,High School,58.0,85.0,98.0,76.0,Pass
+STU0458,Female,22.0,Electronics,81.1,,8.09,6.0,7.0,Yes,No,Graduate,54.0,22.0,21.0,47.0,Pass
+STU0459,Female,24.0,Mechanical,79.9,25.3,5.65,,8.2,No,No,High School,43.0,52.0,87.0,60.0,Pass
+STU0460,Female,18.0,Civil,81.7,11.2,8.09,14.0,8.4,Yes,Yes,Graduate,86.0,91.0,25.0,75.0,Pass
+STU0461,Male,23.0,Computer Science,94.6,15.4,5.65,11.0,6.4,Yes,Yes,High School,67.0,31.0,29.0,44.0,Pass
+STU0462,Female,22.0,Computer Science,87.9,28.4,4.75,3.0,4.5,Yes,No,Graduate,57.0,75.0,71.0,63.0,Pass
+STU0463,Male,23.0,Mechanical,94.9,10.2,8.65,13.0,4.7,No,No,High School,52.0,39.0,36.0,52.0,Pass
+STU0464,Male,20.0,Mechanical,86.3,20.9,7.12,3.0,7.3,No,Yes,Graduate,75.0,46.0,51.0,74.0,Pass
+STU0465,Male,24.0,Mechanical,82.1,,9.16,2.0,4.7,No,Yes,Graduate,88.0,51.0,71.0,82.0,Pass
+STU0466,Male,24.0,Electronics,67.1,24.5,6.89,7.0,5.3,No,No,Graduate,91.0,77.0,84.0,86.0,Pass
+STU0467,Male,24.0,,94.5,25.1,7.43,5.0,4.7,No,Yes,Graduate,56.0,37.0,84.0,62.0,Pass
+STU0468,Male,17.0,AI & Data Science,69.6,28.7,,15.0,8.0,No,No,School,53.0,100.0,51.0,77.0,Pass
+STU0469,Male,21.0,AI & Data Science,76.3,12.6,5.3,10.0,8.3,Yes,Yes,High School,62.0,81.0,89.0,70.0,Pass
+STU0470,Male,22.0,Electronics,61.9,13.4,8.35,10.0,7.8,No,Yes,High School,89.0,50.0,24.0,,Pass
+STU0471,Other,24.0,Mechanical,91.0,21.2,8.7,12.0,8.1,No,No,School,43.0,80.0,70.0,65.0,Pass
+STU0472,Male,18.0,AI & Data Science,93.6,9.3,6.17,3.0,8.3,Yes,Yes,Graduate,32.0,25.0,59.0,33.0,Fail
+STU0473,,19.0,Computer Science,71.7,11.8,4.19,9.0,7.8,No,No,School,33.0,45.0,75.0,39.0,Fail
+STU0474,Male,23.0,Computer Science,64.4,28.6,9.48,7.0,9.5,No,Yes,Graduate,45.0,84.0,,69.0,Pass
+STU0475,,21.0,Mechanical,63.5,32.3,4.62,7.0,9.1,Yes,Yes,Graduate,59.0,48.0,73.0,50.0,Pass
+STU0476,Male,21.0,AI & Data Science,70.9,21.9,5.31,7.0,8.0,Yes,No,Graduate,33.0,96.0,23.0,59.0,Pass
+STU0477,Female,22.0,Mechanical,86.6,14.7,5.41,9.0,5.2,No,No,Graduate,81.0,35.0,25.0,48.0,Pass
+STU0478,Male,19.0,Electronics,74.7,32.3,9.04,9.0,9.3,Yes,No,High School,71.0,46.0,69.0,72.0,Pass
+STU0479,Male,22.0,Mechanical,56.1,1.3,9.11,1.0,7.1,Yes,Yes,Graduate,,36.0,49.0,42.0,Pass
+STU0480,Female,24.0,AI & Data Science,65.8,6.1,5.9,12.0,6.4,Yes,Yes,School,100.0,68.0,38.0,,Pass
+STU0481,Male,22.0,,65.1,15.3,7.35,12.0,8.9,Yes,No,High School,24.0,64.0,76.0,50.0,Pass
+STU0482,Male,21.0,Mechanical,62.3,11.3,4.87,2.0,,Yes,No,Postgraduate,70.0,23.0,48.0,47.0,Pass
+STU0483,Female,20.0,IT,70.5,16.4,7.03,9.0,,No,Yes,High School,58.0,32.0,28.0,48.0,Pass
+STU0484,Male,19.0,Electronics,73.8,2.8,9.6,9.0,6.5,No,,Postgraduate,53.0,80.0,95.0,78.0,Pass
+STU0485,Male,17.0,Civil,70.5,13.4,9.97,0.0,8.1,No,No,Graduate,69.0,87.0,98.0,84.0,Pass
+STU0486,Male,23.0,Civil,82.6,29.1,6.7,0.0,5.0,No,Yes,Graduate,61.0,75.0,87.0,76.0,Pass
+STU0487,Female,23.0,Civil,97.1,5.0,9.56,,8.6,No,No,School,52.0,60.0,76.0,67.0,Pass
+STU0488,Male,21.0,IT,,2.4,6.64,8.0,5.3,No,,Graduate,99.0,34.0,44.0,63.0,Pass
+STU0489,Male,19.0,Electronics,94.4,,4.33,3.0,5.4,Yes,Yes,Postgraduate,77.0,70.0,23.0,53.0,Pass
+STU0490,Female,21.0,IT,92.6,31.5,6.9,5.0,9.4,No,Yes,School,73.0,31.0,27.0,54.0,Pass
+STU0491,Male,17.0,Computer Science,55.2,12.0,7.54,4.0,5.8,Yes,No,,59.0,96.0,60.0,71.0,Pass
+STU0492,Female,18.0,IT,71.5,,4.74,11.0,6.0,,No,Postgraduate,70.0,77.0,87.0,73.0,Pass
+STU0493,Male,24.0,Computer Science,,1.1,7.03,15.0,7.9,No,No,High School,67.0,20.0,39.0,50.0,Pass
+STU0494,Female,22.0,IT,78.9,31.4,7.43,0.0,7.7,Yes,No,Graduate,29.0,33.0,74.0,48.0,Pass
+STU0495,Female,22.0,Electronics,,26.6,7.26,15.0,5.0,Yes,No,School,44.0,57.0,50.0,56.0,Pass
+STU0496,Male,18.0,Electronics,58.3,3.5,6.71,14.0,5.5,Yes,No,Postgraduate,93.0,45.0,52.0,56.0,Pass
+STU0497,Male,21.0,Computer Science,68.2,5.2,4.61,5.0,4.6,No,Yes,School,54.0,,84.0,59.0,Pass
+STU0498,Male,20.0,Electronics,65.6,28.2,9.49,3.0,6.4,Yes,Yes,Postgraduate,77.0,,70.0,,Pass
+STU0499,Male,22.0,Electronics,80.4,5.7,5.76,1.0,5.6,Yes,No,High School,89.0,72.0,,61.0,Pass
+STU0500,Male,21.0,Civil,76.6,3.1,5.55,13.0,8.8,Yes,No,Graduate,90.0,100.0,68.0,80.0,Pass
+STU0501,,21.0,IT,84.3,20.9,4.93,13.0,6.2,No,Yes,School,79.0,46.0,92.0,65.0,Pass
+STU0502,Female,23.0,Electronics,94.4,29.1,9.16,15.0,6.3,No,,Postgraduate,66.0,95.0,78.0,79.0,Pass
+STU0503,Female,23.0,AI & Data Science,68.6,34.5,6.27,15.0,4.7,Yes,Yes,Postgraduate,69.0,64.0,89.0,61.0,Pass
+STU0504,Male,19.0,Mechanical,93.8,23.7,8.57,7.0,7.5,Yes,No,Graduate,39.0,45.0,41.0,61.0,Pass
+STU0505,Female,17.0,Mechanical,87.7,12.4,,5.0,10.0,No,No,High School,97.0,34.0,97.0,67.0,Pass
+STU0506,Male,19.0,AI & Data Science,83.7,12.7,6.38,5.0,4.2,Yes,No,School,52.0,81.0,46.0,68.0,Pass
+STU0507,Female,23.0,AI & Data Science,56.9,5.9,4.88,14.0,,No,No,High School,31.0,47.0,67.0,40.0,Pass
+STU0508,Male,23.0,,71.1,27.4,8.17,2.0,8.0,Yes,No,School,42.0,90.0,47.0,64.0,Pass
+STU0509,Female,22.0,Mechanical,68.4,3.4,8.34,12.0,8.0,No,No,School,58.0,93.0,53.0,73.0,Pass
+STU0510,Female,23.0,Civil,96.8,21.3,6.5,14.0,6.2,Yes,No,High School,72.0,22.0,26.0,46.0,Pass
+STU0511,Female,20.0,AI & Data Science,97.8,15.5,,0.0,5.9,No,No,School,59.0,100.0,86.0,90.0,Pass
+STU0512,,17.0,Mechanical,66.5,25.5,5.3,10.0,9.0,Yes,Yes,Postgraduate,76.0,93.0,83.0,73.0,Pass
+STU0513,Male,17.0,Civil,58.9,7.5,6.73,4.0,7.4,No,Yes,High School,86.0,99.0,20.0,77.0,Pass
+STU0514,Male,20.0,IT,69.7,24.4,4.25,4.0,8.1,Yes,,Graduate,51.0,79.0,31.0,53.0,Pass
+STU0515,Female,21.0,Electronics,62.4,8.7,8.91,14.0,8.6,Yes,No,High School,68.0,35.0,76.0,71.0,Pass
+STU0516,Male,22.0,Computer Science,61.6,13.0,6.31,15.0,6.9,No,No,School,20.0,94.0,95.0,72.0,Pass
+STU0517,Female,19.0,Civil,96.8,21.4,6.14,0.0,7.9,Yes,Yes,High School,49.0,79.0,41.0,55.0,Pass
+STU0518,Male,17.0,Computer Science,62.0,5.4,8.87,15.0,8.9,Yes,No,High School,97.0,58.0,41.0,74.0,Pass
+STU0519,Male,22.0,Mechanical,75.1,1.2,7.45,8.0,5.0,No,No,Postgraduate,69.0,62.0,34.0,63.0,Pass
+STU0520,Male,18.0,Computer Science,85.8,4.8,4.64,1.0,8.4,Yes,Yes,High School,85.0,31.0,84.0,59.0,Pass
+STU0521,Female,22.0,Computer Science,83.5,3.1,9.67,12.0,8.1,Yes,Yes,School,94.0,36.0,27.0,66.0,Pass
+STU0522,Other,20.0,Civil,55.0,12.9,6.2,0.0,9.3,Yes,No,Postgraduate,91.0,86.0,31.0,72.0,Pass
+STU0523,Female,21.0,IT,84.8,9.1,5.94,7.0,5.5,No,No,Postgraduate,45.0,44.0,38.0,46.0,Pass
+STU0524,Male,17.0,Mechanical,60.1,22.3,9.25,8.0,6.2,Yes,Yes,High School,52.0,90.0,83.0,86.0,Pass
+STU0525,Male,22.0,Mechanical,76.1,12.1,4.66,3.0,5.1,No,Yes,School,55.0,31.0,70.0,41.0,Pass
+STU0526,Male,21.0,IT,85.3,10.6,,6.0,5.8,Yes,Yes,School,97.0,91.0,85.0,,Pass
+STU0527,Female,23.0,Mechanical,70.6,29.5,8.51,7.0,,Yes,Yes,High School,80.0,20.0,27.0,52.0,Pass
+STU0528,Female,24.0,Electronics,79.8,10.9,9.83,9.0,7.7,No,No,School,,91.0,43.0,68.0,Pass
+STU0529,Male,21.0,IT,84.8,30.9,5.82,8.0,8.0,Yes,Yes,School,40.0,95.0,,56.0,Pass
+STU0530,Male,19.0,AI & Data Science,66.1,,4.94,14.0,5.2,No,No,School,31.0,85.0,21.0,52.0,Pass
+STU0531,Female,23.0,IT,60.8,34.4,8.06,3.0,8.5,No,Yes,Graduate,64.0,51.0,68.0,59.0,Pass
+STU0532,Female,19.0,Electronics,80.6,11.0,6.94,15.0,7.7,Yes,Yes,,84.0,42.0,67.0,62.0,Pass
+STU0533,Female,18.0,Mechanical,96.2,15.1,7.45,8.0,7.2,Yes,Yes,School,43.0,92.0,56.0,71.0,Pass
+STU0534,Female,24.0,Computer Science,81.9,15.6,8.25,0.0,4.3,Yes,No,Postgraduate,43.0,94.0,72.0,75.0,Pass
+STU0535,Male,18.0,Electronics,92.6,21.6,4.41,10.0,5.9,Yes,No,Graduate,33.0,69.0,95.0,57.0,Pass
+STU0536,Female,17.0,Mechanical,57.7,11.3,6.53,12.0,5.1,No,Yes,School,25.0,89.0,,53.0,Pass
+STU0537,Male,17.0,Civil,57.2,20.1,6.35,1.0,8.7,No,Yes,High School,41.0,70.0,86.0,57.0,Pass
+STU0538,Male,,AI & Data Science,63.2,31.0,6.67,6.0,7.5,Yes,Yes,,43.0,97.0,36.0,61.0,Pass
+STU0539,Female,18.0,Computer Science,88.6,15.2,4.09,4.0,4.8,No,Yes,School,100.0,76.0,96.0,80.0,Pass
+STU0540,Female,19.0,Civil,82.7,30.5,6.17,13.0,7.3,Yes,No,Graduate,93.0,67.0,33.0,60.0,Pass
+STU0541,Female,20.0,Electronics,94.0,13.7,5.04,11.0,6.5,No,No,School,81.0,25.0,72.0,53.0,Pass
+STU0542,Female,18.0,IT,59.8,19.2,9.13,8.0,8.5,Yes,Yes,School,30.0,67.0,92.0,61.0,Pass
+STU0543,Male,19.0,Civil,59.4,3.2,8.55,10.0,6.5,No,No,Postgraduate,56.0,,82.0,84.0,Pass
+STU0544,Female,17.0,AI & Data Science,99.2,24.3,4.62,8.0,5.2,No,No,School,100.0,30.0,,47.0,Pass
+STU0545,Female,19.0,Computer Science,58.1,31.2,8.8,12.0,7.9,No,No,High School,53.0,93.0,45.0,74.0,Pass
+STU0546,Female,19.0,Computer Science,95.3,6.3,9.71,10.0,7.7,No,No,School,94.0,33.0,50.0,,Pass
+STU0547,Female,23.0,Civil,95.4,24.1,4.41,0.0,9.7,Yes,Yes,Postgraduate,24.0,98.0,38.0,56.0,Pass
+STU0548,Female,17.0,IT,58.9,21.7,4.86,12.0,7.0,Yes,Yes,School,24.0,75.0,26.0,49.0,Pass
+STU0549,Female,19.0,AI & Data Science,76.1,15.1,6.15,13.0,6.1,No,No,Graduate,86.0,84.0,32.0,,Pass
+STU0550,Female,24.0,IT,56.7,,7.29,3.0,8.3,,Yes,High School,100.0,89.0,100.0,81.0,Pass
+STU0551,Female,21.0,IT,88.2,30.9,8.89,,6.8,No,No,Postgraduate,29.0,,47.0,51.0,Pass
+STU0552,Female,18.0,Computer Science,78.4,31.8,7.96,10.0,6.4,No,Yes,Postgraduate,69.0,75.0,81.0,77.0,Pass
+STU0553,Female,19.0,Civil,86.7,29.2,4.38,5.0,7.1,No,No,School,72.0,74.0,61.0,67.0,Pass
+STU0554,Female,22.0,IT,64.1,12.9,6.46,4.0,8.2,Yes,No,High School,78.0,29.0,34.0,56.0,Pass
+STU0555,Male,20.0,Civil,66.2,18.9,8.75,6.0,5.8,No,No,High School,47.0,72.0,70.0,65.0,Pass
+STU0556,Female,21.0,AI & Data Science,76.3,7.7,6.26,8.0,6.0,No,Yes,Graduate,65.0,32.0,57.0,52.0,Pass
+STU0557,Female,24.0,IT,59.5,27.7,9.97,13.0,4.1,No,No,High School,54.0,23.0,70.0,58.0,Pass
+STU0558,Female,23.0,Electronics,66.4,21.5,4.18,8.0,7.9,No,No,Postgraduate,74.0,66.0,46.0,52.0,Pass
+STU0559,Female,17.0,Computer Science,63.8,22.7,5.74,9.0,4.9,Yes,Yes,School,29.0,58.0,64.0,56.0,Pass
+STU0560,Female,21.0,AI & Data Science,69.0,8.6,8.71,4.0,9.8,Yes,Yes,High School,23.0,51.0,41.0,51.0,Pass
+STU0561,Female,24.0,Computer Science,98.5,21.0,7.11,8.0,4.2,No,No,Postgraduate,44.0,29.0,31.0,44.0,Pass
+STU0562,Male,23.0,IT,,5.7,8.79,13.0,6.8,Yes,No,Graduate,71.0,31.0,70.0,63.0,Pass
+STU0563,Male,22.0,AI & Data Science,59.7,19.0,5.64,10.0,7.6,Yes,No,Postgraduate,91.0,82.0,84.0,74.0,Pass
+STU0564,Male,23.0,Civil,88.6,11.3,7.37,0.0,5.0,No,No,,86.0,72.0,91.0,77.0,Pass
+STU0565,Other,22.0,IT,68.9,9.5,5.61,3.0,5.4,No,No,High School,71.0,73.0,98.0,78.0,Pass
+STU0566,Female,23.0,Civil,91.7,2.3,5.59,2.0,4.3,No,No,Graduate,49.0,82.0,72.0,69.0,Pass
+STU0567,Male,21.0,Electronics,57.1,15.6,7.85,12.0,4.5,No,Yes,Graduate,45.0,45.0,89.0,59.0,Pass
+STU0568,Female,17.0,Computer Science,86.2,9.2,8.64,4.0,5.7,Yes,No,Graduate,84.0,44.0,51.0,60.0,Pass
+STU0569,Female,20.0,AI & Data Science,98.6,8.5,8.53,5.0,5.0,Yes,Yes,Graduate,93.0,60.0,30.0,75.0,Pass
+STU0570,Male,21.0,Mechanical,71.5,2.5,6.27,10.0,9.7,No,Yes,Graduate,28.0,59.0,75.0,51.0,Pass
+STU0571,,24.0,Mechanical,71.9,20.7,8.9,1.0,8.9,No,No,High School,25.0,29.0,68.0,50.0,Pass
+STU0572,Male,21.0,Computer Science,84.5,30.0,8.7,7.0,9.1,Yes,No,Postgraduate,76.0,94.0,20.0,73.0,Pass
+STU0573,Male,22.0,Computer Science,62.0,29.0,8.46,11.0,9.9,No,No,Postgraduate,79.0,30.0,72.0,65.0,Pass
+STU0574,Female,24.0,Civil,,32.4,5.04,2.0,6.2,Yes,Yes,High School,30.0,42.0,21.0,42.0,Pass
+STU0575,Female,20.0,AI & Data Science,67.8,8.5,6.56,6.0,4.0,Yes,No,Postgraduate,86.0,100.0,83.0,,Pass
+STU0576,Male,21.0,Mechanical,,18.1,6.59,1.0,7.3,Yes,No,Postgraduate,38.0,41.0,22.0,44.0,Pass
+STU0577,Male,22.0,Mechanical,91.4,31.2,7.81,14.0,4.9,Yes,No,High School,87.0,,97.0,67.0,Pass
+STU0578,Male,23.0,Computer Science,61.1,32.2,4.3,4.0,4.1,Yes,Yes,School,85.0,29.0,62.0,52.0,Pass
+STU0579,Male,24.0,Computer Science,,7.5,4.2,1.0,,No,No,School,75.0,84.0,62.0,75.0,Pass
+STU0580,Male,20.0,Computer Science,58.0,5.0,7.7,11.0,7.6,Yes,No,Graduate,50.0,54.0,25.0,54.0,Pass
+STU0581,Female,20.0,Computer Science,79.9,7.7,9.07,4.0,6.6,No,No,Postgraduate,39.0,99.0,20.0,76.0,Pass
+STU0582,Female,18.0,Mechanical,72.2,9.9,9.71,1.0,6.5,Yes,No,High School,51.0,74.0,30.0,71.0,Pass
+STU0583,Male,18.0,Computer Science,71.4,24.4,6.05,15.0,5.9,Yes,,School,98.0,20.0,96.0,50.0,Pass
+STU0584,Male,21.0,IT,87.6,10.0,5.98,10.0,5.5,Yes,No,Graduate,35.0,90.0,34.0,54.0,Pass
+STU0585,Male,23.0,Computer Science,59.3,22.8,7.67,11.0,8.6,No,No,High School,79.0,94.0,86.0,88.0,Pass
+STU0586,,22.0,IT,67.7,15.4,4.58,5.0,6.7,No,Yes,High School,20.0,44.0,95.0,44.0,Pass
+STU0587,Female,24.0,Electronics,80.7,31.3,7.91,10.0,6.8,No,No,High School,20.0,76.0,73.0,65.0,Pass
+STU0588,Male,24.0,Civil,74.1,34.7,8.24,6.0,6.2,No,Yes,Postgraduate,54.0,21.0,22.0,39.0,Fail
+STU0589,Female,21.0,Mechanical,63.9,25.8,8.32,2.0,7.7,Yes,No,Graduate,23.0,88.0,37.0,65.0,Pass
+STU0590,Male,18.0,Civil,73.7,27.8,4.89,0.0,6.8,No,No,School,60.0,54.0,60.0,59.0,Pass
+STU0591,Male,19.0,Computer Science,85.5,14.5,5.74,14.0,9.1,Yes,No,School,59.0,80.0,47.0,66.0,Pass
+STU0592,Male,20.0,IT,79.0,24.7,5.17,2.0,6.6,Yes,Yes,Postgraduate,37.0,42.0,65.0,49.0,Pass
+STU0593,Female,22.0,Computer Science,76.8,11.6,6.71,7.0,9.4,Yes,No,High School,98.0,86.0,86.0,80.0,Pass
+STU0594,Male,18.0,Mechanical,85.1,29.5,7.4,6.0,7.8,Yes,Yes,High School,23.0,33.0,84.0,51.0,Pass
+STU0595,Male,19.0,AI & Data Science,98.4,22.0,6.27,2.0,5.2,No,Yes,High School,45.0,48.0,43.0,50.0,Pass
+STU0596,Female,24.0,Civil,76.7,9.3,9.31,,4.8,No,Yes,,77.0,78.0,56.0,84.0,Pass
+STU0597,Male,18.0,Civil,56.7,2.0,6.77,1.0,7.6,Yes,No,School,25.0,22.0,51.0,42.0,Pass
+STU0598,Female,,IT,57.7,27.2,5.61,11.0,6.3,Yes,Yes,Postgraduate,87.0,35.0,65.0,58.0,Pass
+STU0599,Female,19.0,Electronics,95.1,25.5,9.57,13.0,9.9,No,No,School,29.0,84.0,45.0,62.0,Pass
+STU0600,Male,23.0,Electronics,64.2,18.0,7.13,15.0,5.0,Yes,,Postgraduate,27.0,26.0,76.0,54.0,Pass
+STU0601,Male,17.0,Civil,62.1,29.8,9.71,14.0,8.2,Yes,Yes,Graduate,25.0,,48.0,60.0,Pass
+STU0602,Female,22.0,AI & Data Science,72.0,30.4,4.66,3.0,7.6,Yes,Yes,Postgraduate,88.0,80.0,,74.0,Pass
+STU0603,Male,20.0,Electronics,98.1,18.3,6.82,13.0,6.3,No,Yes,High School,65.0,47.0,57.0,63.0,Pass
+STU0604,Female,18.0,AI & Data Science,94.6,16.4,5.7,14.0,7.8,No,No,High School,78.0,60.0,60.0,67.0,Pass
+STU0605,Female,21.0,AI & Data Science,89.3,15.7,5.64,14.0,6.0,Yes,Yes,Postgraduate,28.0,61.0,87.0,53.0,Pass
+STU0606,Female,20.0,AI & Data Science,60.8,30.6,6.15,8.0,6.6,Yes,Yes,High School,64.0,29.0,76.0,53.0,Pass
+STU0607,,19.0,,86.7,10.7,5.23,5.0,9.3,Yes,Yes,High School,86.0,57.0,61.0,72.0,Pass
+STU0608,,22.0,Electronics,62.8,30.8,5.65,12.0,4.8,No,No,High School,36.0,53.0,31.0,45.0,Pass
+STU0609,Male,18.0,Computer Science,82.1,26.8,8.76,7.0,7.3,Yes,No,Postgraduate,91.0,33.0,45.0,61.0,Pass
+STU0610,Female,18.0,Computer Science,87.6,33.7,5.25,3.0,7.9,Yes,Yes,High School,21.0,52.0,81.0,54.0,Pass
+STU0611,Female,21.0,Mechanical,62.1,16.3,5.22,1.0,8.1,No,Yes,High School,70.0,62.0,76.0,63.0,Pass
+STU0612,Male,22.0,AI & Data Science,60.2,14.4,6.8,0.0,4.8,No,Yes,Graduate,55.0,45.0,28.0,51.0,Pass
+STU0613,Female,22.0,Electronics,77.8,11.7,9.13,3.0,7.0,No,No,Postgraduate,70.0,87.0,84.0,77.0,Pass
+STU0614,Male,23.0,IT,76.1,24.2,8.56,11.0,5.8,Yes,Yes,Postgraduate,59.0,55.0,42.0,57.0,Pass
+STU0615,Female,22.0,Electronics,87.6,18.4,8.28,14.0,8.4,Yes,Yes,Graduate,76.0,41.0,23.0,59.0,Pass
+STU0616,Male,21.0,AI & Data Science,97.9,30.5,6.41,11.0,7.6,No,No,Graduate,66.0,66.0,29.0,59.0,Pass
+STU0617,Male,20.0,IT,70.6,26.8,6.79,15.0,8.4,No,Yes,Postgraduate,79.0,91.0,93.0,81.0,Pass
+STU0618,,19.0,IT,66.7,23.6,9.09,15.0,5.0,Yes,No,School,20.0,,55.0,51.0,Pass
+STU0619,Male,18.0,Mechanical,96.2,12.1,7.48,8.0,8.6,No,Yes,School,92.0,96.0,40.0,75.0,Pass
+STU0620,Female,17.0,Civil,61.7,7.1,8.51,12.0,4.9,Yes,Yes,Graduate,79.0,93.0,72.0,92.0,Pass
+STU0621,Male,17.0,AI & Data Science,75.2,2.5,5.32,1.0,10.0,Yes,Yes,High School,41.0,22.0,21.0,30.0,Fail
+STU0622,Male,21.0,Electronics,86.7,2.7,,,5.0,Yes,Yes,Postgraduate,67.0,22.0,60.0,47.0,Pass
+STU0623,Female,,IT,96.5,18.6,5.55,1.0,4.2,No,Yes,Graduate,23.0,78.0,96.0,,Pass
+STU0624,Male,19.0,Computer Science,58.5,6.4,6.29,13.0,9.1,No,Yes,Graduate,90.0,73.0,38.0,67.0,Pass
+STU0625,Male,17.0,Computer Science,97.5,15.9,8.14,11.0,7.0,No,No,Graduate,80.0,92.0,43.0,75.0,Pass
+STU0626,,22.0,IT,74.5,22.2,6.66,9.0,8.5,Yes,No,School,97.0,,86.0,66.0,Pass
+STU0627,Female,18.0,IT,76.6,9.7,4.02,0.0,9.2,No,Yes,Graduate,74.0,40.0,80.0,61.0,Pass
+STU0628,Female,22.0,AI & Data Science,70.7,,5.6,15.0,4.6,Yes,Yes,Graduate,21.0,88.0,,55.0,Pass
+STU0629,Male,23.0,,59.8,30.4,5.33,8.0,4.1,Yes,Yes,Graduate,53.0,40.0,54.0,57.0,Pass
+STU0630,Other,21.0,Civil,73.5,30.0,5.47,2.0,5.6,No,No,High School,42.0,40.0,20.0,36.0,Fail
+STU0631,Male,18.0,AI & Data Science,83.9,20.8,5.21,,8.1,No,No,School,70.0,91.0,72.0,78.0,Pass
+STU0632,Male,21.0,Electronics,86.6,28.0,6.32,1.0,4.1,No,No,Graduate,36.0,80.0,,59.0,Pass
+STU0633,Male,17.0,Computer Science,56.2,32.2,5.87,11.0,9.9,No,No,Graduate,60.0,62.0,43.0,57.0,Pass
+STU0634,Female,21.0,Civil,90.5,,5.99,15.0,9.3,Yes,Yes,Postgraduate,88.0,95.0,40.0,80.0,Pass
+STU0635,,24.0,Electronics,63.7,29.7,6.21,3.0,7.1,Yes,Yes,High School,71.0,75.0,,58.0,Pass
+STU0636,Female,18.0,Mechanical,75.6,23.5,9.33,0.0,7.6,Yes,No,Graduate,38.0,45.0,48.0,56.0,Pass
+STU0637,Female,19.0,Mechanical,76.4,16.3,4.35,3.0,8.9,No,Yes,High School,22.0,42.0,78.0,33.0,Fail
+STU0638,Female,19.0,Mechanical,65.5,22.2,9.88,8.0,4.7,Yes,Yes,Postgraduate,60.0,55.0,33.0,59.0,Pass
+STU0639,Female,20.0,Computer Science,62.0,30.1,5.87,1.0,7.8,No,Yes,Postgraduate,70.0,79.0,52.0,,Pass
+STU0640,Male,23.0,AI & Data Science,72.1,15.2,4.78,6.0,6.5,Yes,Yes,High School,22.0,40.0,42.0,37.0,Fail
+STU0641,Female,22.0,Civil,79.4,30.0,8.78,7.0,9.9,Yes,Yes,School,94.0,68.0,37.0,79.0,Pass
+STU0642,Female,23.0,Computer Science,57.7,1.3,4.57,5.0,4.6,Yes,No,School,62.0,82.0,56.0,62.0,Pass
+STU0643,Male,20.0,IT,90.0,31.9,6.63,13.0,8.8,Yes,Yes,Postgraduate,43.0,53.0,92.0,65.0,Pass
+STU0644,Female,18.0,Mechanical,85.5,11.8,7.86,14.0,9.0,Yes,Yes,High School,86.0,41.0,51.0,65.0,Pass
+STU0645,Female,24.0,Electronics,99.0,18.6,6.31,13.0,7.3,Yes,Yes,High School,60.0,,42.0,64.0,Pass
+STU0646,Female,20.0,IT,84.5,18.2,6.72,0.0,8.3,No,No,School,88.0,48.0,50.0,74.0,Pass
+STU0647,Female,22.0,Mechanical,83.4,19.9,8.64,15.0,7.3,Yes,No,School,59.0,52.0,45.0,53.0,Pass
+STU0648,Male,22.0,Computer Science,89.8,18.9,9.7,14.0,6.5,No,No,Postgraduate,33.0,71.0,43.0,56.0,Pass
+STU0649,Male,,Mechanical,63.7,22.6,5.14,1.0,9.8,Yes,Yes,Graduate,99.0,95.0,45.0,79.0,Pass
+STU0650,Female,20.0,Electronics,55.7,30.3,7.72,8.0,8.5,No,Yes,Graduate,70.0,29.0,40.0,47.0,Pass
+STU0651,Male,24.0,Computer Science,57.5,22.6,9.9,14.0,8.2,No,No,Postgraduate,27.0,78.0,31.0,57.0,Pass
+STU0652,Male,19.0,Mechanical,73.8,7.9,9.72,3.0,10.0,No,Yes,Graduate,77.0,57.0,53.0,68.0,Pass
+STU0653,,23.0,IT,69.8,8.3,4.67,5.0,9.4,Yes,Yes,,27.0,46.0,57.0,38.0,Fail
+STU0654,Female,21.0,Civil,84.2,20.2,8.09,0.0,7.4,Yes,Yes,School,48.0,31.0,38.0,47.0,Pass
+STU0655,Male,24.0,IT,85.5,,4.38,14.0,,No,Yes,Postgraduate,78.0,95.0,79.0,75.0,Pass
+STU0656,Male,24.0,Civil,83.3,22.2,5.93,9.0,4.4,No,Yes,School,32.0,28.0,30.0,41.0,Pass
+STU0657,Male,23.0,Mechanical,97.6,13.2,7.16,11.0,5.9,No,Yes,High School,72.0,86.0,41.0,76.0,Pass
+STU0658,Other,22.0,Mechanical,88.6,21.5,8.0,5.0,8.4,Yes,No,,,94.0,48.0,83.0,Pass
+STU0659,Male,22.0,Mechanical,,27.9,6.52,7.0,6.0,No,Yes,School,47.0,41.0,61.0,49.0,Pass
+STU0660,Female,24.0,Civil,87.5,20.5,8.18,3.0,7.9,Yes,No,School,93.0,91.0,65.0,94.0,Pass
+STU0661,Male,19.0,Civil,,19.7,7.58,15.0,8.6,Yes,No,Graduate,94.0,77.0,99.0,85.0,Pass
+STU0662,Female,22.0,Civil,60.4,22.5,8.3,15.0,6.9,Yes,Yes,Postgraduate,64.0,31.0,49.0,50.0,Pass
+STU0663,Male,19.0,IT,80.9,14.5,4.58,14.0,7.2,No,No,School,62.0,68.0,85.0,67.0,Pass
+STU0664,Male,21.0,Civil,97.8,20.1,4.16,3.0,8.9,No,Yes,Postgraduate,83.0,20.0,77.0,48.0,Pass
+STU0665,Female,21.0,IT,89.5,,7.78,3.0,4.3,No,Yes,School,66.0,24.0,95.0,60.0,Pass
+STU0666,Female,18.0,IT,90.9,29.5,8.41,8.0,6.3,No,No,Graduate,80.0,52.0,80.0,69.0,Pass
+STU0667,Female,18.0,Mechanical,95.1,16.5,8.87,1.0,4.0,Yes,No,Graduate,63.0,25.0,94.0,61.0,Pass
+STU0668,Female,24.0,Civil,98.5,14.0,4.16,3.0,4.2,Yes,No,Graduate,99.0,61.0,99.0,81.0,Pass
+STU0669,Male,21.0,Computer Science,78.5,21.4,5.51,10.0,9.4,No,No,School,68.0,38.0,41.0,61.0,Pass
+STU0670,Male,18.0,Mechanical,59.6,26.1,9.32,10.0,9.6,Yes,No,School,35.0,52.0,26.0,54.0,Pass
+STU0671,Female,24.0,AI & Data Science,72.2,12.1,7.06,7.0,9.9,Yes,Yes,School,63.0,49.0,99.0,67.0,Pass
+STU0672,Male,20.0,IT,61.3,20.9,6.44,13.0,5.0,No,Yes,School,42.0,31.0,25.0,39.0,Fail
+STU0673,Female,24.0,Civil,97.6,15.5,8.25,1.0,5.3,No,No,High School,52.0,62.0,40.0,54.0,Pass
+STU0674,Male,23.0,Electronics,60.2,33.5,8.85,15.0,9.0,Yes,No,Postgraduate,36.0,96.0,71.0,75.0,Pass
+STU0675,Female,18.0,IT,63.2,12.2,6.88,11.0,9.0,No,Yes,Postgraduate,93.0,74.0,,61.0,Pass
+STU0676,Male,19.0,Computer Science,55.5,12.5,5.54,3.0,,No,Yes,Postgraduate,41.0,49.0,23.0,44.0,Pass
+STU0677,Female,18.0,Electronics,61.6,33.6,7.51,11.0,7.2,No,No,Postgraduate,68.0,92.0,67.0,73.0,Pass
+STU0678,Male,20.0,IT,73.0,1.2,9.73,10.0,9.2,Yes,Yes,Postgraduate,100.0,91.0,45.0,94.0,Pass
+STU0679,Female,20.0,IT,75.3,23.6,4.78,15.0,5.9,Yes,Yes,Graduate,65.0,31.0,59.0,57.0,Pass
+STU0680,Male,18.0,Mechanical,87.1,27.0,4.57,6.0,9.1,No,No,School,,48.0,81.0,61.0,Pass
+STU0681,Female,18.0,Mechanical,88.1,35.0,7.47,14.0,8.5,No,Yes,Postgraduate,89.0,97.0,56.0,80.0,Pass
+STU0682,Female,18.0,Electronics,80.7,28.1,9.59,7.0,6.5,Yes,No,Graduate,35.0,59.0,63.0,60.0,Pass
+STU0683,Female,19.0,Mechanical,88.1,23.1,6.15,2.0,4.7,Yes,No,Postgraduate,99.0,94.0,,82.0,Pass
+STU0684,Male,19.0,Electronics,71.1,3.3,6.42,11.0,5.6,No,Yes,High School,33.0,65.0,73.0,56.0,Pass
+STU0685,Male,22.0,Mechanical,77.2,28.1,9.74,9.0,9.3,Yes,Yes,Graduate,83.0,,27.0,65.0,Pass
+STU0686,Male,19.0,Mechanical,82.3,14.7,7.26,15.0,4.2,No,Yes,High School,70.0,66.0,61.0,65.0,Pass
+STU0687,Female,24.0,Mechanical,91.7,3.3,8.15,14.0,5.7,No,Yes,School,40.0,37.0,55.0,48.0,Pass
+STU0688,Male,18.0,Mechanical,59.7,1.9,5.92,10.0,5.2,No,No,Postgraduate,44.0,27.0,37.0,44.0,Pass
+STU0689,Male,23.0,Mechanical,90.2,13.4,7.76,13.0,9.1,,No,Graduate,28.0,43.0,57.0,51.0,Pass
+STU0690,Male,22.0,Civil,94.6,7.7,8.72,15.0,7.6,No,No,Graduate,61.0,43.0,89.0,54.0,Pass
+STU0691,Female,21.0,Computer Science,75.2,31.9,8.27,,9.3,Yes,Yes,Postgraduate,,64.0,,66.0,Pass
+STU0692,Male,17.0,AI & Data Science,83.3,32.0,6.15,5.0,9.2,No,No,High School,21.0,92.0,39.0,51.0,Pass
+STU0693,Female,17.0,Electronics,84.6,21.8,8.44,2.0,4.5,No,No,School,82.0,30.0,31.0,56.0,Pass
+STU0694,Female,24.0,AI & Data Science,80.8,7.4,6.21,1.0,5.6,Yes,No,Postgraduate,31.0,63.0,72.0,51.0,Pass
+STU0695,Female,17.0,Computer Science,95.9,22.9,6.74,12.0,9.3,No,No,High School,47.0,63.0,84.0,60.0,Pass
+STU0696,Female,20.0,Civil,72.8,14.2,5.68,2.0,6.4,No,No,High School,,67.0,33.0,69.0,Pass
+STU0697,Female,17.0,Electronics,69.7,2.6,4.22,7.0,9.6,Yes,No,Graduate,63.0,48.0,33.0,50.0,Pass
+STU0698,Male,24.0,Mechanical,64.5,31.1,6.17,6.0,7.9,No,,Postgraduate,93.0,36.0,72.0,56.0,Pass
+STU0699,Male,22.0,AI & Data Science,79.6,10.7,9.27,3.0,5.9,Yes,No,Graduate,21.0,47.0,79.0,55.0,Pass
+STU0700,Male,20.0,Computer Science,62.1,33.4,7.45,0.0,6.9,No,Yes,Postgraduate,77.0,41.0,31.0,54.0,Pass
+STU0701,Female,21.0,Electronics,89.7,31.5,8.94,6.0,4.5,Yes,No,School,87.0,83.0,55.0,74.0,Pass
+STU0702,Male,24.0,Computer Science,79.1,29.0,7.29,13.0,4.9,Yes,Yes,Postgraduate,97.0,54.0,54.0,72.0,Pass
+STU0703,Male,21.0,Electronics,97.5,3.1,4.71,3.0,7.3,No,No,School,58.0,22.0,60.0,45.0,Pass
+STU0704,Male,18.0,Computer Science,88.2,30.1,9.39,3.0,6.3,No,Yes,Graduate,100.0,36.0,82.0,76.0,Pass
+STU0705,Male,,IT,78.2,19.4,4.08,0.0,7.5,No,No,Graduate,62.0,37.0,85.0,59.0,Pass
+STU0706,,23.0,Computer Science,,29.4,5.24,9.0,9.3,No,Yes,School,27.0,32.0,28.0,29.0,Fail
+STU0707,Male,22.0,Electronics,88.7,7.3,9.96,8.0,7.6,Yes,No,Postgraduate,95.0,87.0,66.0,82.0,Pass
+STU0708,Male,22.0,AI & Data Science,74.5,4.0,6.15,0.0,5.3,Yes,No,High School,91.0,79.0,86.0,86.0,Pass
+STU0709,Male,22.0,Computer Science,84.4,22.8,6.22,9.0,6.9,Yes,No,School,,45.0,41.0,58.0,Pass
+STU0710,,20.0,IT,87.9,28.4,4.68,8.0,7.9,No,Yes,School,66.0,79.0,23.0,56.0,Pass
+STU0711,Female,19.0,Computer Science,64.6,7.1,8.69,4.0,,No,No,Postgraduate,49.0,48.0,86.0,63.0,Pass
+STU0712,Female,20.0,Computer Science,67.4,15.4,9.45,7.0,7.0,Yes,No,School,64.0,33.0,82.0,60.0,Pass
+STU0713,Female,20.0,IT,55.9,6.5,,2.0,,No,Yes,Postgraduate,27.0,28.0,21.0,25.0,Fail
+STU0714,Male,24.0,Civil,84.8,1.8,7.01,8.0,8.4,No,Yes,High School,55.0,99.0,63.0,62.0,Pass
+STU0715,Female,22.0,AI & Data Science,83.0,20.8,7.62,11.0,4.4,No,No,Graduate,58.0,78.0,83.0,86.0,Pass
+STU0716,Female,21.0,AI & Data Science,55.9,3.0,6.11,5.0,6.8,No,Yes,High School,35.0,30.0,38.0,42.0,Pass
+STU0717,Female,22.0,Electronics,62.8,4.8,4.52,3.0,4.3,Yes,Yes,High School,79.0,97.0,69.0,66.0,Pass
+STU0718,Male,21.0,IT,,14.0,7.89,4.0,9.9,Yes,,Postgraduate,44.0,58.0,63.0,57.0,Pass
+STU0719,Male,22.0,Computer Science,94.8,23.8,5.79,10.0,8.1,Yes,No,Postgraduate,21.0,44.0,64.0,41.0,Pass
+STU0720,Female,19.0,AI & Data Science,68.2,5.1,6.64,14.0,5.8,,No,Postgraduate,22.0,73.0,71.0,56.0,Pass
+STU0721,Female,17.0,Mechanical,97.7,3.6,,0.0,9.9,Yes,No,Postgraduate,73.0,22.0,77.0,47.0,Pass
+STU0722,Male,17.0,Civil,,27.9,7.33,13.0,6.3,Yes,Yes,Graduate,100.0,,70.0,77.0,Pass
+STU0723,,21.0,AI & Data Science,92.0,28.6,7.7,,5.8,,No,Graduate,61.0,52.0,52.0,50.0,Pass
+STU0724,Other,21.0,Computer Science,80.8,31.5,9.91,8.0,8.7,Yes,Yes,High School,46.0,83.0,92.0,80.0,Pass
+STU0725,Female,17.0,Civil,,14.7,8.85,5.0,8.1,Yes,Yes,Graduate,96.0,88.0,64.0,74.0,Pass
+STU0726,Male,19.0,Civil,73.8,2.9,9.69,2.0,9.4,No,Yes,High School,87.0,60.0,61.0,80.0,Pass
+STU0727,Female,22.0,Mechanical,60.2,1.1,6.98,12.0,7.4,No,Yes,High School,27.0,22.0,78.0,51.0,Pass
+STU0728,Female,24.0,,66.4,,6.31,11.0,5.9,No,No,Graduate,86.0,88.0,38.0,75.0,Pass
+STU0729,Male,20.0,IT,89.3,28.0,8.66,2.0,7.3,Yes,No,High School,33.0,100.0,93.0,74.0,Pass
+STU0730,Male,22.0,Mechanical,89.7,13.5,7.8,7.0,7.1,No,No,High School,34.0,84.0,95.0,75.0,Pass
+STU0731,Male,17.0,Mechanical,66.9,33.8,9.47,8.0,10.0,No,No,Graduate,65.0,56.0,62.0,,Pass
+STU0732,Female,23.0,Civil,85.3,13.7,6.21,7.0,4.2,Yes,Yes,Graduate,53.0,97.0,,,Pass
+STU0733,Female,19.0,IT,92.4,4.8,7.47,15.0,7.2,Yes,No,Graduate,94.0,72.0,22.0,67.0,Pass
+STU0734,Male,20.0,Mechanical,71.8,23.6,6.61,7.0,8.7,No,Yes,High School,39.0,37.0,42.0,46.0,Pass
+STU0735,Female,18.0,Civil,89.6,15.9,,9.0,4.3,No,No,High School,84.0,89.0,97.0,75.0,Pass
+STU0736,Male,20.0,AI & Data Science,61.8,23.3,6.63,9.0,6.0,No,Yes,School,86.0,62.0,52.0,71.0,Pass
+STU0737,Male,19.0,Computer Science,74.8,18.3,6.75,9.0,9.5,No,Yes,Postgraduate,76.0,67.0,20.0,62.0,Pass
+STU0738,Male,21.0,Mechanical,93.6,10.1,9.42,12.0,9.1,No,Yes,School,93.0,67.0,29.0,74.0,Pass
+STU0739,Male,20.0,Mechanical,70.8,33.0,5.53,10.0,7.8,Yes,Yes,School,87.0,78.0,29.0,71.0,Pass
+STU0740,Female,20.0,Electronics,59.2,4.0,9.72,0.0,8.1,No,Yes,High School,36.0,54.0,90.0,61.0,Pass
+STU0741,Female,17.0,Civil,68.3,18.2,5.34,4.0,9.8,Yes,Yes,Graduate,94.0,88.0,75.0,73.0,Pass
+STU0742,Female,21.0,Computer Science,63.0,15.0,7.81,8.0,8.4,,Yes,Postgraduate,90.0,23.0,50.0,54.0,Pass
+STU0743,Male,22.0,Civil,,,5.34,11.0,8.7,No,No,High School,43.0,96.0,98.0,74.0,Pass
+STU0744,Female,17.0,Civil,66.3,19.8,5.91,11.0,7.3,Yes,No,High School,98.0,75.0,56.0,72.0,Pass
+STU0745,Female,24.0,IT,66.4,34.6,5.24,14.0,4.9,No,Yes,Postgraduate,66.0,,32.0,42.0,Pass
+STU0746,Male,24.0,Electronics,82.2,12.5,5.56,11.0,8.3,Yes,No,High School,46.0,94.0,90.0,73.0,Pass
+STU0747,Male,20.0,Mechanical,59.8,10.4,7.04,14.0,5.3,Yes,Yes,Graduate,40.0,64.0,75.0,59.0,Pass
+STU0748,Male,23.0,Computer Science,90.6,7.7,5.45,4.0,9.0,Yes,No,Postgraduate,69.0,90.0,,64.0,Pass
+STU0749,Female,17.0,Civil,75.9,1.6,5.11,13.0,8.2,No,No,School,100.0,23.0,100.0,54.0,Pass
+STU0750,Female,19.0,AI & Data Science,84.2,27.4,9.82,1.0,9.7,Yes,Yes,High School,22.0,28.0,46.0,48.0,Pass
+STU0751,Male,22.0,Electronics,68.4,8.5,8.24,7.0,7.2,No,Yes,Postgraduate,54.0,28.0,76.0,55.0,Pass
+STU0752,Female,18.0,Electronics,58.3,33.6,5.83,9.0,6.2,No,No,Postgraduate,96.0,51.0,73.0,64.0,Pass
+STU0753,Male,20.0,,92.3,18.3,6.17,15.0,4.8,No,No,High School,55.0,90.0,94.0,84.0,Pass
+STU0754,Female,24.0,Mechanical,96.8,15.6,7.91,0.0,,No,No,Postgraduate,66.0,26.0,88.0,54.0,Pass
+STU0755,Male,22.0,,55.2,24.6,5.78,1.0,4.4,No,No,School,40.0,70.0,24.0,55.0,Pass
+STU0756,Male,19.0,Computer Science,83.0,6.7,6.18,3.0,8.1,Yes,No,Graduate,68.0,30.0,40.0,49.0,Pass
+STU0757,Male,24.0,IT,95.7,23.3,7.68,4.0,4.4,No,No,Postgraduate,85.0,74.0,50.0,72.0,Pass
+STU0758,Male,19.0,IT,61.4,9.8,8.15,15.0,8.3,Yes,Yes,School,85.0,74.0,61.0,70.0,Pass
+STU0759,Male,20.0,,83.7,6.1,7.15,11.0,8.7,Yes,No,Postgraduate,85.0,87.0,61.0,77.0,Pass
+STU0760,Male,24.0,Civil,95.3,32.5,9.84,6.0,8.6,No,Yes,Postgraduate,96.0,73.0,96.0,86.0,Pass
+STU0761,Female,18.0,Mechanical,97.5,4.2,9.18,8.0,6.0,,Yes,School,60.0,58.0,36.0,65.0,Pass
+STU0762,Female,18.0,Computer Science,67.5,1.9,8.65,14.0,8.2,Yes,No,School,86.0,52.0,,61.0,Pass
+STU0763,Female,21.0,Civil,85.5,13.3,4.01,9.0,8.6,Yes,Yes,Graduate,,46.0,66.0,52.0,Pass
+STU0764,Male,22.0,IT,73.6,9.3,6.92,15.0,6.3,No,No,High School,97.0,90.0,67.0,76.0,Pass
+STU0765,,18.0,Mechanical,69.4,1.0,9.2,12.0,7.0,Yes,No,School,37.0,87.0,66.0,73.0,Pass
+STU0766,Female,18.0,AI & Data Science,96.9,8.1,8.29,7.0,9.9,Yes,No,High School,76.0,93.0,51.0,78.0,Pass
+STU0767,Female,23.0,Civil,97.1,21.0,,6.0,8.3,Yes,No,Postgraduate,27.0,72.0,32.0,58.0,Pass
+STU0768,Female,18.0,Electronics,62.0,5.3,6.48,15.0,4.8,Yes,No,School,54.0,36.0,63.0,48.0,Pass
+STU0769,Male,23.0,AI & Data Science,77.0,1.3,5.46,8.0,9.9,No,No,School,76.0,69.0,45.0,66.0,Pass
+STU0770,Male,17.0,Mechanical,97.3,6.9,6.78,13.0,4.6,Yes,Yes,Graduate,25.0,28.0,41.0,48.0,Pass
+STU0771,Male,17.0,AI & Data Science,58.5,19.0,6.71,3.0,5.2,No,No,School,56.0,80.0,22.0,63.0,Pass
+STU0772,Male,22.0,Civil,92.8,21.4,7.61,4.0,,No,Yes,Postgraduate,96.0,33.0,78.0,66.0,Pass
+STU0773,Female,,Mechanical,70.0,14.5,8.35,5.0,7.5,Yes,No,Graduate,91.0,35.0,95.0,63.0,Pass
+STU0774,Male,24.0,Civil,82.4,16.0,7.9,11.0,9.4,Yes,No,School,86.0,85.0,40.0,78.0,Pass
+STU0775,Female,17.0,Computer Science,89.6,12.0,5.7,4.0,5.7,Yes,No,High School,81.0,68.0,71.0,70.0,Pass
+STU0776,Male,21.0,Computer Science,59.2,18.4,7.12,13.0,7.4,No,No,School,70.0,45.0,98.0,77.0,Pass
+STU0777,Male,23.0,IT,70.5,14.3,7.32,3.0,5.3,Yes,No,High School,52.0,74.0,83.0,73.0,Pass
+STU0778,Male,22.0,Computer Science,98.4,24.5,7.55,6.0,7.2,Yes,Yes,Postgraduate,92.0,75.0,70.0,74.0,Pass
+STU0779,Female,19.0,Electronics,66.5,26.7,7.06,3.0,6.4,Yes,Yes,Postgraduate,98.0,50.0,74.0,64.0,Pass
+STU0780,Female,20.0,IT,93.3,4.9,9.55,10.0,9.4,Yes,No,Graduate,70.0,82.0,37.0,79.0,Pass
+STU0781,Male,19.0,Computer Science,99.1,9.8,7.56,14.0,6.2,Yes,,High School,74.0,47.0,88.0,62.0,Pass
+STU0782,Male,22.0,Computer Science,85.1,21.6,5.42,15.0,4.4,No,No,School,66.0,30.0,53.0,46.0,Pass
+STU0783,Male,24.0,Civil,69.8,32.3,5.61,6.0,8.2,Yes,Yes,School,21.0,96.0,55.0,,Pass
+STU0784,Male,,Mechanical,82.4,31.4,4.66,14.0,9.6,Yes,,Graduate,74.0,80.0,50.0,63.0,Pass
+STU0785,Female,18.0,AI & Data Science,71.4,,5.01,7.0,4.4,Yes,Yes,High School,23.0,24.0,62.0,37.0,Fail
+STU0786,Female,20.0,,86.0,7.8,8.6,13.0,5.5,No,No,School,65.0,60.0,49.0,67.0,Pass
+STU0787,Female,20.0,AI & Data Science,85.0,33.8,9.6,15.0,8.4,Yes,No,High School,89.0,59.0,51.0,83.0,Pass
+STU0788,Female,18.0,AI & Data Science,71.7,15.4,8.49,4.0,9.6,No,Yes,Graduate,58.0,25.0,68.0,53.0,Pass
+STU0789,Female,21.0,Computer Science,62.5,14.6,9.49,1.0,5.5,Yes,No,Graduate,96.0,96.0,28.0,83.0,Pass
+STU0790,Female,20.0,Civil,85.3,10.4,4.01,6.0,6.1,No,No,School,51.0,,37.0,68.0,Pass
+STU0791,Female,23.0,Computer Science,86.1,23.7,6.22,1.0,9.4,No,Yes,High School,46.0,22.0,33.0,42.0,Pass
+STU0792,Female,19.0,Electronics,94.2,11.4,6.57,14.0,4.2,Yes,No,Postgraduate,25.0,83.0,96.0,74.0,Pass
+STU0793,Male,23.0,,80.6,28.2,6.85,4.0,7.8,Yes,No,School,76.0,67.0,33.0,66.0,Pass
+STU0794,Female,18.0,Electronics,73.0,25.9,4.98,1.0,7.4,Yes,No,Postgraduate,48.0,64.0,87.0,61.0,Pass
+STU0795,,22.0,Computer Science,56.0,2.7,9.42,6.0,8.8,No,No,School,62.0,62.0,71.0,69.0,Pass
+STU0796,Male,23.0,Electronics,62.2,6.8,9.41,14.0,6.9,Yes,Yes,High School,64.0,92.0,99.0,92.0,Pass
+STU0797,Female,21.0,Electronics,60.3,15.3,7.29,4.0,6.4,Yes,Yes,Graduate,63.0,66.0,37.0,57.0,Pass
+STU0798,Male,22.0,Electronics,77.4,20.3,4.65,6.0,5.9,No,Yes,High School,51.0,30.0,98.0,61.0,Pass
+STU0799,Male,21.0,Mechanical,85.1,15.8,6.69,,4.4,No,Yes,Graduate,73.0,64.0,78.0,63.0,Pass
+STU0800,Female,23.0,Electronics,62.6,21.0,9.01,8.0,9.6,No,No,High School,35.0,44.0,77.0,58.0,Pass
+STU0801,Female,24.0,Civil,77.5,22.7,5.77,4.0,9.0,Yes,No,Postgraduate,95.0,89.0,34.0,77.0,Pass
+STU0802,Male,19.0,Computer Science,,33.9,6.06,13.0,7.3,,No,Graduate,38.0,65.0,98.0,61.0,Pass
+STU0803,Male,18.0,Computer Science,94.7,22.9,8.58,10.0,6.5,No,,Postgraduate,53.0,95.0,35.0,72.0,Pass
+STU0804,Male,18.0,Computer Science,73.6,30.4,4.13,5.0,6.6,No,No,High School,28.0,46.0,84.0,42.0,Pass
+STU0805,Male,24.0,Computer Science,98.8,7.7,4.47,5.0,9.4,No,No,Graduate,76.0,,22.0,56.0,Pass
+STU0806,Female,24.0,Electronics,84.4,18.1,6.34,13.0,7.0,No,No,Postgraduate,49.0,44.0,56.0,50.0,Pass
+STU0807,Male,23.0,Computer Science,67.7,8.9,8.76,7.0,5.7,Yes,No,Postgraduate,28.0,21.0,87.0,51.0,Pass
+STU0808,Female,18.0,Electronics,92.7,33.0,4.38,12.0,8.8,Yes,No,High School,36.0,63.0,95.0,61.0,Pass
+STU0809,Female,24.0,Mechanical,78.7,6.4,9.49,0.0,4.0,No,No,,89.0,82.0,84.0,92.0,Pass
+STU0810,Female,18.0,Electronics,80.6,9.2,9.68,4.0,9.2,Yes,Yes,High School,62.0,83.0,60.0,69.0,Pass
+STU0811,Male,17.0,Mechanical,96.8,6.5,7.3,0.0,7.7,Yes,Yes,High School,79.0,98.0,59.0,80.0,Pass
+STU0812,Female,20.0,Computer Science,86.3,26.5,5.59,13.0,7.9,Yes,Yes,Postgraduate,35.0,98.0,95.0,67.0,Pass
+STU0813,Male,23.0,Computer Science,97.7,4.8,5.54,1.0,4.0,Yes,Yes,High School,98.0,98.0,88.0,87.0,Pass
+STU0814,Female,19.0,AI & Data Science,88.5,23.5,7.65,8.0,7.9,Yes,No,Graduate,77.0,37.0,84.0,63.0,Pass
+STU0815,Female,23.0,Civil,68.5,30.7,5.83,6.0,9.2,Yes,Yes,School,64.0,53.0,57.0,56.0,Pass
+STU0816,Male,19.0,Civil,90.7,22.3,9.66,11.0,8.8,No,Yes,High School,97.0,36.0,62.0,66.0,Pass
+STU0817,Male,19.0,Mechanical,62.1,20.9,6.17,4.0,4.0,No,No,Postgraduate,67.0,49.0,59.0,65.0,Pass
+STU0818,Male,18.0,AI & Data Science,78.6,2.5,9.23,10.0,6.7,Yes,Yes,High School,82.0,,73.0,87.0,Pass
+STU0819,Male,17.0,,79.1,2.7,5.79,5.0,8.0,No,No,High School,98.0,38.0,22.0,55.0,Pass
+STU0820,Male,22.0,IT,87.8,22.9,4.42,2.0,4.7,,No,Postgraduate,66.0,51.0,,54.0,Pass
+STU0821,Female,17.0,AI & Data Science,82.0,7.7,8.08,10.0,4.3,Yes,No,High School,70.0,93.0,40.0,80.0,Pass
+STU0822,Female,20.0,IT,55.2,22.7,4.65,8.0,6.9,No,Yes,Graduate,,,63.0,41.0,Pass
+STU0823,Male,21.0,AI & Data Science,57.6,11.9,5.93,15.0,8.1,Yes,Yes,School,53.0,57.0,21.0,53.0,Pass
+STU0824,Female,22.0,AI & Data Science,60.4,12.7,5.25,15.0,5.1,No,Yes,School,65.0,88.0,54.0,67.0,Pass
+STU0825,Male,24.0,AI & Data Science,96.6,3.6,7.94,6.0,8.1,Yes,Yes,Graduate,39.0,92.0,26.0,66.0,Pass
+STU0826,Other,17.0,Electronics,60.7,25.8,8.66,2.0,8.0,No,No,Graduate,76.0,35.0,30.0,46.0,Pass
+STU0827,Female,19.0,,66.1,5.3,8.69,12.0,4.2,Yes,Yes,Postgraduate,83.0,60.0,66.0,72.0,Pass
+STU0828,Male,19.0,Computer Science,77.0,6.1,6.15,12.0,5.0,Yes,Yes,High School,42.0,38.0,64.0,54.0,Pass
+STU0829,Male,19.0,Electronics,73.9,5.4,4.23,9.0,6.1,Yes,No,Graduate,57.0,30.0,51.0,36.0,Fail
+STU0830,Male,23.0,Civil,63.8,2.9,7.19,0.0,4.2,Yes,No,High School,59.0,87.0,78.0,75.0,Pass
+STU0831,Female,20.0,AI & Data Science,99.6,13.2,4.76,15.0,5.3,Yes,Yes,Graduate,,50.0,80.0,59.0,Pass
+STU0832,Male,20.0,Civil,70.1,27.7,7.84,8.0,4.1,No,No,Graduate,33.0,79.0,78.0,73.0,Pass
+STU0833,Male,22.0,Civil,93.5,27.5,7.27,8.0,6.5,No,No,Postgraduate,36.0,87.0,46.0,72.0,Pass
+STU0834,,18.0,Electronics,72.7,7.6,7.57,2.0,4.6,No,Yes,School,73.0,87.0,52.0,72.0,Pass
+STU0835,Female,24.0,AI & Data Science,80.4,3.7,4.62,4.0,8.1,No,Yes,Postgraduate,26.0,74.0,25.0,41.0,Pass
+STU0836,Female,18.0,IT,65.7,21.3,4.94,13.0,9.7,Yes,Yes,High School,78.0,31.0,38.0,39.0,Fail
+STU0837,Female,20.0,IT,91.8,31.1,9.13,2.0,8.5,Yes,No,Graduate,50.0,68.0,58.0,62.0,Pass
+STU0838,Male,20.0,IT,63.0,10.5,4.77,6.0,5.3,Yes,No,School,64.0,83.0,21.0,,Pass
+STU0839,Female,24.0,AI & Data Science,92.0,34.7,7.52,0.0,9.7,No,Yes,High School,62.0,89.0,64.0,72.0,Pass
+STU0840,Female,23.0,Computer Science,73.0,22.8,8.43,6.0,9.3,No,No,School,78.0,62.0,97.0,77.0,Pass
+STU0841,Female,17.0,Computer Science,80.0,4.1,7.41,13.0,4.5,Yes,No,Graduate,42.0,79.0,95.0,77.0,Pass
+STU0842,Male,18.0,Electronics,61.6,21.4,8.67,2.0,7.6,No,No,School,67.0,82.0,84.0,70.0,Pass
+STU0843,Male,18.0,Computer Science,,21.3,7.28,9.0,9.3,Yes,Yes,Postgraduate,98.0,40.0,45.0,56.0,Pass
+STU0844,Male,,AI & Data Science,81.8,3.3,6.84,13.0,4.5,No,Yes,High School,52.0,60.0,72.0,65.0,Pass
+STU0845,Female,19.0,Computer Science,89.8,1.8,5.83,15.0,8.1,No,No,School,47.0,59.0,31.0,56.0,Pass
+STU0846,Female,22.0,Computer Science,77.5,6.2,4.29,,7.6,No,No,Graduate,22.0,43.0,83.0,53.0,Pass
+STU0847,Female,18.0,IT,72.7,5.1,5.43,8.0,5.9,Yes,No,School,26.0,35.0,53.0,38.0,Fail
+STU0848,,24.0,Electronics,65.8,14.8,8.88,15.0,,No,Yes,Postgraduate,49.0,41.0,60.0,62.0,Pass
+STU0849,Male,23.0,Electronics,66.9,19.2,5.32,3.0,8.5,No,Yes,High School,73.0,80.0,42.0,62.0,Pass
+STU0850,Male,17.0,Mechanical,88.7,33.7,6.28,7.0,6.1,No,No,Postgraduate,,21.0,31.0,41.0,Pass
+STU0851,Female,20.0,AI & Data Science,64.8,1.6,6.62,4.0,4.8,No,Yes,School,44.0,,41.0,40.0,Pass
+STU0852,Female,23.0,AI & Data Science,87.5,16.3,4.95,0.0,5.8,Yes,No,High School,46.0,34.0,98.0,49.0,Pass
+STU0853,Male,18.0,Civil,84.3,1.1,7.71,6.0,6.3,Yes,Yes,Graduate,59.0,65.0,72.0,65.0,Pass
+STU0854,Female,19.0,Electronics,96.1,19.2,9.2,5.0,6.3,No,No,Postgraduate,24.0,30.0,44.0,45.0,Pass
+STU0855,Male,18.0,AI & Data Science,,22.3,7.19,13.0,7.8,No,No,Postgraduate,60.0,68.0,99.0,76.0,Pass
+STU0856,Female,22.0,Computer Science,72.4,31.0,5.08,0.0,,No,Yes,School,54.0,86.0,95.0,81.0,Pass
+STU0857,Male,17.0,AI & Data Science,83.9,30.7,5.48,0.0,4.2,Yes,No,School,84.0,77.0,86.0,82.0,Pass
+STU0858,Female,17.0,Mechanical,75.2,24.3,9.34,0.0,5.8,Yes,No,School,88.0,37.0,72.0,67.0,Pass
+STU0859,,23.0,Civil,68.6,34.8,9.45,6.0,8.3,Yes,Yes,Graduate,37.0,81.0,22.0,60.0,Pass
+STU0860,Male,23.0,Electronics,96.3,,9.33,5.0,6.8,Yes,Yes,Graduate,92.0,46.0,65.0,62.0,Pass
+STU0861,Male,24.0,Computer Science,61.3,13.4,7.64,0.0,4.4,Yes,Yes,High School,27.0,53.0,56.0,54.0,Pass
+STU0862,Male,24.0,Electronics,96.4,27.7,9.02,9.0,9.6,No,No,School,100.0,35.0,22.0,67.0,Pass
+STU0863,Female,21.0,AI & Data Science,76.5,27.8,5.17,5.0,6.2,No,Yes,Graduate,77.0,74.0,31.0,69.0,Pass
+STU0864,Male,19.0,Civil,85.5,26.2,4.76,10.0,8.9,Yes,No,Graduate,22.0,95.0,47.0,65.0,Pass
+STU0865,Male,23.0,Computer Science,64.3,1.8,4.56,8.0,8.9,Yes,Yes,Graduate,79.0,54.0,94.0,66.0,Pass
+STU0866,Male,22.0,Computer Science,82.0,16.7,6.33,3.0,7.3,Yes,No,High School,45.0,99.0,62.0,75.0,Pass
+STU0867,Female,21.0,Civil,87.8,7.9,6.69,5.0,6.3,No,No,Postgraduate,20.0,49.0,79.0,44.0,Pass
+STU0868,Male,,Electronics,62.0,20.3,7.71,13.0,9.1,No,No,School,97.0,83.0,90.0,80.0,Pass
+STU0869,Female,20.0,AI & Data Science,66.6,21.7,5.69,3.0,4.6,No,Yes,Graduate,,54.0,29.0,43.0,Pass
+STU0870,Female,21.0,Computer Science,83.1,11.7,4.87,7.0,6.6,Yes,,Graduate,38.0,24.0,74.0,41.0,Pass
+STU0871,Female,20.0,IT,75.3,13.5,4.68,2.0,6.1,Yes,No,Graduate,35.0,98.0,79.0,64.0,Pass
+STU0872,Male,20.0,Computer Science,65.4,14.9,5.95,1.0,9.2,Yes,No,Postgraduate,66.0,51.0,59.0,61.0,Pass
+STU0873,Female,20.0,Computer Science,62.3,,5.03,6.0,4.1,No,Yes,School,52.0,93.0,97.0,84.0,Pass
+STU0874,Female,24.0,Mechanical,56.6,15.5,4.6,12.0,6.4,No,No,School,81.0,30.0,99.0,54.0,Pass
+STU0875,Female,20.0,Civil,84.7,16.8,5.76,15.0,5.6,No,No,High School,37.0,31.0,51.0,48.0,Pass
+STU0876,Male,21.0,Civil,62.3,33.7,6.68,7.0,6.1,Yes,Yes,Postgraduate,88.0,98.0,70.0,88.0,Pass
+STU0877,Male,18.0,Civil,97.5,13.9,4.81,6.0,4.0,Yes,No,Graduate,92.0,99.0,98.0,89.0,Pass
+STU0878,Male,24.0,Computer Science,69.8,12.3,8.12,15.0,4.3,No,No,Postgraduate,100.0,,82.0,,Pass
+STU0879,Male,24.0,Computer Science,90.7,21.3,9.46,12.0,5.8,Yes,Yes,High School,,75.0,28.0,56.0,Pass
+STU0880,Male,23.0,AI & Data Science,56.3,9.6,6.24,7.0,7.6,Yes,Yes,Postgraduate,49.0,52.0,70.0,50.0,Pass
+STU0881,Male,17.0,Electronics,,,8.95,3.0,7.2,Yes,Yes,,41.0,51.0,69.0,77.0,Pass
+STU0882,Male,20.0,Civil,93.3,,8.29,11.0,6.8,No,No,High School,93.0,44.0,90.0,70.0,Pass
+STU0883,Female,24.0,AI & Data Science,83.0,21.4,4.27,10.0,,No,Yes,High School,99.0,94.0,65.0,71.0,Pass
+STU0884,Male,24.0,Computer Science,77.0,4.5,9.24,2.0,7.4,No,Yes,School,26.0,95.0,52.0,,Pass
+STU0885,Female,17.0,Computer Science,62.2,14.3,4.61,11.0,7.9,No,No,School,,83.0,90.0,59.0,Pass
+STU0886,Female,19.0,Electronics,75.9,29.7,9.57,0.0,6.1,No,No,,38.0,74.0,65.0,67.0,Pass
+STU0887,Female,23.0,IT,97.4,31.2,6.02,15.0,4.6,No,Yes,Graduate,31.0,42.0,55.0,48.0,Pass
+STU0888,Male,18.0,Civil,78.4,3.0,4.31,8.0,7.6,Yes,No,High School,,99.0,50.0,55.0,Pass
+STU0889,Female,18.0,Civil,73.9,,7.47,,4.3,Yes,No,School,67.0,87.0,48.0,72.0,Pass
+STU0890,Female,18.0,Computer Science,92.5,24.7,4.14,6.0,8.7,Yes,No,Graduate,48.0,75.0,78.0,65.0,Pass
+STU0891,Male,23.0,AI & Data Science,84.2,21.6,4.42,11.0,6.7,Yes,Yes,Graduate,65.0,61.0,22.0,50.0,Pass
+STU0892,Female,23.0,Electronics,89.4,27.2,9.33,13.0,4.5,Yes,No,School,98.0,63.0,66.0,84.0,Pass
+STU0893,Other,17.0,IT,70.1,6.9,6.79,5.0,6.9,Yes,Yes,Postgraduate,23.0,58.0,80.0,57.0,Pass
+STU0894,Female,21.0,IT,55.6,22.4,9.07,,7.3,Yes,Yes,School,80.0,36.0,74.0,71.0,Pass
+STU0895,Female,17.0,Civil,85.1,23.6,7.97,6.0,6.8,No,No,Graduate,44.0,69.0,81.0,67.0,Pass
+STU0896,Female,20.0,AI & Data Science,70.4,13.1,5.48,10.0,9.8,Yes,No,Postgraduate,65.0,85.0,52.0,63.0,Pass
+STU0897,Female,20.0,AI & Data Science,57.5,2.2,7.41,6.0,7.6,Yes,No,Postgraduate,64.0,31.0,39.0,54.0,Pass
+STU0898,Female,20.0,IT,64.3,20.9,,7.0,8.6,Yes,No,Postgraduate,42.0,63.0,81.0,63.0,Pass
+STU0899,Male,18.0,Mechanical,97.7,25.0,,7.0,5.7,No,Yes,Graduate,75.0,62.0,40.0,49.0,Pass
+STU0900,Female,18.0,IT,91.0,23.7,7.2,4.0,4.8,No,Yes,School,34.0,82.0,67.0,69.0,Pass
+STU0901,Female,19.0,Computer Science,67.3,6.3,9.85,3.0,5.2,Yes,No,Graduate,95.0,65.0,68.0,75.0,Pass
+STU0902,Male,18.0,Computer Science,58.7,13.4,9.85,0.0,7.3,No,No,Graduate,46.0,99.0,78.0,93.0,Pass
+STU0903,Male,24.0,,83.7,26.5,5.51,15.0,,No,Yes,,81.0,93.0,68.0,83.0,Pass
+STU0904,Female,20.0,Electronics,58.7,6.5,4.46,9.0,4.6,No,No,High School,37.0,56.0,75.0,54.0,Pass
+STU0905,Female,18.0,IT,81.1,22.3,7.42,11.0,8.3,,Yes,School,32.0,67.0,,54.0,Pass
+STU0906,Female,20.0,Electronics,97.0,31.1,6.16,2.0,5.8,No,Yes,Postgraduate,94.0,88.0,70.0,80.0,Pass
+STU0907,,24.0,Computer Science,80.8,,4.5,8.0,5.6,No,Yes,Graduate,20.0,71.0,60.0,48.0,Pass
+STU0908,Female,24.0,AI & Data Science,93.6,9.0,8.24,5.0,4.5,Yes,No,Postgraduate,97.0,42.0,55.0,68.0,Pass
+STU0909,Female,,IT,85.4,24.8,7.15,8.0,9.5,Yes,Yes,School,33.0,70.0,22.0,49.0,Pass
+STU0910,Male,17.0,Civil,83.8,18.7,8.05,5.0,8.1,Yes,Yes,Graduate,24.0,56.0,70.0,54.0,Pass
+STU0911,Female,20.0,IT,91.5,3.6,7.79,10.0,7.9,Yes,Yes,High School,41.0,78.0,80.0,67.0,Pass
+STU0912,Male,,Computer Science,60.4,3.5,8.28,10.0,4.4,No,Yes,Graduate,86.0,100.0,85.0,96.0,Pass
+STU0913,Male,18.0,Mechanical,89.8,5.7,8.35,7.0,9.5,Yes,Yes,Graduate,96.0,59.0,37.0,63.0,Pass
+STU0914,Male,20.0,Civil,79.3,19.0,5.17,11.0,8.1,No,Yes,Postgraduate,34.0,66.0,96.0,,Pass
+STU0915,Female,21.0,AI & Data Science,71.5,33.1,8.17,14.0,5.4,No,Yes,School,32.0,55.0,31.0,,Pass
+STU0916,Female,17.0,AI & Data Science,62.6,25.9,9.7,11.0,8.5,No,No,School,76.0,96.0,38.0,72.0,Pass
+STU0917,Female,20.0,Mechanical,90.5,33.9,5.39,11.0,7.9,Yes,Yes,School,100.0,66.0,74.0,77.0,Pass
+STU0918,Male,23.0,Civil,61.6,31.4,4.61,11.0,9.2,No,Yes,Graduate,54.0,22.0,60.0,37.0,Fail
+STU0919,Male,17.0,AI & Data Science,91.0,6.5,8.04,0.0,8.9,No,Yes,High School,57.0,23.0,77.0,52.0,Pass
+STU0920,Male,24.0,Electronics,66.9,29.4,4.46,12.0,8.4,Yes,No,Postgraduate,100.0,50.0,94.0,66.0,Pass
+STU0921,Male,18.0,AI & Data Science,96.8,19.2,6.41,,7.5,Yes,Yes,Graduate,57.0,52.0,29.0,54.0,Pass
+STU0922,Male,20.0,AI & Data Science,68.0,5.8,4.03,15.0,9.1,No,No,,27.0,20.0,32.0,21.0,Fail
+STU0923,Male,20.0,Civil,57.6,19.7,6.3,,6.5,Yes,Yes,School,45.0,37.0,48.0,59.0,Pass
+STU0924,Female,17.0,Computer Science,68.8,5.3,8.53,4.0,9.5,No,No,High School,69.0,66.0,85.0,,Pass
+STU0925,,20.0,Civil,55.1,17.6,5.59,10.0,9.1,,Yes,School,24.0,79.0,88.0,57.0,Pass
+STU0926,Male,24.0,IT,91.2,9.2,5.5,9.0,7.6,No,No,Graduate,44.0,34.0,50.0,49.0,Pass
+STU0927,Male,17.0,Computer Science,81.5,1.8,5.08,5.0,8.0,No,Yes,Graduate,57.0,51.0,30.0,45.0,Pass
+STU0928,,21.0,Computer Science,84.9,31.4,9.03,12.0,4.8,Yes,No,Postgraduate,92.0,51.0,45.0,69.0,Pass
+STU0929,Female,22.0,Electronics,88.7,18.8,4.46,11.0,9.3,Yes,Yes,School,21.0,79.0,95.0,57.0,Pass
+STU0930,Female,19.0,AI & Data Science,84.3,24.6,,4.0,6.2,No,No,School,78.0,49.0,64.0,61.0,Pass
+STU0931,Male,20.0,Computer Science,84.6,24.6,8.89,6.0,,Yes,Yes,Graduate,78.0,38.0,29.0,55.0,Pass
+STU0932,Male,21.0,Mechanical,64.7,31.7,5.42,6.0,4.7,Yes,Yes,Postgraduate,23.0,64.0,35.0,36.0,Fail
+STU0933,Male,18.0,IT,57.6,14.7,4.29,8.0,8.1,No,Yes,Graduate,40.0,38.0,35.0,43.0,Pass
+STU0934,Male,23.0,Computer Science,89.5,11.6,6.29,7.0,7.8,No,Yes,High School,98.0,47.0,34.0,63.0,Pass
+STU0935,Male,21.0,Electronics,94.8,28.9,9.47,11.0,6.7,No,Yes,High School,57.0,23.0,88.0,59.0,Pass
+STU0936,Female,24.0,,86.9,25.2,9.1,3.0,4.1,No,Yes,High School,58.0,26.0,88.0,67.0,Pass
+STU0937,Female,23.0,IT,63.3,22.7,5.26,9.0,9.0,No,Yes,High School,,50.0,21.0,44.0,Pass
+STU0938,Female,17.0,Mechanical,62.1,4.6,4.57,5.0,8.0,,No,High School,62.0,,60.0,51.0,Pass
+STU0939,Female,19.0,Computer Science,96.7,3.0,6.54,9.0,8.7,Yes,Yes,School,27.0,94.0,85.0,72.0,Pass
+STU0940,Female,17.0,IT,64.1,13.2,8.97,3.0,9.2,No,Yes,High School,48.0,96.0,39.0,75.0,Pass
+STU0941,Male,21.0,AI & Data Science,88.7,27.3,4.24,0.0,7.4,No,No,,20.0,20.0,74.0,33.0,Fail
+STU0942,Female,24.0,Mechanical,90.9,24.6,9.53,10.0,5.4,Yes,Yes,Graduate,77.0,92.0,60.0,97.0,Pass
+STU0943,Female,17.0,Mechanical,90.4,11.8,9.15,5.0,7.8,Yes,No,Postgraduate,38.0,40.0,100.0,58.0,Pass
+STU0944,Female,19.0,IT,59.9,31.3,,6.0,7.2,No,No,Graduate,23.0,28.0,27.0,28.0,Fail
+STU0945,Female,22.0,Computer Science,90.7,18.3,4.45,12.0,7.0,No,Yes,School,39.0,91.0,29.0,58.0,Pass
+STU0946,Male,,Civil,86.8,31.7,5.38,12.0,8.7,Yes,No,High School,45.0,36.0,22.0,43.0,Pass
+STU0947,Male,17.0,Mechanical,79.7,1.2,9.97,5.0,6.9,No,Yes,Graduate,70.0,58.0,35.0,64.0,Pass
+STU0948,Male,22.0,Computer Science,75.7,16.3,4.86,5.0,9.9,No,,Graduate,20.0,26.0,50.0,48.0,Pass
+STU0949,Male,18.0,Mechanical,87.5,4.2,9.91,9.0,,Yes,No,School,61.0,77.0,48.0,68.0,Pass
+STU0950,Male,23.0,Electronics,55.5,34.5,7.59,,7.6,No,No,Graduate,87.0,61.0,,84.0,Pass
+STU0951,Male,20.0,IT,70.6,13.6,4.84,,6.7,Yes,,High School,79.0,33.0,33.0,50.0,Pass
+STU0952,Female,19.0,IT,64.1,2.2,5.82,11.0,4.9,Yes,Yes,School,99.0,42.0,34.0,50.0,Pass
+STU0953,Female,17.0,Mechanical,57.0,6.5,9.61,14.0,7.8,Yes,No,Postgraduate,59.0,41.0,62.0,64.0,Pass
+STU0954,Male,22.0,,99.8,8.3,4.78,4.0,9.6,Yes,Yes,Postgraduate,91.0,36.0,,53.0,Pass
+STU0955,,24.0,Civil,60.0,35.0,9.65,5.0,7.7,No,No,Graduate,45.0,63.0,97.0,64.0,Pass
+STU0956,Female,17.0,Computer Science,76.2,22.6,,5.0,9.8,Yes,No,High School,20.0,71.0,21.0,42.0,Pass
+STU0957,Male,23.0,AI & Data Science,62.8,1.5,6.33,12.0,9.8,No,No,Postgraduate,27.0,59.0,97.0,58.0,Pass
+STU0958,Female,23.0,Mechanical,72.8,33.6,5.32,14.0,4.6,No,No,Graduate,93.0,55.0,45.0,61.0,Pass
+STU0959,Male,22.0,,80.1,7.0,8.31,9.0,7.1,No,No,School,72.0,30.0,25.0,49.0,Pass
+STU0960,Female,24.0,Mechanical,92.3,6.5,6.98,11.0,8.0,No,,School,32.0,63.0,71.0,49.0,Pass
+STU0961,Female,23.0,Computer Science,98.7,5.7,5.4,7.0,8.6,No,,Postgraduate,94.0,85.0,85.0,84.0,Pass
+STU0962,Male,22.0,IT,93.7,13.2,6.24,15.0,5.8,No,Yes,High School,89.0,55.0,20.0,55.0,Pass
+STU0963,Female,18.0,Mechanical,75.3,11.6,4.44,8.0,4.5,,Yes,School,50.0,33.0,38.0,41.0,Pass
+STU0964,Female,19.0,Civil,72.2,30.9,4.64,1.0,6.9,No,No,High School,65.0,41.0,37.0,49.0,Pass
+STU0965,Female,22.0,Electronics,57.1,1.3,8.95,10.0,4.8,Yes,No,Graduate,36.0,94.0,82.0,78.0,Pass
+STU0966,Male,17.0,Civil,76.4,31.5,4.26,10.0,6.0,Yes,Yes,School,47.0,43.0,59.0,50.0,Pass
+STU0967,Male,24.0,Civil,61.6,20.1,6.25,8.0,4.6,No,No,Postgraduate,87.0,93.0,57.0,79.0,Pass
+STU0968,Male,23.0,Electronics,69.3,31.2,5.14,8.0,5.3,No,No,High School,27.0,62.0,79.0,56.0,Pass
+STU0969,Female,21.0,AI & Data Science,82.4,8.2,4.29,5.0,4.5,Yes,No,Graduate,100.0,48.0,47.0,68.0,Pass
+STU0970,Female,18.0,Civil,68.7,17.0,4.0,1.0,9.5,Yes,Yes,High School,75.0,100.0,70.0,75.0,Pass
+STU0971,Female,24.0,Civil,,17.6,8.21,1.0,7.1,No,Yes,School,100.0,40.0,24.0,60.0,Pass
+STU0972,Male,19.0,AI & Data Science,80.4,24.9,7.37,0.0,8.2,No,Yes,High School,24.0,23.0,76.0,48.0,Pass
+STU0973,Female,21.0,Mechanical,86.8,26.1,8.35,13.0,4.4,No,Yes,School,28.0,49.0,57.0,53.0,Pass
+STU0974,Male,21.0,Civil,90.2,9.5,8.93,4.0,5.1,No,Yes,Graduate,52.0,100.0,44.0,75.0,Pass
+STU0975,Male,23.0,Electronics,69.1,27.7,4.28,13.0,4.2,Yes,No,Postgraduate,23.0,84.0,29.0,50.0,Pass
+STU0976,Male,24.0,Electronics,68.8,31.2,6.46,11.0,6.3,No,No,Graduate,87.0,28.0,98.0,63.0,Pass
+STU0977,Male,23.0,,74.1,17.1,5.75,8.0,5.3,No,No,Graduate,39.0,88.0,88.0,66.0,Pass
+STU0978,Male,21.0,IT,88.5,17.0,4.28,2.0,9.9,No,No,School,88.0,83.0,55.0,61.0,Pass
+STU0979,Male,19.0,IT,95.1,31.3,6.99,8.0,5.8,Yes,Yes,Postgraduate,64.0,88.0,89.0,75.0,Pass
+STU0980,Female,19.0,Electronics,74.1,20.8,9.92,11.0,5.5,Yes,No,High School,69.0,94.0,64.0,79.0,Pass
+STU0981,Female,18.0,Mechanical,60.5,24.9,4.79,0.0,6.9,Yes,No,Graduate,63.0,100.0,40.0,76.0,Pass
+STU0982,Male,22.0,Computer Science,98.8,15.2,8.84,8.0,7.2,No,Yes,Postgraduate,67.0,48.0,37.0,58.0,Pass
+STU0983,Male,20.0,IT,71.7,31.2,6.33,0.0,7.3,No,No,,58.0,35.0,,69.0,Pass
+STU0984,Female,24.0,Computer Science,87.2,27.2,9.85,4.0,4.1,No,No,School,,98.0,87.0,82.0,Pass
+STU0985,Female,22.0,Electronics,92.3,10.0,6.95,4.0,8.5,No,Yes,High School,64.0,75.0,,74.0,Pass
+STU0986,Female,20.0,AI & Data Science,92.0,19.4,5.16,11.0,8.1,No,Yes,Postgraduate,37.0,92.0,84.0,72.0,Pass
+STU0987,Female,17.0,AI & Data Science,65.6,1.7,,0.0,8.4,Yes,No,Postgraduate,79.0,65.0,50.0,62.0,Pass
+STU0988,Male,19.0,Electronics,82.6,1.7,8.9,10.0,8.6,Yes,Yes,School,,89.0,68.0,81.0,Pass
+STU0989,Male,21.0,Civil,97.0,20.6,7.41,10.0,6.6,No,Yes,School,54.0,52.0,69.0,65.0,Pass
+STU0990,Female,24.0,AI & Data Science,77.8,20.9,,2.0,5.2,Yes,No,High School,74.0,100.0,72.0,,Pass
+STU0991,Female,23.0,Computer Science,60.8,18.6,5.86,,6.8,No,No,School,96.0,21.0,47.0,55.0,Pass
+STU0992,Male,22.0,Computer Science,66.9,22.0,6.91,6.0,4.7,No,No,High School,54.0,93.0,69.0,73.0,Pass
+STU0993,Female,22.0,IT,77.2,11.1,9.98,3.0,9.5,Yes,No,Postgraduate,96.0,54.0,24.0,67.0,Pass
+STU0994,Other,19.0,IT,79.5,,9.09,9.0,4.5,Yes,Yes,Postgraduate,42.0,63.0,58.0,62.0,Pass
+STU0995,Female,,IT,71.7,27.5,7.16,6.0,,Yes,No,Graduate,95.0,98.0,77.0,89.0,Pass
+STU0996,Female,22.0,Civil,93.8,14.1,5.2,4.0,6.8,No,Yes,Postgraduate,39.0,49.0,66.0,52.0,Pass
+STU0997,Female,19.0,Electronics,58.0,17.5,6.6,11.0,9.4,Yes,Yes,Postgraduate,41.0,24.0,52.0,40.0,Pass
+STU0998,Male,23.0,AI & Data Science,60.8,3.4,9.96,10.0,7.8,No,Yes,Graduate,56.0,43.0,96.0,65.0,Pass
+STU0999,Female,23.0,AI & Data Science,70.5,24.7,7.96,9.0,6.2,No,No,School,93.0,,83.0,70.0,Pass
+STU1000,Female,21.0,Electronics,58.8,1.6,8.69,9.0,7.3,Yes,No,School,33.0,27.0,53.0,44.0,Pass
+STU1001,Male,22.0,Computer Science,84.4,21.2,9.71,4.0,8.5,No,Yes,School,79.0,58.0,45.0,64.0,Pass
+STU1002,Female,24.0,AI & Data Science,59.9,18.3,8.17,10.0,4.4,No,Yes,High School,78.0,39.0,32.0,60.0,Pass
+STU1003,Female,18.0,Civil,78.3,33.5,9.55,3.0,5.0,Yes,,Postgraduate,74.0,39.0,86.0,62.0,Pass
+STU1004,Male,23.0,Computer Science,79.0,32.4,5.29,8.0,9.6,Yes,Yes,School,82.0,66.0,94.0,72.0,Pass
+STU1005,Male,24.0,Civil,92.9,12.4,7.11,3.0,5.2,No,No,Graduate,42.0,54.0,87.0,67.0,Pass
+STU1006,Male,18.0,IT,80.6,18.5,6.54,14.0,6.4,No,No,Graduate,74.0,53.0,82.0,71.0,Pass
+STU1007,Male,22.0,Computer Science,89.9,15.1,7.06,12.0,6.6,Yes,Yes,Graduate,31.0,69.0,30.0,51.0,Pass
+STU1008,Female,,Mechanical,91.4,22.0,6.57,1.0,8.8,Yes,Yes,Postgraduate,38.0,44.0,58.0,46.0,Pass
+STU1009,Female,18.0,Civil,89.2,30.7,,13.0,4.7,Yes,Yes,High School,97.0,95.0,83.0,92.0,Pass
+STU1010,Male,24.0,Civil,94.6,5.8,7.5,3.0,6.3,,Yes,School,74.0,58.0,97.0,70.0,Pass
+STU1011,Male,22.0,Electronics,95.8,20.7,6.98,2.0,5.4,No,,School,45.0,89.0,70.0,68.0,Pass
+STU1012,Male,21.0,Civil,83.5,22.6,4.43,15.0,9.8,Yes,No,Postgraduate,64.0,93.0,45.0,69.0,Pass
+STU1013,Female,24.0,Civil,99.0,22.7,5.93,14.0,8.9,Yes,Yes,High School,20.0,38.0,61.0,40.0,Pass
+STU1014,Female,22.0,,70.1,10.1,8.19,2.0,8.6,No,Yes,School,58.0,69.0,30.0,53.0,Pass
+STU1015,Other,18.0,Civil,65.0,22.2,5.77,14.0,5.1,Yes,No,School,84.0,35.0,74.0,56.0,Pass
+STU1016,Female,23.0,Electronics,80.8,17.5,8.5,15.0,4.6,Yes,,Graduate,60.0,57.0,87.0,65.0,Pass
+STU1017,Female,24.0,Civil,78.9,29.1,9.24,11.0,9.9,Yes,No,Postgraduate,67.0,61.0,22.0,65.0,Pass
+STU1018,Female,17.0,Mechanical,76.1,21.6,9.27,1.0,9.1,Yes,No,Postgraduate,53.0,42.0,31.0,50.0,Pass
+STU1019,Male,,Mechanical,99.1,19.7,7.87,7.0,9.0,No,No,High School,56.0,60.0,86.0,71.0,Pass
+STU1020,Male,18.0,Computer Science,,1.6,7.38,8.0,5.0,Yes,Yes,Graduate,22.0,91.0,33.0,52.0,Pass
+STU1021,Other,17.0,Civil,82.5,27.4,9.38,7.0,4.2,No,Yes,Graduate,97.0,99.0,63.0,96.0,Pass
+STU1022,Male,19.0,AI & Data Science,87.5,13.9,9.65,6.0,8.7,No,Yes,Graduate,86.0,88.0,82.0,87.0,Pass
+STU1023,Female,19.0,AI & Data Science,74.1,,5.88,3.0,8.1,Yes,No,School,88.0,72.0,61.0,78.0,Pass
+STU1024,Male,20.0,Civil,95.5,7.3,8.12,14.0,5.3,No,No,School,71.0,29.0,43.0,47.0,Pass
+STU1025,Male,21.0,Civil,90.8,2.1,5.81,2.0,7.5,Yes,No,School,26.0,47.0,82.0,46.0,Pass
+STU1026,Female,24.0,IT,75.9,22.1,5.56,7.0,5.5,No,No,Graduate,90.0,77.0,79.0,76.0,Pass
+STU1027,Male,23.0,IT,97.2,28.8,7.14,14.0,4.9,No,Yes,Graduate,83.0,34.0,35.0,49.0,Pass
+STU1028,Female,19.0,Computer Science,66.2,21.2,4.37,1.0,7.3,No,No,School,43.0,47.0,43.0,49.0,Pass
+STU1029,Female,22.0,Electronics,81.3,11.3,8.22,10.0,4.4,Yes,No,Graduate,21.0,78.0,29.0,64.0,Pass
+STU1030,Female,19.0,AI & Data Science,63.2,15.6,5.69,1.0,,No,No,High School,62.0,95.0,69.0,77.0,Pass
+STU1031,Female,20.0,Computer Science,69.1,24.3,5.98,1.0,6.1,Yes,Yes,Graduate,90.0,29.0,96.0,62.0,Pass
+STU1032,Female,22.0,Computer Science,91.2,8.3,9.43,,8.2,Yes,Yes,Postgraduate,84.0,55.0,,74.0,Pass
+STU1033,Male,18.0,Mechanical,87.6,31.5,5.64,3.0,8.1,No,No,Graduate,30.0,59.0,63.0,51.0,Pass
+STU1034,Male,20.0,IT,79.6,10.1,4.2,3.0,4.3,Yes,No,,98.0,64.0,56.0,68.0,Pass
+STU1035,Female,21.0,IT,99.8,20.2,5.4,12.0,6.0,Yes,Yes,Postgraduate,96.0,28.0,39.0,53.0,Pass
+STU1036,Female,23.0,Electronics,65.3,18.7,9.1,14.0,6.3,No,Yes,,43.0,21.0,39.0,48.0,Pass
+STU1037,Male,18.0,Civil,98.3,11.2,8.57,,4.6,Yes,No,School,63.0,45.0,75.0,55.0,Pass
+STU1038,Male,20.0,IT,85.5,1.8,8.86,1.0,9.6,Yes,No,High School,68.0,46.0,73.0,67.0,Pass
+STU1039,Female,17.0,AI & Data Science,74.2,22.0,8.82,1.0,7.2,Yes,No,,31.0,78.0,57.0,61.0,Pass
+STU1040,Male,19.0,Electronics,96.4,31.5,6.16,8.0,5.5,No,No,Graduate,78.0,28.0,60.0,52.0,Pass
+STU1041,Male,24.0,Civil,82.8,13.8,9.51,1.0,9.6,No,No,High School,63.0,56.0,54.0,62.0,Pass
+STU1042,Female,24.0,Mechanical,75.8,,6.3,13.0,9.6,No,Yes,Graduate,81.0,20.0,94.0,68.0,Pass
+STU1043,Female,21.0,Mechanical,77.1,34.6,5.31,15.0,9.8,Yes,Yes,Graduate,84.0,63.0,76.0,70.0,Pass
+STU1044,Female,18.0,Civil,73.2,19.7,9.32,9.0,9.5,No,Yes,High School,69.0,54.0,42.0,67.0,Pass
+STU1045,Male,20.0,Mechanical,81.0,12.5,5.63,5.0,4.8,Yes,Yes,Graduate,92.0,37.0,46.0,41.0,Pass
+STU1046,Female,17.0,Mechanical,87.2,20.1,5.08,9.0,9.1,Yes,No,Graduate,48.0,29.0,81.0,48.0,Pass
+STU1047,Female,18.0,Civil,56.8,30.9,9.81,12.0,4.7,No,Yes,Postgraduate,67.0,72.0,83.0,78.0,Pass
+STU1048,Female,19.0,Mechanical,85.2,10.8,9.85,13.0,7.4,No,No,Postgraduate,52.0,37.0,31.0,54.0,Pass
+STU1049,Male,20.0,AI & Data Science,98.4,27.1,5.45,10.0,4.1,No,No,Postgraduate,48.0,59.0,29.0,49.0,Pass
+STU1050,,24.0,Mechanical,78.9,30.3,9.47,15.0,7.1,Yes,Yes,School,64.0,52.0,88.0,63.0,Pass
+STU1051,Male,17.0,Civil,,21.8,8.83,12.0,6.7,No,Yes,High School,77.0,40.0,74.0,75.0,Pass
+STU1052,Female,18.0,Electronics,,26.1,5.29,6.0,5.5,No,No,High School,26.0,23.0,53.0,33.0,Fail
+STU1053,Male,21.0,IT,65.0,12.7,9.39,14.0,6.5,Yes,No,High School,81.0,98.0,52.0,78.0,Pass
+STU1054,Male,17.0,Mechanical,69.2,3.8,7.12,15.0,5.4,No,No,School,73.0,100.0,75.0,80.0,Pass
+STU1055,Female,17.0,IT,99.9,25.9,7.54,8.0,7.5,No,No,Graduate,91.0,39.0,,68.0,Pass
+STU1056,Female,22.0,IT,85.3,6.3,6.6,,9.2,No,Yes,Postgraduate,74.0,92.0,69.0,70.0,Pass
+STU1057,Male,18.0,Civil,75.3,15.6,6.17,1.0,7.1,Yes,No,School,80.0,54.0,,63.0,Pass
+STU1058,Male,22.0,Computer Science,85.1,31.6,7.3,7.0,,No,Yes,,97.0,59.0,45.0,54.0,Pass
+STU1059,,18.0,Computer Science,90.6,9.2,5.7,8.0,,Yes,Yes,Postgraduate,38.0,95.0,76.0,72.0,Pass
+STU1060,Male,23.0,Computer Science,69.7,10.9,8.3,2.0,4.2,No,Yes,High School,75.0,61.0,29.0,59.0,Pass
+STU1061,Male,21.0,Civil,61.3,6.0,5.38,11.0,5.2,No,Yes,,88.0,93.0,37.0,69.0,Pass
+STU1062,Male,24.0,Civil,87.4,9.5,9.59,3.0,9.0,No,No,Postgraduate,20.0,22.0,91.0,40.0,Pass
+STU1063,,22.0,Computer Science,86.9,28.4,9.74,14.0,7.0,No,No,High School,87.0,76.0,,79.0,Pass
+STU1064,Male,24.0,AI & Data Science,82.9,30.4,4.4,0.0,6.4,Yes,No,High School,60.0,63.0,37.0,60.0,Pass
+STU1065,Male,21.0,Computer Science,84.7,21.1,7.89,2.0,4.1,No,Yes,School,59.0,33.0,39.0,40.0,Pass
+STU1066,Male,,AI & Data Science,63.0,5.0,4.98,10.0,7.1,No,No,Postgraduate,85.0,98.0,30.0,76.0,Pass
+STU1067,Female,22.0,IT,58.6,6.3,4.55,5.0,6.3,No,Yes,Graduate,,82.0,62.0,71.0,Pass
+STU1068,Male,19.0,Civil,59.3,9.4,5.76,7.0,8.3,Yes,No,High School,80.0,40.0,25.0,39.0,Fail
+STU1069,Male,24.0,Civil,88.3,21.1,6.63,0.0,8.4,No,No,School,29.0,84.0,89.0,68.0,Pass
+STU1070,,17.0,AI & Data Science,75.8,9.1,6.94,13.0,5.5,No,No,Graduate,57.0,27.0,83.0,63.0,Pass
+STU1071,Male,22.0,Electronics,,8.8,6.12,0.0,5.6,Yes,No,Graduate,,91.0,57.0,76.0,Pass
+STU1072,Male,21.0,Electronics,80.3,24.2,4.3,2.0,5.1,Yes,Yes,Postgraduate,45.0,32.0,97.0,46.0,Pass
+STU1073,Male,24.0,Electronics,61.0,5.3,6.44,13.0,4.6,Yes,Yes,Graduate,57.0,60.0,74.0,73.0,Pass
+STU1074,Male,17.0,Electronics,96.9,15.8,5.37,15.0,9.0,Yes,Yes,Postgraduate,33.0,73.0,64.0,70.0,Pass
+STU1075,Female,24.0,Civil,94.4,,,3.0,9.9,No,No,Postgraduate,85.0,88.0,33.0,72.0,Pass
+STU1076,Male,23.0,AI & Data Science,55.5,8.7,6.42,,7.5,No,No,High School,34.0,91.0,28.0,65.0,Pass
+STU1077,Male,17.0,Computer Science,86.2,9.4,6.11,6.0,7.1,Yes,No,Postgraduate,73.0,32.0,35.0,51.0,Pass
+STU1078,Male,19.0,Electronics,98.3,21.7,9.74,13.0,6.5,,Yes,School,28.0,65.0,22.0,38.0,Fail
+STU1079,Male,21.0,Mechanical,64.8,21.8,5.09,0.0,5.2,Yes,Yes,Graduate,87.0,61.0,25.0,55.0,Pass
+STU1080,Male,22.0,IT,57.4,15.2,4.24,15.0,4.9,Yes,Yes,Graduate,32.0,88.0,62.0,61.0,Pass
+STU1081,,23.0,Computer Science,92.1,16.6,,2.0,7.8,Yes,No,Postgraduate,59.0,33.0,35.0,51.0,Pass
+STU1082,Female,23.0,IT,74.5,5.4,9.76,2.0,4.4,No,Yes,School,92.0,30.0,44.0,55.0,Pass
+STU1083,Male,19.0,Mechanical,63.7,16.6,7.2,5.0,5.5,Yes,Yes,School,76.0,77.0,74.0,,Pass
+STU1084,Male,18.0,,,15.6,9.23,7.0,8.1,No,No,High School,,56.0,32.0,75.0,Pass
+STU1085,Female,,Mechanical,62.4,6.9,7.69,14.0,8.1,Yes,No,High School,45.0,61.0,26.0,51.0,Pass
+STU1086,Male,18.0,Computer Science,80.0,33.2,8.5,13.0,8.6,No,No,Postgraduate,86.0,50.0,96.0,86.0,Pass
+STU1087,Male,21.0,Mechanical,60.4,3.6,8.16,4.0,5.0,No,Yes,School,77.0,91.0,68.0,79.0,Pass
+STU1088,Female,18.0,Computer Science,78.2,19.4,6.02,13.0,5.4,Yes,No,Postgraduate,88.0,46.0,46.0,58.0,Pass
+STU1089,Male,22.0,Computer Science,67.6,1.9,8.73,13.0,8.1,Yes,Yes,Graduate,47.0,87.0,71.0,59.0,Pass
+STU1090,Male,24.0,Mechanical,56.0,8.6,4.32,11.0,9.4,No,Yes,School,59.0,75.0,54.0,61.0,Pass
+STU1091,Male,22.0,AI & Data Science,88.0,15.7,6.15,3.0,8.5,No,Yes,High School,75.0,47.0,85.0,68.0,Pass
+STU1092,Male,17.0,Electronics,61.9,30.1,8.79,0.0,9.1,No,No,High School,70.0,50.0,30.0,54.0,Pass
+STU1093,Male,23.0,Mechanical,98.0,30.6,5.4,0.0,4.6,No,No,School,82.0,22.0,99.0,51.0,Pass
+STU1094,Male,18.0,AI & Data Science,99.5,19.1,6.36,0.0,7.1,No,No,Postgraduate,58.0,84.0,69.0,71.0,Pass
+STU1095,Male,19.0,Electronics,55.2,30.2,5.84,13.0,10.0,Yes,No,Graduate,33.0,29.0,98.0,46.0,Pass
+STU1096,Other,19.0,Mechanical,65.4,20.4,6.43,6.0,4.3,No,No,Graduate,21.0,61.0,92.0,64.0,Pass
+STU1097,Male,18.0,Civil,89.7,21.5,7.47,,4.4,Yes,No,Graduate,24.0,28.0,41.0,43.0,Pass
+STU1098,Female,18.0,Mechanical,92.9,2.7,6.57,12.0,9.1,No,Yes,Postgraduate,,84.0,67.0,82.0,Pass
+STU1099,Male,19.0,Mechanical,61.0,30.2,7.46,,8.2,Yes,No,High School,77.0,36.0,44.0,65.0,Pass
+STU1100,Female,24.0,IT,79.5,16.0,5.14,13.0,4.9,No,Yes,Graduate,56.0,77.0,79.0,71.0,Pass
+STU1101,,18.0,Civil,99.7,12.0,9.41,8.0,4.4,No,No,High School,93.0,37.0,22.0,62.0,Pass
+STU1102,Female,22.0,AI & Data Science,70.0,14.0,9.19,12.0,9.8,No,,Graduate,37.0,99.0,29.0,62.0,Pass
+STU1103,Male,18.0,IT,95.5,23.8,6.5,14.0,6.3,,Yes,High School,80.0,77.0,82.0,,Pass
+STU1104,Male,17.0,AI & Data Science,99.7,7.5,4.61,4.0,7.8,,Yes,Postgraduate,27.0,49.0,20.0,30.0,Fail
+STU1105,Female,18.0,IT,90.0,30.2,4.87,14.0,4.9,Yes,No,High School,67.0,39.0,92.0,64.0,Pass
+STU1106,,23.0,AI & Data Science,92.0,11.2,5.26,10.0,9.9,Yes,Yes,High School,74.0,68.0,74.0,68.0,Pass
+STU1107,Male,23.0,,76.9,18.4,8.64,6.0,9.5,No,Yes,Postgraduate,50.0,78.0,60.0,67.0,Pass
+STU1108,Female,17.0,Computer Science,63.2,20.8,6.1,9.0,6.0,Yes,No,Graduate,54.0,80.0,62.0,59.0,Pass
+STU1109,Female,23.0,IT,82.0,12.4,7.93,10.0,10.0,Yes,No,Postgraduate,21.0,53.0,24.0,45.0,Pass
+STU1110,Female,19.0,Civil,86.6,31.2,6.74,10.0,8.0,Yes,Yes,School,71.0,30.0,58.0,56.0,Pass
+STU1111,Male,21.0,IT,68.3,33.1,7.04,13.0,6.4,Yes,No,High School,21.0,90.0,89.0,74.0,Pass
+STU1112,Female,24.0,AI & Data Science,67.1,21.3,7.94,3.0,5.2,Yes,No,School,36.0,68.0,41.0,59.0,Pass
+STU1113,Female,24.0,Civil,78.9,28.9,8.88,15.0,8.7,Yes,No,School,97.0,60.0,23.0,70.0,Pass
+STU1114,Female,17.0,Mechanical,75.8,23.2,7.68,1.0,4.3,No,Yes,Graduate,48.0,,,76.0,Pass
+STU1115,Male,20.0,Civil,81.0,34.4,4.57,0.0,7.6,No,Yes,High School,53.0,23.0,80.0,54.0,Pass
+STU1116,Female,17.0,Electronics,63.1,30.2,6.26,11.0,9.8,No,Yes,,87.0,92.0,93.0,79.0,Pass
+STU1117,Female,24.0,Electronics,87.1,20.7,6.55,13.0,5.7,No,No,High School,36.0,93.0,100.0,77.0,Pass
+STU1118,Male,19.0,Mechanical,93.7,4.9,7.73,12.0,7.4,Yes,No,Postgraduate,74.0,50.0,97.0,65.0,Pass
+STU1119,Male,18.0,Mechanical,74.3,17.1,4.42,14.0,9.6,Yes,No,School,55.0,67.0,20.0,49.0,Pass
+STU1120,Male,23.0,Civil,77.8,12.6,7.89,6.0,5.4,No,Yes,Postgraduate,20.0,76.0,47.0,61.0,Pass
+STU1121,Female,23.0,,78.9,20.6,8.2,6.0,4.0,,Yes,Graduate,71.0,46.0,26.0,58.0,Pass
+STU1122,Female,23.0,AI & Data Science,84.4,7.0,8.02,10.0,8.4,Yes,Yes,School,47.0,75.0,33.0,58.0,Pass
+STU1123,Female,24.0,Electronics,86.6,,8.05,5.0,7.7,No,Yes,Graduate,77.0,36.0,83.0,72.0,Pass
+STU1124,Male,23.0,AI & Data Science,99.9,17.5,8.35,14.0,7.9,Yes,Yes,Postgraduate,23.0,97.0,56.0,71.0,Pass
+STU1125,Male,18.0,Civil,84.5,24.6,5.71,14.0,5.1,Yes,No,School,70.0,27.0,23.0,40.0,Pass
+STU1126,Female,18.0,Computer Science,67.0,30.3,7.15,7.0,9.5,Yes,No,Postgraduate,21.0,68.0,93.0,66.0,Pass
+STU1127,,22.0,Mechanical,75.4,17.4,8.62,5.0,5.1,No,Yes,School,89.0,30.0,46.0,55.0,Pass
+STU1128,Female,19.0,IT,69.4,8.6,7.27,3.0,7.7,No,No,High School,97.0,99.0,100.0,97.0,Pass
+STU1129,Female,22.0,Electronics,81.1,13.0,8.71,13.0,5.3,Yes,No,School,38.0,69.0,64.0,,Pass
+STU1130,Female,22.0,Mechanical,90.7,2.3,4.29,6.0,7.7,Yes,No,Postgraduate,87.0,55.0,67.0,66.0,Pass
+STU1131,Male,24.0,Electronics,99.0,4.7,8.78,1.0,6.9,Yes,Yes,School,47.0,68.0,64.0,64.0,Pass
+STU1132,Male,23.0,Electronics,66.5,14.0,9.71,5.0,,No,Yes,High School,57.0,44.0,42.0,56.0,Pass
+STU1133,Female,18.0,Mechanical,91.6,14.8,7.64,5.0,9.1,No,Yes,Postgraduate,36.0,41.0,48.0,52.0,Pass
+STU1134,Female,24.0,Mechanical,99.2,16.0,8.45,10.0,8.2,No,No,Postgraduate,80.0,91.0,35.0,69.0,Pass
+STU1135,Male,20.0,Civil,87.2,29.3,,4.0,4.8,No,Yes,Graduate,87.0,91.0,51.0,81.0,Pass
+STU1136,Other,22.0,Electronics,87.5,19.4,6.73,5.0,5.4,Yes,Yes,High School,34.0,50.0,71.0,52.0,Pass
+STU1137,Male,21.0,Mechanical,74.7,30.1,6.66,5.0,10.0,Yes,Yes,Postgraduate,81.0,73.0,65.0,72.0,Pass
+STU1138,Female,23.0,Electronics,77.0,7.1,8.52,3.0,5.5,Yes,Yes,High School,28.0,96.0,78.0,70.0,Pass
+STU1139,Female,18.0,,89.9,8.7,9.65,0.0,4.6,Yes,No,School,34.0,25.0,99.0,56.0,Pass
+STU1140,Female,20.0,Civil,65.5,16.3,5.18,8.0,5.1,No,Yes,,28.0,60.0,35.0,42.0,Pass
+STU1141,Female,23.0,AI & Data Science,66.6,,6.17,2.0,8.8,Yes,No,School,94.0,52.0,51.0,55.0,Pass
+STU1142,Female,23.0,Mechanical,58.4,34.7,5.05,5.0,5.5,No,Yes,High School,93.0,26.0,81.0,52.0,Pass
+STU1143,Female,19.0,Computer Science,95.2,3.1,6.35,7.0,10.0,Yes,Yes,Postgraduate,61.0,67.0,95.0,72.0,Pass
+STU1144,Male,18.0,Mechanical,56.0,23.3,7.68,5.0,9.4,Yes,Yes,Graduate,47.0,98.0,61.0,68.0,Pass
+STU1145,Female,20.0,Civil,61.9,11.8,9.21,7.0,7.2,No,No,Graduate,98.0,66.0,47.0,80.0,Pass
+STU1146,Female,17.0,IT,60.5,24.9,7.63,0.0,6.3,No,No,Graduate,76.0,50.0,60.0,63.0,Pass
+STU1147,Male,18.0,Electronics,96.5,20.0,6.15,12.0,6.3,No,Yes,Graduate,24.0,29.0,23.0,25.0,Fail
+STU1148,Female,22.0,Computer Science,74.6,6.7,,5.0,4.5,No,No,,77.0,78.0,32.0,64.0,Pass
+STU1149,Male,17.0,Mechanical,99.8,15.6,9.94,2.0,6.4,Yes,Yes,Postgraduate,41.0,91.0,37.0,66.0,Pass
+STU1150,Female,19.0,IT,83.3,6.2,4.44,12.0,7.7,Yes,No,Postgraduate,,69.0,43.0,53.0,Pass
+STU1151,Female,18.0,Electronics,72.4,4.9,9.19,7.0,4.9,No,No,High School,92.0,53.0,52.0,77.0,Pass
+STU1152,Female,21.0,Computer Science,,11.4,4.1,11.0,6.7,Yes,Yes,Graduate,79.0,43.0,33.0,49.0,Pass
+STU1153,Male,17.0,Electronics,87.4,3.4,6.06,9.0,8.3,Yes,Yes,School,77.0,96.0,55.0,83.0,Pass
+STU1154,Male,24.0,Computer Science,58.7,30.6,7.1,10.0,5.1,Yes,Yes,School,84.0,36.0,90.0,67.0,Pass
+STU1155,Male,20.0,Civil,92.2,27.0,6.31,9.0,9.1,No,Yes,School,96.0,51.0,67.0,71.0,Pass
+STU1156,Female,17.0,AI & Data Science,,2.2,9.39,3.0,8.9,,No,Graduate,77.0,71.0,28.0,,Pass
+STU1157,Female,21.0,Computer Science,99.1,1.8,7.77,14.0,8.3,Yes,Yes,School,59.0,26.0,29.0,51.0,Pass
+STU1158,Male,20.0,IT,78.3,29.6,5.73,9.0,7.3,Yes,No,Postgraduate,46.0,52.0,55.0,51.0,Pass
+STU1159,Male,21.0,Electronics,68.7,28.5,9.58,0.0,7.7,No,No,High School,31.0,21.0,59.0,44.0,Pass
+STU1160,Male,18.0,Electronics,61.1,3.9,6.3,10.0,5.5,Yes,Yes,Graduate,31.0,75.0,40.0,53.0,Pass
+STU1161,Female,21.0,AI & Data Science,88.8,22.4,9.45,4.0,7.8,No,Yes,High School,20.0,46.0,59.0,50.0,Pass
+STU1162,Female,19.0,Electronics,85.4,,6.98,0.0,4.4,No,Yes,High School,47.0,45.0,99.0,59.0,Pass
+STU1163,Female,19.0,Mechanical,86.9,25.6,4.4,8.0,4.1,Yes,No,Graduate,49.0,90.0,72.0,67.0,Pass
+STU1164,Female,21.0,Mechanical,58.4,32.2,9.42,2.0,8.1,No,Yes,Postgraduate,98.0,28.0,81.0,67.0,Pass
+STU1165,Male,17.0,Mechanical,92.0,30.2,7.37,5.0,8.2,No,Yes,Graduate,72.0,53.0,62.0,64.0,Pass
+STU1166,Female,17.0,AI & Data Science,57.4,31.8,8.22,0.0,4.0,No,Yes,Graduate,,75.0,53.0,65.0,Pass
+STU1167,Male,20.0,IT,87.5,4.5,7.04,11.0,4.3,Yes,Yes,School,79.0,90.0,60.0,76.0,Pass
+STU1168,Male,,Electronics,75.0,33.1,7.99,11.0,7.2,No,No,Postgraduate,23.0,89.0,97.0,65.0,Pass
+STU1169,Male,,Mechanical,64.1,19.6,8.62,1.0,6.0,No,Yes,Graduate,27.0,78.0,,64.0,Pass
+STU1170,Female,18.0,Electronics,100.0,2.4,5.21,12.0,4.9,No,Yes,Graduate,56.0,100.0,91.0,72.0,Pass
+STU1171,Female,18.0,,69.4,29.4,7.93,10.0,9.5,Yes,No,High School,45.0,35.0,20.0,41.0,Pass
+STU1172,Male,20.0,IT,79.0,16.9,9.15,13.0,6.8,Yes,Yes,School,28.0,81.0,49.0,65.0,Pass
+STU1173,Male,,Mechanical,61.5,8.6,7.37,10.0,7.8,Yes,Yes,Graduate,32.0,44.0,28.0,35.0,Fail
+STU1174,Male,,AI & Data Science,87.7,22.1,6.69,8.0,9.7,No,Yes,Graduate,91.0,66.0,84.0,75.0,Pass
+STU1175,Male,20.0,Computer Science,96.5,,9.24,13.0,6.8,No,No,Graduate,51.0,37.0,72.0,56.0,Pass
+STU1176,Male,20.0,AI & Data Science,99.7,2.8,7.19,14.0,5.0,No,No,Graduate,100.0,38.0,92.0,67.0,Pass
+STU1177,Male,18.0,Mechanical,65.6,31.6,5.15,11.0,4.1,Yes,No,School,39.0,35.0,,31.0,Fail
+STU1178,Female,17.0,Mechanical,90.2,15.4,8.65,4.0,5.9,Yes,No,Graduate,50.0,49.0,,50.0,Pass
+STU1179,Female,21.0,Civil,71.0,18.6,8.58,2.0,4.4,,Yes,High School,20.0,38.0,64.0,50.0,Pass
+STU1180,Female,,Mechanical,90.6,23.1,6.38,10.0,9.6,No,No,Graduate,62.0,98.0,36.0,71.0,Pass
+STU1181,Female,23.0,Civil,90.2,32.1,9.69,0.0,9.8,No,No,Postgraduate,91.0,20.0,91.0,66.0,Pass
+STU1182,Male,22.0,Electronics,76.7,1.4,5.41,4.0,4.2,No,No,School,92.0,44.0,100.0,72.0,Pass
+STU1183,Male,17.0,AI & Data Science,60.1,34.1,8.29,1.0,4.6,No,No,School,85.0,64.0,91.0,75.0,Pass
+STU1184,Female,20.0,Electronics,65.2,17.3,,6.0,8.0,Yes,No,Graduate,85.0,90.0,56.0,75.0,Pass
+STU1185,Female,21.0,Civil,86.8,19.0,9.26,2.0,6.4,Yes,Yes,Postgraduate,68.0,30.0,,43.0,Pass
+STU1186,Male,23.0,AI & Data Science,92.9,,5.73,1.0,4.7,Yes,Yes,Postgraduate,37.0,33.0,79.0,41.0,Pass
+STU1187,Male,23.0,Computer Science,81.9,24.4,7.92,3.0,9.8,No,Yes,High School,58.0,89.0,97.0,77.0,Pass
+STU1188,Female,22.0,Civil,84.4,7.1,6.62,,9.3,No,Yes,,20.0,99.0,40.0,70.0,Pass
+STU1189,Female,23.0,Mechanical,96.4,16.5,6.34,15.0,5.3,Yes,No,Graduate,53.0,26.0,32.0,42.0,Pass
+STU1190,Female,18.0,Electronics,86.7,18.2,9.13,0.0,8.1,No,Yes,Postgraduate,36.0,59.0,40.0,53.0,Pass
+STU1191,Female,20.0,Civil,78.1,12.1,4.62,3.0,6.4,Yes,No,Graduate,60.0,96.0,76.0,70.0,Pass
+STU1192,Male,18.0,Computer Science,55.5,23.3,4.98,11.0,5.1,No,No,School,50.0,24.0,58.0,41.0,Pass
+STU1193,Female,18.0,IT,79.4,30.0,7.99,3.0,7.3,Yes,Yes,School,60.0,64.0,46.0,62.0,Pass
+STU1194,Female,20.0,IT,58.7,14.3,7.2,3.0,6.3,No,No,Graduate,60.0,57.0,95.0,70.0,Pass
+STU1195,Male,19.0,IT,82.3,9.7,5.61,7.0,8.5,Yes,Yes,Postgraduate,73.0,48.0,62.0,56.0,Pass
+STU1196,Male,18.0,Electronics,75.9,24.1,9.48,15.0,7.8,Yes,Yes,Graduate,69.0,55.0,52.0,62.0,Pass
+STU1197,Female,19.0,IT,76.1,6.4,5.07,1.0,8.5,No,Yes,Graduate,27.0,46.0,53.0,48.0,Pass
+STU1198,Female,17.0,Civil,83.8,30.6,8.7,12.0,6.2,No,No,Postgraduate,80.0,83.0,97.0,87.0,Pass
+STU1199,Female,23.0,Electronics,88.2,32.0,9.52,12.0,5.2,Yes,No,Postgraduate,66.0,71.0,53.0,66.0,Pass
+STU1200,Female,24.0,Mechanical,63.8,5.3,8.22,10.0,5.0,No,,School,65.0,86.0,58.0,76.0,Pass
+STU1201,Other,21.0,Civil,90.0,27.1,7.5,4.0,7.5,No,Yes,Graduate,83.0,42.0,87.0,74.0,Pass
+STU1202,Male,19.0,Mechanical,97.9,15.9,,11.0,8.0,No,Yes,Graduate,83.0,78.0,62.0,63.0,Pass
+STU1203,Female,21.0,Mechanical,69.6,10.6,6.49,11.0,,No,No,High School,24.0,35.0,100.0,52.0,Pass
+STU1204,Female,20.0,Electronics,84.9,10.1,6.83,1.0,5.2,Yes,No,High School,96.0,51.0,37.0,56.0,Pass
+STU1205,Male,22.0,Mechanical,86.6,7.8,6.67,3.0,8.2,Yes,Yes,High School,47.0,92.0,84.0,71.0,Pass
+STU1206,Male,19.0,IT,68.9,7.2,4.56,9.0,7.9,,Yes,Graduate,66.0,74.0,99.0,75.0,Pass
+STU1207,Male,24.0,Computer Science,60.4,16.8,8.47,0.0,4.9,Yes,No,Graduate,37.0,44.0,94.0,52.0,Pass
+STU1208,Male,21.0,Civil,91.3,24.5,8.51,8.0,8.6,No,No,School,63.0,57.0,78.0,65.0,Pass
+STU1209,Female,20.0,Electronics,92.3,9.0,4.93,,5.5,Yes,Yes,Graduate,58.0,,90.0,56.0,Pass
+STU1210,Male,22.0,Civil,,25.9,6.39,4.0,5.4,,Yes,School,27.0,76.0,22.0,55.0,Pass
+STU1211,Male,,Computer Science,94.2,23.6,6.62,14.0,9.6,No,No,School,51.0,39.0,72.0,56.0,Pass
+STU1212,Other,23.0,Mechanical,97.5,12.7,8.29,5.0,9.3,No,Yes,School,36.0,70.0,,59.0,Pass
+STU1213,Male,22.0,AI & Data Science,70.4,14.8,6.04,4.0,4.8,No,No,Graduate,65.0,31.0,60.0,53.0,Pass
+STU1214,Male,,AI & Data Science,72.2,14.8,8.9,4.0,7.4,No,Yes,Postgraduate,78.0,91.0,57.0,81.0,Pass
+STU1215,Male,22.0,IT,82.1,5.6,7.3,2.0,8.2,Yes,Yes,School,41.0,57.0,82.0,65.0,Pass
+STU1216,Male,17.0,IT,89.5,4.4,8.41,7.0,7.5,No,No,Postgraduate,68.0,68.0,47.0,69.0,Pass
+STU1217,Female,22.0,Civil,67.1,23.2,4.89,3.0,4.0,Yes,No,School,41.0,71.0,79.0,65.0,Pass
+STU1218,Female,23.0,IT,97.0,23.3,4.62,10.0,4.9,No,No,School,37.0,43.0,95.0,48.0,Pass
+STU1219,Female,23.0,IT,87.3,23.5,4.21,13.0,5.2,Yes,No,High School,92.0,97.0,82.0,,Pass
+STU1220,Female,23.0,Electronics,67.5,3.2,7.86,3.0,7.9,No,No,High School,90.0,97.0,32.0,87.0,Pass
+STU1221,Male,20.0,Electronics,78.2,2.7,4.94,14.0,4.8,Yes,Yes,Postgraduate,72.0,43.0,80.0,44.0,Pass
+STU1222,Female,21.0,Computer Science,96.8,8.6,5.08,6.0,7.2,No,Yes,High School,84.0,60.0,23.0,67.0,Pass
+STU1223,Female,18.0,AI & Data Science,,9.4,9.59,4.0,4.2,No,Yes,School,88.0,83.0,34.0,82.0,Pass
+STU1224,Female,21.0,Civil,62.2,21.9,9.29,3.0,5.6,No,No,High School,32.0,,33.0,55.0,Pass
+STU1225,Male,22.0,Computer Science,89.9,13.3,6.38,13.0,5.1,No,No,Graduate,78.0,45.0,59.0,67.0,Pass
+STU1226,Male,17.0,,96.4,29.9,5.93,13.0,5.4,No,No,Graduate,56.0,81.0,77.0,64.0,Pass
+STU1227,Male,17.0,Computer Science,83.1,21.1,5.62,1.0,8.7,No,Yes,High School,22.0,39.0,21.0,37.0,Fail
+STU1228,Female,22.0,Civil,95.0,27.0,,2.0,5.9,No,Yes,High School,61.0,36.0,43.0,49.0,Pass
+STU1229,Female,22.0,Computer Science,97.0,18.1,,14.0,7.8,Yes,No,Graduate,29.0,94.0,61.0,80.0,Pass
+STU1230,Female,18.0,Electronics,83.6,3.1,4.46,1.0,7.6,No,No,High School,66.0,49.0,58.0,50.0,Pass
+STU1231,Other,17.0,IT,69.6,12.0,8.58,13.0,8.1,Yes,Yes,High School,37.0,69.0,26.0,55.0,Pass
+STU1232,Male,,Electronics,78.2,9.9,9.06,4.0,6.3,Yes,Yes,Graduate,39.0,86.0,63.0,73.0,Pass
+STU1233,Male,17.0,IT,73.3,33.9,9.07,2.0,7.7,Yes,Yes,Postgraduate,34.0,82.0,91.0,72.0,Pass
+STU1234,Male,20.0,Electronics,71.6,3.1,6.37,0.0,9.0,No,No,Postgraduate,22.0,90.0,25.0,52.0,Pass
+STU1235,Female,18.0,,91.2,8.4,4.47,4.0,7.6,No,No,High School,46.0,,30.0,55.0,Pass
+STU1236,Female,24.0,Civil,76.3,15.4,6.34,3.0,5.1,Yes,No,High School,50.0,89.0,91.0,70.0,Pass
+STU1237,Female,22.0,,72.4,24.9,8.72,4.0,6.6,Yes,No,Graduate,60.0,67.0,38.0,64.0,Pass
+STU1238,Male,20.0,Civil,82.2,34.6,5.56,7.0,5.4,No,Yes,Postgraduate,75.0,62.0,56.0,62.0,Pass
+STU1239,Male,18.0,AI & Data Science,74.9,21.7,4.68,8.0,4.4,Yes,No,High School,30.0,58.0,36.0,48.0,Pass
+STU1240,Male,18.0,IT,60.4,5.4,4.03,5.0,8.2,No,No,Postgraduate,70.0,87.0,27.0,53.0,Pass
+STU1241,Female,21.0,Electronics,59.9,25.5,9.77,2.0,7.7,No,Yes,Graduate,75.0,99.0,48.0,81.0,Pass
+STU1242,Female,17.0,IT,72.2,10.6,5.46,2.0,4.2,Yes,No,Postgraduate,52.0,25.0,64.0,41.0,Pass
+STU1243,Female,19.0,Mechanical,98.3,12.9,4.01,0.0,9.0,No,Yes,School,33.0,70.0,20.0,46.0,Pass
+STU1244,Female,22.0,AI & Data Science,55.7,30.5,6.95,,8.7,No,No,Postgraduate,100.0,95.0,55.0,87.0,Pass
+STU1245,Male,23.0,Mechanical,76.9,25.8,6.14,1.0,9.2,Yes,Yes,Postgraduate,64.0,48.0,56.0,,Pass
+STU1246,Female,22.0,Mechanical,79.1,3.0,5.05,6.0,8.7,Yes,Yes,Postgraduate,22.0,81.0,33.0,48.0,Pass
+STU1247,Female,18.0,Electronics,88.5,30.2,6.05,5.0,4.8,No,No,High School,48.0,27.0,100.0,60.0,Pass
+STU1248,Male,17.0,Electronics,79.5,33.2,7.23,13.0,7.8,,Yes,High School,63.0,34.0,51.0,49.0,Pass
+STU1249,Female,24.0,IT,82.9,22.7,7.38,12.0,7.9,Yes,Yes,,30.0,47.0,97.0,66.0,Pass
+STU1250,Female,21.0,Computer Science,64.4,11.1,8.95,1.0,8.2,No,Yes,Postgraduate,34.0,75.0,80.0,66.0,Pass
+STU1251,Male,20.0,AI & Data Science,61.8,18.4,5.49,2.0,8.7,No,Yes,High School,38.0,73.0,43.0,60.0,Pass
+STU1252,Male,24.0,Electronics,94.9,2.2,4.14,7.0,5.2,Yes,No,,32.0,26.0,43.0,34.0,Fail
+STU1253,Male,21.0,IT,76.0,8.8,9.95,0.0,9.1,Yes,,High School,63.0,30.0,23.0,51.0,Pass
+STU1254,Male,17.0,IT,98.2,16.8,9.57,3.0,5.0,No,Yes,School,68.0,22.0,41.0,51.0,Pass
+STU1255,Male,21.0,Computer Science,88.9,10.6,9.87,11.0,6.1,Yes,No,High School,85.0,60.0,100.0,92.0,Pass
+STU1256,Male,23.0,IT,92.3,1.0,7.2,6.0,5.6,No,Yes,High School,54.0,96.0,51.0,71.0,Pass
+STU1257,Female,22.0,AI & Data Science,87.7,12.9,6.96,10.0,9.0,Yes,Yes,School,91.0,95.0,69.0,79.0,Pass
+STU1258,,21.0,Mechanical,85.0,23.3,5.28,8.0,,Yes,Yes,Postgraduate,71.0,90.0,64.0,69.0,Pass
+STU1259,Female,23.0,Electronics,79.8,23.9,7.92,5.0,5.2,No,No,School,50.0,74.0,42.0,59.0,Pass
+STU1260,Male,18.0,IT,99.6,6.3,5.79,5.0,9.5,Yes,No,School,38.0,61.0,91.0,59.0,Pass
+STU1261,Female,21.0,Computer Science,73.3,9.4,8.22,1.0,6.8,Yes,Yes,,34.0,23.0,74.0,44.0,Pass
+STU1262,Male,24.0,AI & Data Science,70.3,7.7,7.06,3.0,7.8,No,Yes,School,54.0,99.0,83.0,80.0,Pass
+STU1263,Female,22.0,AI & Data Science,65.0,22.1,9.69,9.0,9.9,No,Yes,High School,47.0,65.0,43.0,62.0,Pass
+STU1264,Other,19.0,IT,98.8,23.2,9.42,,9.8,No,No,Postgraduate,100.0,67.0,82.0,85.0,Pass
+STU1265,Female,19.0,IT,55.5,9.7,6.61,5.0,7.1,Yes,Yes,Graduate,85.0,73.0,57.0,79.0,Pass
+STU1266,Female,24.0,IT,64.3,33.1,5.05,9.0,4.9,No,Yes,Postgraduate,66.0,60.0,75.0,63.0,Pass
+STU1267,Female,20.0,IT,68.3,12.0,5.99,6.0,,No,Yes,School,90.0,21.0,25.0,40.0,Pass
+STU1268,Female,23.0,Computer Science,95.9,9.7,4.4,9.0,7.1,No,Yes,Postgraduate,,53.0,56.0,49.0,Pass
+STU1269,Male,20.0,Electronics,60.1,30.5,8.21,3.0,4.7,Yes,Yes,School,31.0,25.0,88.0,48.0,Pass
+STU1270,Female,17.0,Mechanical,90.2,21.9,8.34,13.0,8.4,No,No,Graduate,79.0,83.0,79.0,88.0,Pass
+STU1271,Female,19.0,IT,58.8,,,9.0,4.1,Yes,Yes,,53.0,98.0,62.0,64.0,Pass
+STU1272,Male,20.0,IT,85.3,22.6,4.16,4.0,7.1,No,Yes,,74.0,49.0,95.0,62.0,Pass
+STU1273,Male,24.0,Civil,90.7,30.4,5.56,5.0,5.3,Yes,No,School,46.0,73.0,41.0,63.0,Pass
+STU1274,Female,20.0,AI & Data Science,99.8,28.0,9.22,7.0,8.6,No,Yes,School,25.0,72.0,94.0,67.0,Pass
+STU1275,Male,17.0,Mechanical,64.5,8.7,,1.0,8.1,Yes,Yes,School,23.0,59.0,67.0,56.0,Pass
+STU1276,Male,18.0,Electronics,91.2,9.0,8.42,3.0,5.6,No,Yes,Postgraduate,44.0,27.0,91.0,56.0,Pass
+STU1277,Male,19.0,Mechanical,72.4,27.9,9.94,2.0,6.7,No,Yes,High School,22.0,,31.0,70.0,Pass
+STU1278,Female,20.0,Electronics,74.6,12.8,8.08,15.0,9.0,Yes,Yes,Graduate,46.0,90.0,44.0,70.0,Pass
+STU1279,Male,18.0,Civil,59.7,14.5,9.01,1.0,5.8,Yes,Yes,Postgraduate,95.0,30.0,35.0,62.0,Pass
+STU1280,Male,24.0,Mechanical,71.7,19.2,5.22,10.0,7.4,Yes,Yes,School,84.0,98.0,67.0,88.0,Pass
+STU1281,,18.0,Electronics,80.4,10.0,8.07,3.0,5.3,Yes,Yes,Graduate,63.0,31.0,88.0,59.0,Pass
+STU1282,Female,18.0,Civil,60.7,16.2,7.56,0.0,6.7,Yes,No,Graduate,81.0,33.0,96.0,63.0,Pass
+STU1283,Male,23.0,IT,61.7,14.4,9.24,2.0,4.9,Yes,Yes,Graduate,22.0,100.0,93.0,79.0,Pass
+STU1284,Female,18.0,AI & Data Science,82.9,15.7,5.57,6.0,6.6,Yes,Yes,Postgraduate,77.0,94.0,87.0,78.0,Pass
+STU1285,Female,24.0,IT,60.7,23.6,4.8,6.0,5.6,No,Yes,Postgraduate,55.0,49.0,82.0,57.0,Pass
+STU1286,Female,19.0,Mechanical,93.3,12.6,4.62,3.0,6.5,No,No,Graduate,69.0,89.0,87.0,73.0,Pass
+STU1287,Male,24.0,IT,59.5,,4.64,1.0,7.6,No,Yes,Postgraduate,57.0,26.0,49.0,43.0,Pass
+STU1288,Female,,Computer Science,88.6,31.7,5.58,7.0,9.4,Yes,Yes,Postgraduate,99.0,,33.0,61.0,Pass
+STU1289,Male,22.0,Civil,99.3,11.1,5.95,4.0,4.9,Yes,Yes,Postgraduate,24.0,24.0,44.0,38.0,Fail
+STU1290,,24.0,Electronics,99.7,30.0,8.29,8.0,4.1,No,Yes,High School,84.0,60.0,50.0,66.0,Pass
+STU1291,Female,19.0,Electronics,61.5,14.1,9.23,1.0,4.4,Yes,Yes,Postgraduate,34.0,75.0,51.0,58.0,Pass
+STU1292,Male,21.0,Computer Science,93.6,10.5,6.23,15.0,5.7,No,No,School,71.0,,62.0,64.0,Pass
+STU1293,Male,18.0,Civil,84.6,18.6,4.25,9.0,7.9,No,No,School,66.0,84.0,86.0,77.0,Pass
+STU1294,Female,20.0,Electronics,83.0,22.0,4.32,,6.5,Yes,Yes,School,36.0,83.0,73.0,61.0,Pass
+STU1295,Female,24.0,Electronics,,32.3,6.92,3.0,8.2,No,No,Postgraduate,34.0,30.0,85.0,59.0,Pass
+STU1296,Male,17.0,AI & Data Science,82.5,19.8,8.71,11.0,10.0,No,Yes,High School,69.0,91.0,78.0,77.0,Pass
+STU1297,Female,21.0,Electronics,62.4,30.0,,13.0,8.5,Yes,Yes,School,23.0,20.0,34.0,29.0,Fail
+STU1298,Male,19.0,Computer Science,88.3,14.8,4.89,2.0,5.4,Yes,No,Postgraduate,70.0,81.0,81.0,62.0,Pass
+STU1299,Male,21.0,Civil,67.0,6.8,,12.0,,Yes,No,Postgraduate,45.0,59.0,98.0,58.0,Pass
+STU1300,Female,21.0,Computer Science,96.9,15.0,8.69,8.0,5.8,No,No,Graduate,95.0,50.0,70.0,,Pass
+STU1301,Female,19.0,AI & Data Science,64.4,7.7,7.3,13.0,6.9,No,No,High School,39.0,63.0,87.0,58.0,Pass
+STU1302,Male,17.0,Computer Science,87.5,12.1,5.01,0.0,7.1,No,Yes,High School,51.0,30.0,45.0,43.0,Pass
+STU1303,Female,18.0,Computer Science,64.9,7.5,5.99,5.0,6.1,Yes,No,School,27.0,24.0,24.0,,Fail
+STU1304,Male,23.0,Mechanical,60.5,27.3,4.37,8.0,6.8,No,No,Graduate,,80.0,36.0,57.0,Pass
+STU1305,Female,21.0,Electronics,84.2,6.2,7.85,14.0,7.7,Yes,Yes,School,71.0,62.0,22.0,55.0,Pass
+STU1306,Female,18.0,Computer Science,99.7,16.6,8.02,13.0,4.1,Yes,No,Postgraduate,69.0,45.0,54.0,62.0,Pass
+STU1307,Female,20.0,AI & Data Science,91.4,18.4,6.23,5.0,7.8,No,No,Graduate,71.0,68.0,60.0,78.0,Pass
+STU1308,Female,22.0,Civil,93.7,16.0,5.01,14.0,7.5,No,No,Graduate,62.0,64.0,92.0,75.0,Pass
+STU1309,Male,18.0,AI & Data Science,97.3,15.5,5.16,0.0,6.7,Yes,,Graduate,96.0,42.0,52.0,62.0,Pass
+STU1310,Female,,Computer Science,72.0,12.4,6.11,10.0,9.7,No,Yes,High School,69.0,86.0,62.0,72.0,Pass
+STU1311,Male,18.0,Electronics,92.9,6.5,7.57,3.0,9.9,Yes,No,Graduate,62.0,20.0,41.0,53.0,Pass
+STU1312,Female,23.0,Mechanical,,22.4,6.64,3.0,9.2,No,Yes,High School,71.0,43.0,40.0,55.0,Pass
+STU1313,Male,,Electronics,62.8,21.6,5.9,11.0,4.7,No,Yes,Graduate,76.0,68.0,52.0,68.0,Pass
+STU1314,Male,17.0,Computer Science,98.3,4.1,8.22,9.0,8.2,Yes,No,Postgraduate,61.0,,98.0,81.0,Pass
+STU1315,Female,23.0,IT,91.3,34.9,9.46,10.0,9.1,Yes,Yes,School,83.0,74.0,30.0,73.0,Pass
+STU1316,Male,19.0,Computer Science,65.4,2.4,6.56,0.0,9.0,,No,High School,83.0,97.0,85.0,82.0,Pass
+STU1317,Female,23.0,Computer Science,81.9,25.5,7.67,8.0,4.7,No,Yes,Postgraduate,97.0,36.0,48.0,70.0,Pass
+STU1318,Female,24.0,Mechanical,67.1,13.3,5.11,7.0,7.4,Yes,No,Postgraduate,45.0,43.0,61.0,62.0,Pass
+STU1319,Male,18.0,Civil,75.1,16.0,4.94,9.0,7.7,Yes,Yes,Postgraduate,75.0,30.0,86.0,48.0,Pass
+STU1320,Male,24.0,Electronics,95.3,18.8,5.66,,5.0,No,Yes,School,83.0,27.0,46.0,55.0,Pass
+STU1321,Male,20.0,Electronics,70.8,18.1,7.42,9.0,9.4,No,Yes,Graduate,93.0,32.0,65.0,62.0,Pass
+STU1322,Female,24.0,Mechanical,62.7,26.6,6.33,7.0,6.1,No,Yes,High School,65.0,72.0,47.0,56.0,Pass
+STU1323,Female,21.0,,57.4,32.8,6.47,8.0,6.7,Yes,No,,50.0,74.0,52.0,52.0,Pass
+STU1324,Male,17.0,AI & Data Science,83.3,3.3,7.37,15.0,,Yes,No,Graduate,81.0,55.0,61.0,63.0,Pass
+STU1325,Other,23.0,,78.1,14.5,5.95,3.0,7.5,No,No,Postgraduate,95.0,64.0,24.0,68.0,Pass
+STU1326,Female,21.0,Electronics,93.3,12.1,8.16,6.0,9.4,No,No,High School,47.0,65.0,77.0,64.0,Pass
+STU1327,Male,20.0,Civil,91.4,1.8,9.69,13.0,9.4,Yes,Yes,Postgraduate,98.0,92.0,62.0,93.0,Pass
+STU1328,Female,23.0,Civil,72.5,26.6,4.94,3.0,9.6,No,Yes,Graduate,90.0,50.0,59.0,59.0,Pass
+STU1329,Female,23.0,,86.3,8.7,8.8,13.0,5.8,No,Yes,,40.0,54.0,91.0,61.0,Pass
+STU1330,Male,18.0,Electronics,98.7,31.9,7.6,15.0,5.6,,No,High School,76.0,41.0,99.0,68.0,Pass
+STU1331,Male,18.0,AI & Data Science,92.7,8.5,8.35,5.0,7.3,Yes,No,High School,100.0,50.0,79.0,77.0,Pass
+STU1332,Male,18.0,Computer Science,76.0,20.6,8.27,3.0,8.1,No,Yes,School,23.0,88.0,87.0,78.0,Pass
+STU1333,Female,24.0,AI & Data Science,83.5,31.4,6.69,9.0,9.7,No,No,Postgraduate,66.0,53.0,93.0,68.0,Pass
+STU1334,Male,20.0,IT,86.6,9.5,8.27,13.0,6.3,Yes,No,Postgraduate,49.0,42.0,62.0,65.0,Pass
+STU1335,Female,17.0,Civil,72.6,24.5,5.43,14.0,7.5,Yes,No,Graduate,,93.0,83.0,89.0,Pass
+STU1336,Male,19.0,Computer Science,92.3,25.6,9.18,8.0,8.9,Yes,Yes,School,100.0,79.0,95.0,88.0,Pass
+STU1337,Male,23.0,IT,92.6,33.3,8.99,2.0,4.3,Yes,,Graduate,48.0,50.0,39.0,65.0,Pass
+STU1338,Male,17.0,AI & Data Science,,14.0,6.62,3.0,7.6,,No,High School,81.0,38.0,72.0,55.0,Pass
+STU1339,Female,17.0,Civil,77.3,20.3,6.77,1.0,5.6,Yes,No,High School,77.0,54.0,51.0,64.0,Pass
+STU1340,Male,21.0,AI & Data Science,70.0,1.3,4.51,11.0,7.0,Yes,Yes,High School,60.0,44.0,66.0,50.0,Pass
+STU1341,Female,21.0,Computer Science,72.1,28.0,5.56,12.0,7.2,No,No,School,58.0,39.0,58.0,53.0,Pass
+STU1342,Female,24.0,IT,89.6,8.6,6.31,5.0,8.2,No,No,School,55.0,60.0,60.0,49.0,Pass
+STU1343,Male,17.0,Computer Science,93.6,1.8,8.1,4.0,6.9,Yes,Yes,High School,41.0,52.0,48.0,56.0,Pass
+STU1344,Female,21.0,,81.3,31.7,5.74,5.0,9.2,Yes,No,School,88.0,64.0,66.0,82.0,Pass
+STU1345,Male,20.0,Mechanical,98.9,9.5,8.76,5.0,5.1,No,No,Graduate,23.0,84.0,52.0,62.0,Pass
+STU1346,Male,21.0,IT,84.2,28.3,5.64,14.0,6.7,Yes,No,Postgraduate,24.0,95.0,52.0,63.0,Pass
+STU1347,Female,22.0,AI & Data Science,88.3,33.2,6.99,8.0,9.1,,No,Graduate,92.0,28.0,,56.0,Pass
+STU1348,Female,19.0,IT,90.0,29.5,5.59,8.0,7.7,No,No,Postgraduate,38.0,44.0,59.0,46.0,Pass
+STU1349,Female,24.0,Electronics,58.6,17.6,9.03,6.0,5.9,No,Yes,Postgraduate,,32.0,40.0,,Pass
+STU1350,Female,19.0,,57.6,27.9,8.32,13.0,9.4,No,No,,82.0,62.0,35.0,59.0,Pass
+STU1351,Female,18.0,Mechanical,79.2,32.1,9.25,7.0,9.3,No,Yes,School,87.0,81.0,31.0,79.0,Pass
+STU1352,Male,24.0,IT,78.4,3.9,5.61,12.0,5.9,Yes,Yes,Graduate,91.0,29.0,73.0,65.0,Pass
+STU1353,,19.0,Electronics,69.3,30.0,9.72,0.0,9.8,Yes,No,School,80.0,46.0,89.0,56.0,Pass
+STU1354,Female,23.0,Mechanical,90.8,7.9,5.18,3.0,6.7,No,No,Graduate,67.0,49.0,71.0,58.0,Pass
+STU1355,Male,18.0,Computer Science,91.9,9.1,5.97,5.0,7.5,No,Yes,High School,43.0,20.0,23.0,44.0,Pass
+STU1356,Male,20.0,Computer Science,97.8,1.1,6.75,14.0,6.5,No,No,Postgraduate,63.0,42.0,69.0,62.0,Pass
+STU1357,Male,20.0,Civil,82.9,29.3,9.07,5.0,7.2,No,No,Postgraduate,96.0,,65.0,79.0,Pass
+STU1358,Male,24.0,AI & Data Science,86.0,6.9,7.82,,6.6,No,Yes,School,34.0,76.0,80.0,66.0,Pass
+STU1359,Male,20.0,,59.5,12.5,6.23,6.0,6.5,No,Yes,Graduate,42.0,90.0,53.0,66.0,Pass
+STU1360,Male,20.0,IT,59.3,,9.74,5.0,7.9,Yes,No,Graduate,42.0,50.0,95.0,64.0,Pass
+STU1361,Male,18.0,AI & Data Science,74.0,13.6,4.21,11.0,8.9,Yes,Yes,High School,94.0,97.0,55.0,64.0,Pass
+STU1362,Female,17.0,AI & Data Science,78.8,20.7,8.14,9.0,9.2,Yes,Yes,Postgraduate,57.0,79.0,71.0,64.0,Pass
+STU1363,Male,23.0,AI & Data Science,63.8,8.9,,13.0,4.2,Yes,No,School,55.0,29.0,53.0,53.0,Pass
+STU1364,Male,20.0,AI & Data Science,82.0,,,6.0,6.3,Yes,,Postgraduate,51.0,70.0,20.0,54.0,Pass
+STU1365,Female,17.0,AI & Data Science,55.3,26.5,7.44,14.0,9.6,Yes,No,Postgraduate,62.0,,62.0,54.0,Pass
+STU1366,Male,24.0,Mechanical,61.8,33.9,7.43,2.0,5.6,No,No,School,90.0,34.0,94.0,70.0,Pass
+STU1367,Female,23.0,,70.4,32.5,4.73,3.0,6.6,Yes,No,High School,33.0,69.0,31.0,41.0,Pass
+STU1368,Female,24.0,Civil,86.8,4.4,4.29,6.0,7.8,No,,High School,52.0,99.0,47.0,68.0,Pass
+STU1369,Female,22.0,Electronics,75.0,31.4,8.43,15.0,7.9,Yes,No,School,81.0,35.0,53.0,60.0,Pass
+STU1370,Male,22.0,Civil,88.2,32.6,9.29,14.0,5.9,No,No,Graduate,50.0,38.0,76.0,55.0,Pass
+STU1371,Male,17.0,Computer Science,89.7,3.9,7.6,12.0,8.4,No,No,High School,59.0,36.0,,45.0,Pass
+STU1372,Male,24.0,IT,64.7,16.0,4.65,15.0,4.7,No,Yes,High School,,97.0,47.0,,Pass
+STU1373,Female,18.0,AI & Data Science,57.0,27.3,4.88,12.0,6.2,No,No,Graduate,40.0,37.0,93.0,51.0,Pass
+STU1374,Male,22.0,IT,70.2,24.9,8.11,9.0,7.7,Yes,No,Postgraduate,84.0,22.0,93.0,65.0,Pass
+STU1375,Female,20.0,Civil,64.8,10.0,5.6,14.0,,No,No,Graduate,82.0,69.0,100.0,76.0,Pass
+STU1376,Female,22.0,AI & Data Science,60.9,,5.81,10.0,9.6,Yes,Yes,Postgraduate,21.0,61.0,31.0,47.0,Pass
+STU1377,Male,17.0,Civil,75.3,29.5,4.29,10.0,8.7,Yes,No,Graduate,37.0,89.0,76.0,64.0,Pass
+STU1378,Female,19.0,Electronics,91.7,11.6,4.56,2.0,8.6,Yes,No,High School,91.0,39.0,92.0,62.0,Pass
+STU1379,Female,18.0,AI & Data Science,66.0,17.1,9.46,3.0,9.6,Yes,Yes,High School,93.0,92.0,33.0,80.0,Pass
+STU1380,Female,21.0,Electronics,83.2,32.4,9.74,1.0,,Yes,No,Graduate,71.0,100.0,64.0,90.0,Pass
+STU1381,Female,20.0,Computer Science,59.0,22.1,5.89,4.0,5.2,Yes,No,Postgraduate,26.0,98.0,63.0,63.0,Pass
+STU1382,Female,22.0,IT,61.9,8.2,,3.0,7.5,Yes,Yes,Postgraduate,93.0,29.0,69.0,60.0,Pass
+STU1383,Other,21.0,AI & Data Science,90.0,,9.86,14.0,9.3,No,Yes,,100.0,64.0,78.0,85.0,Pass
+STU1384,Male,21.0,Electronics,68.2,2.8,6.54,0.0,8.9,No,No,Graduate,74.0,80.0,22.0,57.0,Pass
+STU1385,Male,22.0,IT,78.3,32.6,9.99,0.0,8.4,,Yes,Graduate,22.0,73.0,37.0,60.0,Pass
+STU1386,Other,18.0,Computer Science,69.5,9.2,,15.0,6.9,Yes,Yes,High School,72.0,89.0,26.0,71.0,Pass
+STU1387,Male,23.0,Civil,69.5,17.0,7.94,7.0,5.8,No,Yes,Graduate,,43.0,45.0,44.0,Pass
+STU1388,Female,22.0,Electronics,89.8,32.1,4.82,15.0,7.9,No,Yes,Postgraduate,42.0,69.0,62.0,48.0,Pass
+STU1389,Female,24.0,AI & Data Science,80.2,32.5,9.33,11.0,5.4,No,Yes,Graduate,54.0,79.0,79.0,75.0,Pass
+STU1390,Male,,Mechanical,68.0,28.8,4.27,5.0,6.2,No,No,Graduate,52.0,60.0,31.0,,Pass
+STU1391,Female,17.0,AI & Data Science,88.7,34.5,,10.0,7.3,No,Yes,Graduate,74.0,57.0,71.0,66.0,Pass
+STU1392,Female,18.0,Civil,,22.9,8.43,13.0,7.3,Yes,Yes,High School,91.0,89.0,72.0,79.0,Pass
+STU1393,Female,20.0,Civil,61.5,32.4,5.71,,,No,No,Graduate,47.0,68.0,74.0,66.0,Pass
+STU1394,Female,17.0,AI & Data Science,60.0,,5.99,1.0,6.1,No,Yes,Graduate,72.0,,58.0,60.0,Pass
+STU1395,Female,18.0,Computer Science,76.7,2.9,8.96,14.0,,Yes,Yes,High School,72.0,35.0,52.0,56.0,Pass
+STU1396,Female,21.0,IT,81.0,25.5,4.77,1.0,7.8,No,No,High School,83.0,66.0,95.0,76.0,Pass
+STU1397,Male,20.0,AI & Data Science,65.1,20.8,8.59,2.0,9.5,No,Yes,School,82.0,78.0,44.0,73.0,Pass
+STU1398,Female,18.0,IT,92.5,16.7,7.26,2.0,9.8,Yes,No,Graduate,67.0,27.0,21.0,49.0,Pass
+STU1399,Male,23.0,IT,70.5,19.0,8.14,15.0,7.6,Yes,Yes,Postgraduate,77.0,34.0,34.0,51.0,Pass
+STU1400,Female,22.0,AI & Data Science,56.5,12.3,9.27,11.0,5.4,Yes,No,Postgraduate,69.0,24.0,33.0,47.0,Pass
+STU1401,Female,20.0,Computer Science,97.7,17.7,,12.0,4.8,Yes,No,Graduate,33.0,74.0,41.0,49.0,Pass
+STU1402,Female,19.0,Civil,90.4,22.0,7.04,5.0,8.6,Yes,,Graduate,96.0,87.0,86.0,89.0,Pass
+STU1403,Male,20.0,AI & Data Science,95.3,7.5,5.65,10.0,9.3,Yes,,Postgraduate,,84.0,24.0,60.0,Pass
+STU1404,Male,19.0,Computer Science,72.0,19.2,7.36,6.0,5.4,No,Yes,Postgraduate,85.0,83.0,26.0,73.0,Pass
+STU1405,Male,23.0,IT,67.5,25.1,6.74,0.0,9.0,Yes,No,School,40.0,82.0,49.0,57.0,Pass
+STU1406,Male,18.0,AI & Data Science,83.0,20.6,8.89,8.0,4.7,Yes,Yes,High School,89.0,22.0,91.0,73.0,Pass
+STU1407,Female,17.0,Civil,90.1,31.2,9.06,7.0,7.9,Yes,No,,57.0,29.0,33.0,39.0,Fail
+STU1408,Male,23.0,,67.7,3.4,7.64,10.0,8.4,No,No,High School,20.0,84.0,66.0,64.0,Pass
+STU1409,Female,20.0,IT,94.2,1.4,4.58,6.0,8.6,Yes,Yes,Postgraduate,41.0,62.0,37.0,52.0,Pass
+STU1410,Female,19.0,Mechanical,95.9,17.3,8.59,6.0,9.1,Yes,Yes,High School,55.0,25.0,92.0,60.0,Pass
+STU1411,Female,22.0,AI & Data Science,65.5,31.4,6.38,0.0,6.0,No,No,Graduate,31.0,23.0,51.0,43.0,Pass
+STU1412,Male,17.0,IT,56.7,6.7,5.26,9.0,6.6,No,Yes,High School,31.0,88.0,68.0,71.0,Pass
+STU1413,Female,23.0,IT,93.5,21.8,7.69,2.0,5.5,,No,High School,70.0,39.0,45.0,61.0,Pass
+STU1414,Male,22.0,Mechanical,60.7,16.0,4.02,2.0,7.3,Yes,Yes,Graduate,64.0,66.0,95.0,71.0,Pass
+STU1415,Female,18.0,Electronics,86.4,32.4,6.94,2.0,8.6,Yes,Yes,School,45.0,,,72.0,Pass
+STU1416,Female,17.0,,80.3,28.9,9.11,11.0,6.7,No,No,High School,48.0,72.0,33.0,66.0,Pass
+STU1417,Male,20.0,AI & Data Science,57.8,4.8,4.24,5.0,9.0,No,No,High School,38.0,27.0,92.0,50.0,Pass
+STU1418,Female,19.0,Civil,59.6,15.3,7.86,10.0,,Yes,Yes,School,69.0,49.0,52.0,58.0,Pass
+STU1419,Male,22.0,Civil,66.2,28.8,6.8,13.0,,Yes,Yes,High School,22.0,39.0,21.0,40.0,Pass
+STU1420,Male,17.0,Civil,75.6,15.1,5.79,12.0,5.2,No,No,High School,27.0,69.0,93.0,58.0,Pass
+STU1421,Female,23.0,Computer Science,90.1,8.2,7.4,2.0,7.9,No,No,School,40.0,84.0,27.0,59.0,Pass
+STU1422,Male,20.0,Electronics,74.3,26.8,8.23,12.0,6.7,Yes,Yes,Postgraduate,78.0,,,57.0,Pass
+STU1423,Male,20.0,AI & Data Science,67.8,9.0,4.8,14.0,9.9,Yes,Yes,Graduate,25.0,79.0,99.0,61.0,Pass
+STU1424,Female,23.0,Electronics,88.4,25.2,6.59,15.0,9.0,No,Yes,High School,80.0,90.0,49.0,69.0,Pass
+STU1425,Female,20.0,Mechanical,56.2,25.6,,,,No,No,Postgraduate,77.0,89.0,28.0,67.0,Pass
+STU1426,Female,19.0,Mechanical,61.6,7.2,6.08,14.0,8.6,Yes,No,School,66.0,100.0,29.0,74.0,Pass
+STU1427,Female,18.0,Electronics,59.6,11.3,8.84,9.0,5.0,Yes,No,High School,42.0,97.0,72.0,80.0,Pass
+STU1428,Male,20.0,IT,91.7,27.7,6.61,4.0,9.4,No,Yes,High School,90.0,,22.0,49.0,Pass
+STU1429,Female,17.0,AI & Data Science,89.0,23.8,8.89,6.0,5.5,No,No,High School,38.0,73.0,46.0,63.0,Pass
+STU1430,Male,21.0,Civil,64.7,29.8,4.05,2.0,9.2,No,Yes,Graduate,51.0,,84.0,65.0,Pass
+STU1431,Female,17.0,Computer Science,78.0,20.8,9.35,6.0,6.0,Yes,Yes,Graduate,97.0,99.0,55.0,82.0,Pass
+STU1432,Female,23.0,Mechanical,93.6,30.6,8.81,9.0,8.9,,No,Postgraduate,29.0,46.0,43.0,43.0,Pass
+STU1433,Female,23.0,IT,,23.0,8.97,13.0,4.3,No,,High School,71.0,21.0,91.0,58.0,Pass
+STU1434,Female,24.0,Computer Science,83.1,20.2,,9.0,7.8,No,Yes,Postgraduate,49.0,64.0,64.0,67.0,Pass
+STU1435,Female,,IT,92.3,6.0,8.62,1.0,7.2,Yes,Yes,High School,31.0,71.0,85.0,69.0,Pass
+STU1436,Female,18.0,IT,87.0,21.7,,15.0,5.3,Yes,No,School,51.0,59.0,80.0,69.0,Pass
+STU1437,Male,,Mechanical,75.7,9.1,6.79,14.0,5.2,No,No,High School,93.0,100.0,69.0,82.0,Pass
+STU1438,Female,24.0,Computer Science,96.6,16.0,6.51,1.0,5.6,Yes,No,School,31.0,42.0,84.0,45.0,Pass
+STU1439,Female,20.0,AI & Data Science,63.3,7.0,6.52,6.0,4.4,No,Yes,Postgraduate,79.0,60.0,69.0,65.0,Pass
+STU1440,Male,21.0,Civil,89.0,15.0,7.36,3.0,,No,Yes,School,56.0,58.0,49.0,51.0,Pass
+STU1441,Female,20.0,AI & Data Science,69.0,33.2,4.21,4.0,9.0,No,No,School,,68.0,84.0,68.0,Pass
+STU1442,Male,23.0,IT,61.6,5.0,5.5,10.0,8.4,,Yes,High School,61.0,58.0,35.0,48.0,Pass
+STU1443,Female,20.0,,85.1,14.6,8.03,11.0,9.1,Yes,No,School,87.0,92.0,96.0,92.0,Pass
+STU1444,Female,19.0,IT,75.7,28.3,8.75,3.0,7.6,Yes,No,Graduate,57.0,53.0,23.0,47.0,Pass
+STU1445,Male,24.0,IT,58.2,12.1,5.96,15.0,7.6,Yes,No,Postgraduate,90.0,95.0,29.0,73.0,Pass
+STU1446,Female,17.0,IT,71.7,22.2,8.68,1.0,5.3,No,No,High School,72.0,51.0,89.0,66.0,Pass
+STU1447,Female,19.0,Civil,65.8,,8.05,4.0,6.7,Yes,No,High School,44.0,82.0,63.0,68.0,Pass
+STU1448,Male,17.0,Electronics,85.6,18.0,7.25,10.0,5.9,No,Yes,Graduate,80.0,97.0,30.0,74.0,Pass
+STU1449,Female,22.0,AI & Data Science,66.7,18.2,4.23,3.0,8.1,No,Yes,Graduate,49.0,79.0,27.0,44.0,Pass
+STU1450,Female,19.0,Computer Science,98.1,31.3,9.78,1.0,8.9,No,Yes,High School,67.0,78.0,,69.0,Pass
+STU1451,Male,24.0,AI & Data Science,65.8,6.5,4.43,7.0,5.1,No,Yes,School,87.0,33.0,42.0,52.0,Pass
+STU1452,Male,19.0,Mechanical,62.7,1.6,6.19,4.0,4.7,No,Yes,School,28.0,99.0,45.0,63.0,Pass
+STU1453,Male,18.0,Civil,82.9,31.0,5.1,2.0,9.2,No,No,Postgraduate,92.0,85.0,85.0,81.0,Pass
+STU1454,Female,17.0,Electronics,62.4,32.8,4.93,3.0,8.7,Yes,Yes,,,93.0,27.0,76.0,Pass
+STU1455,Female,17.0,AI & Data Science,63.5,4.7,5.18,9.0,9.9,Yes,Yes,School,76.0,36.0,67.0,64.0,Pass
+STU1456,Male,23.0,Mechanical,72.9,,7.83,10.0,5.7,Yes,No,Postgraduate,90.0,62.0,49.0,62.0,Pass
+STU1457,Male,23.0,Mechanical,88.0,3.1,6.73,5.0,8.4,Yes,Yes,Graduate,57.0,46.0,45.0,56.0,Pass
+STU1458,Male,17.0,AI & Data Science,59.5,20.6,5.59,4.0,9.1,Yes,No,High School,20.0,42.0,65.0,38.0,Fail
+STU1459,Male,18.0,Mechanical,64.2,31.6,7.44,0.0,9.9,Yes,No,Graduate,75.0,33.0,100.0,57.0,Pass
+STU1460,Male,21.0,Computer Science,75.8,10.5,4.97,6.0,7.5,No,No,School,79.0,27.0,27.0,46.0,Pass
+STU1461,Male,21.0,IT,85.1,10.9,9.04,12.0,8.0,Yes,Yes,Postgraduate,21.0,75.0,40.0,61.0,Pass
+STU1462,Female,24.0,AI & Data Science,68.4,30.8,4.32,4.0,9.6,No,Yes,Postgraduate,79.0,,46.0,56.0,Pass
+STU1463,Male,18.0,Electronics,94.0,10.3,5.65,3.0,9.0,No,No,School,75.0,66.0,20.0,63.0,Pass
+STU1464,Female,18.0,IT,76.1,9.7,9.12,1.0,7.3,Yes,Yes,High School,95.0,27.0,86.0,68.0,Pass
+STU1465,Female,24.0,IT,68.2,14.1,4.99,9.0,7.3,No,No,Postgraduate,66.0,39.0,,46.0,Pass
+STU1466,Male,18.0,Computer Science,,28.1,8.49,15.0,5.5,Yes,Yes,Postgraduate,54.0,83.0,87.0,69.0,Pass
+STU1467,Male,24.0,Mechanical,64.0,19.5,4.09,7.0,6.4,No,Yes,,53.0,78.0,23.0,54.0,Pass
+STU1468,Female,17.0,AI & Data Science,96.8,28.3,5.31,10.0,,,Yes,School,60.0,60.0,97.0,72.0,Pass
+STU1469,Male,24.0,AI & Data Science,86.5,10.0,,14.0,7.1,Yes,No,High School,52.0,94.0,50.0,82.0,Pass
+STU1470,Female,19.0,Computer Science,60.2,8.1,9.69,14.0,8.7,Yes,Yes,Graduate,48.0,90.0,58.0,72.0,Pass
+STU1471,Female,23.0,Civil,57.4,28.8,4.35,9.0,4.3,No,Yes,School,36.0,34.0,71.0,45.0,Pass
+STU1472,Female,18.0,Mechanical,78.6,19.1,,14.0,8.8,Yes,Yes,Graduate,44.0,46.0,27.0,40.0,Pass
+STU1473,Female,24.0,Computer Science,59.5,29.1,4.71,1.0,6.1,No,Yes,Postgraduate,50.0,77.0,80.0,66.0,Pass
+STU1474,Male,17.0,Computer Science,85.3,25.4,,4.0,6.1,No,Yes,Postgraduate,68.0,44.0,97.0,60.0,Pass
+STU1475,Other,23.0,IT,90.8,,8.13,2.0,6.0,Yes,No,School,81.0,68.0,91.0,86.0,Pass
+STU1476,Male,24.0,IT,80.6,8.8,8.5,9.0,4.5,No,No,Graduate,54.0,27.0,30.0,45.0,Pass
+STU1477,Female,19.0,Electronics,90.9,18.3,5.71,2.0,9.7,No,Yes,School,93.0,96.0,92.0,84.0,Pass
+STU1478,Female,23.0,Civil,81.5,32.7,6.21,0.0,7.1,No,Yes,High School,63.0,88.0,,,Pass
+STU1479,Female,24.0,Electronics,88.7,24.9,8.19,10.0,7.6,Yes,No,Graduate,100.0,75.0,53.0,66.0,Pass
+STU1480,Male,21.0,IT,98.3,3.1,9.42,0.0,7.7,Yes,No,Graduate,65.0,78.0,86.0,86.0,Pass
+STU1481,Female,22.0,Electronics,55.1,9.5,9.71,14.0,8.5,Yes,No,Graduate,55.0,44.0,66.0,58.0,Pass
+STU1482,Female,24.0,IT,58.4,8.3,8.17,7.0,4.6,Yes,No,School,70.0,66.0,28.0,65.0,Pass
+STU1483,Male,22.0,Civil,79.0,1.1,7.26,4.0,7.9,Yes,No,School,83.0,22.0,72.0,49.0,Pass
+STU1484,Female,19.0,Electronics,64.7,24.2,4.16,4.0,,No,Yes,Postgraduate,39.0,89.0,62.0,54.0,Pass
+STU1485,Female,21.0,Computer Science,73.3,18.4,4.19,14.0,8.5,No,No,Postgraduate,84.0,36.0,33.0,50.0,Pass
+STU0625,Male,17.0,Computer Science,97.5,15.9,8.14,11.0,7.0,No,No,Graduate,80.0,92.0,43.0,75.0,Pass
+STU0376,Female,,Civil,94.7,8.1,4.55,2.0,9.3,No,Yes,School,54.0,47.0,97.0,62.0,Pass
+STU0982,Male,22.0,Computer Science,98.8,15.2,8.84,8.0,7.2,No,Yes,Postgraduate,67.0,48.0,37.0,58.0,Pass
+STU0894,Female,21.0,IT,55.6,22.4,9.07,,7.3,Yes,Yes,School,80.0,36.0,74.0,71.0,Pass
+STU1234,Male,20.0,Electronics,71.6,3.1,6.37,0.0,9.0,No,No,Postgraduate,22.0,90.0,25.0,52.0,Pass
+STU0695,Female,17.0,Computer Science,95.9,22.9,6.74,12.0,9.3,No,No,High School,47.0,63.0,84.0,60.0,Pass
+STU0062,Male,23.0,Computer Science,93.6,1.2,7.09,9.0,8.1,No,Yes,Postgraduate,52.0,76.0,92.0,79.0,Pass
+STU0029,Female,19.0,Civil,,22.8,8.67,11.0,7.2,Yes,Yes,Graduate,98.0,89.0,87.0,89.0,Pass
+STU1294,Female,20.0,Electronics,83.0,22.0,4.32,,6.5,Yes,Yes,School,36.0,83.0,73.0,61.0,Pass
+STU1197,Female,19.0,IT,76.1,6.4,5.07,1.0,8.5,No,Yes,Graduate,27.0,46.0,53.0,48.0,Pass
+STU0227,Male,20.0,Civil,93.1,9.1,4.9,9.0,4.3,Yes,Yes,Postgraduate,34.0,99.0,41.0,66.0,Pass
+STU1418,Female,19.0,Civil,59.6,15.3,7.86,10.0,,Yes,Yes,School,69.0,49.0,52.0,58.0,Pass
+STU0276,Female,24.0,Mechanical,59.0,34.1,5.22,15.0,7.7,No,Yes,School,51.0,55.0,95.0,63.0,Pass
+STU0915,Female,21.0,AI & Data Science,71.5,33.1,8.17,14.0,5.4,No,Yes,School,32.0,55.0,31.0,,Pass
+STU1301,Female,19.0,AI & Data Science,64.4,7.7,7.3,13.0,6.9,No,No,High School,39.0,63.0,87.0,58.0,Pass
